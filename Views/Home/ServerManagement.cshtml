@@ -1,0 +1,1128 @@
+@model supercloudserver.Models.ServerManagementViewModel
+@{
+    ViewData["Title"] = "Server Management Services in India | Linux & Windows | SuperCloudServers.com";
+    ViewData["MetaDescription"] = "Let certified engineers set up, secure, monitor and tune your Linux or Windows server, 24x7. Managed server support for cloud, VPS and dedicated servers.";
+    ViewData["MetaKeywords"] = "server management services, managed server support, Linux server management, Windows server management, 24x7 server monitoring, server administration, server security hardening, cPanel server management, outsourced server management India";
+}
+
+<!-- =========================================================================
+     1. HERO SECTION
+     ========================================================================= -->
+<section class="hero-section" id="management-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="hero-pill">
+                    <i class="bi bi-gear-fill"></i> 24x7 Managed Server Support
+                </div>
+                <h1 class="hero-title">
+                    Your Server, Looked After by <span class="text-primary">Engineers Who Never Clock Out</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Stop spending your nights on patches, alerts and outages. Our team sets up, secures, monitors and
+                    tunes your server around the clock, so your website and applications simply keep running.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mb-4">
+                    <a href="#support-levels" class="btn btn-primary-scs fs-6">
+                        <i class="bi bi-shield-check"></i> Get a Management Plan
+                    </a>
+                </div>
+
+                <div class="hero-trust-bar">
+                    <div class="hero-trust-item">
+                        <i class="bi bi-clock-history text-info"></i> 24x7x365 monitoring
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-cpu text-primary"></i> Linux and Windows expertise
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-lightning-charge text-warning"></i> Rapid response times
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-check2-circle text-success"></i> Works with SuperCloudServers.com & external servers
+                    </div>
+                </div>
+            </div>
+
+            <!-- Server Management Hero Image Presentation with Integrated 3-Step Process -->
+            <div class="col-lg-6">
+                <div class="hero-datacenter-wrapper">
+                    <div class="hero-datacenter-card">
+                        <!-- Management Graphic -->
+                        <img src="~/images/server-management-hero.jpg" asp-append-version="true"
+                             alt="24x7 Certified Server Management & Monitoring"
+                             class="hero-datacenter-img hero-management-img" />
+
+                        <!-- Top Floating Status Pill -->
+                        <div class="hero-datacenter-top-pill">
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="server-status-dot"></span>
+                                <span class="fw-semibold">24x7 Proactive Server Management</span>
+                            </div>
+                            <span class="badge-stat">
+                                <i class="bi bi-shield-check text-success me-1"></i> 100% Monitored
+                            </span>
+                        </div>
+
+                        <!-- Integrated 3-Step Process in Banner -->
+                        <div class="hero-banner-stepper">
+                            <div class="stepper-header">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="stepper-tag">How It Works</span>
+                                    <span class="stepper-heading">Get Started in Three Steps</span>
+                                </div>
+                                <span class="stepper-subtext text-white-50 small d-none d-sm-inline">
+                                    <i class="bi bi-shield-check text-info me-1"></i> Certified Engineers
+                                </span>
+                            </div>
+
+                            <div class="stepper-items-grid">
+                                <!-- Step 1 -->
+                                <a href="#support-levels" class="stepper-step-item" title="We audit and secure it - An engineer checks current setup & fixes weak points">
+                                    <span class="stepper-step-num">1</span>
+                                    <div class="stepper-step-body">
+                                        <span class="stepper-step-title">We audit and secure it</span>
+                                        <span class="stepper-step-desc">Check setup & fix weak points</span>
+                                    </div>
+                                </a>
+
+                                <!-- Step 2 -->
+                                <a href="#support-levels" class="stepper-step-item" title="We manage it every day - Updates, monitoring & tuning happen in background">
+                                    <span class="stepper-step-num">2</span>
+                                    <div class="stepper-step-body">
+                                        <span class="stepper-step-title">We manage it every day</span>
+                                        <span class="stepper-step-desc">Updates & 24x7 monitoring</span>
+                                    </div>
+                                </a>
+
+                                <!-- Step 3 -->
+                                <a href="#management-form" class="stepper-step-item" title="You reach us any time - Raise a support request using our support form">
+                                    <span class="stepper-step-num">3</span>
+                                    <div class="stepper-step-body">
+                                        <span class="stepper-step-title">You reach us any time</span>
+                                        <span class="stepper-step-desc">Direct engineer response</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- =========================================================================
+     2. WHAT IS SERVER MANAGEMENT?
+     ========================================================================= -->
+<section class="py-5" id="what-is-it">
+    <div class="container py-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="section-tag">Peace of Mind</span>
+                <h2 class="section-title">What Is Server Management?</h2>
+                <p class="fs-5 text-secondary mb-3">
+                    A server needs regular attention: updates to install, security gaps to close, logs to read, backups
+                    to test and slowdowns to investigate.
+                </p>
+                <p class="text-secondary mb-4">
+                    Server management hands that work to specialists. You decide what the server is for; we keep it
+                    healthy, protected and fast. Whether your infrastructure is hosted on SuperCloudServers.com or with
+                    another provider, our engineers take complete responsibility for day-to-day operations.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#support-levels" class="btn btn-primary-scs">
+                        <span>View Support Levels</span> <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <a href="#management-form" class="btn btn-outline-scs">
+                        Request Free Audit
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="bg-light p-4 p-lg-5 rounded-4 border shadow-sm">
+                    <h5 class="fw-bold mb-4 text-dark"><i class="bi bi-check2-all text-primary me-2"></i> With
+                        SuperCloudServers.com Management</h5>
+                        <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="bi bi-shield-check text-success fs-4"></i>
+                                <div>
+                                    <strong class="d-block text-dark">Never worry about midnight alerts</strong>
+                                    <span class="text-secondary small">Our automated telemetry and engineers respond
+                                        instantly to outages and high loads.</span>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <i class="bi bi-lock-fill text-primary fs-4"></i>
+                                    <div>
+                                        <strong class="d-block text-dark">Proactive vulnerability closing</strong>
+                                        <span class="text-secondary small">Security holes and zero-day vulnerabilities are
+                                            patched before exploits emerge.</span>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3">
+                                        <i class="bi bi-speedometer text-info fs-4"></i>
+                                        <div>
+                                            <strong class="d-block text-dark">Faster loading times under peak traffic</strong>
+                                            <span class="text-secondary small">Web servers, database query caches, and memory
+                                                allocations are tuned for real-world speed.</span>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-start gap-3">
+                                            <i class="bi bi-people-fill text-warning fs-4"></i>
+                                            <div>
+                                                <strong class="d-block text-dark">Direct access to named engineers</strong>
+                                                <span class="text-secondary small">Reach senior system administrators directly via
+                                                    phone, ticket, or live chat.</span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- =========================================================================
+     3. WHAT WE TAKE CARE OF
+     ========================================================================= -->
+                    <section class="py-5 bg-light" id="responsibilities">
+                        <div class="container py-4">
+                            <div class="section-header">
+                                <span class="section-tag">Comprehensive Care</span>
+                                <h2 class="section-title">What We Take Care Of</h2>
+                                <p class="section-subtitle">
+                                    From initial OS configuration to continuous security hardening and performance tuning, our engineers
+                                    handle everything.
+                                </p>
+                            </div>
+
+                            <div class="row g-4">
+                                <div class="col-lg-3 col-md-6">
+                                    <div class="included-feature-card h-100">
+                                        <i class="bi bi-sliders"></i>
+                                        <h5>Setup and configuration</h5>
+                                        <p>We install and configure the operating system, web server, database, mail service and control
+                                            panel to suit your application.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-3 col-md-6">
+                                        <div class="included-feature-card h-100">
+                                            <i class="bi bi-shield-lock-fill"></i>
+                                            <h5>Security hardening</h5>
+                                            <p>We tighten firewall rules, close unused ports, secure remote access, and set up malware and
+                                                intrusion protection.</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-3 col-md-6">
+                                            <div class="included-feature-card h-100">
+                                                <i class="bi bi-arrow-repeat"></i>
+                                                <h5>Updates and patching</h5>
+                                                <p>Operating system and software updates are applied on a planned schedule, with the urgent security
+                                                    fixes applied first.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-3 col-md-6">
+                                                <div class="included-feature-card h-100">
+                                                    <i class="bi bi-activity"></i>
+                                                    <h5>24x7 monitoring</h5>
+                                                    <p>We watch CPU, memory, disk, network and key services all day and night, and act on alerts before
+                                                        visitors notice a problem.</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-lg-3 col-md-6">
+                                                    <div class="included-feature-card h-100">
+                                                        <i class="bi bi-hdd-network-fill"></i>
+                                                        <h5>Backups and recovery</h5>
+                                                        <p>We configure backups, check that they can really be restored and help you recover quickly when
+                                                            something goes wrong.</p>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-3 col-md-6">
+                                                        <div class="included-feature-card h-100">
+                                                            <i class="bi bi-lightning-charge-fill"></i>
+                                                            <h5>Performance tuning</h5>
+                                                            <p>We review the web server, database and caching settings and remove bottlenecks so pages load
+                                                                faster under heavy traffic.</p>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="col-lg-3 col-md-6">
+                                                            <div class="included-feature-card h-100">
+                                                                <i class="bi bi-tools"></i>
+                                                                <h5>Troubleshooting & incident response</h5>
+                                                                <p>When something breaks, an engineer investigates, fixes it and tells you in plain language what
+                                                                    happened.</p>
+                                                                </div>
+                                                            </div>
+
+                                                            <div class="col-lg-3 col-md-6">
+                                                                <div class="included-feature-card h-100">
+                                                                    <i class="bi bi-code-slash"></i>
+                                                                    <h5>Software & application support</h5>
+                                                                    <p>Installing and upgrading applications, PHP/Python/Ruby environments, databases, SSL certificates
+                                                                        and mail settings.</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </section>
+
+                                                    <!-- =========================================================================
+     4. CHOOSE THE LEVEL OF SUPPORT (TIER TABLE)
+     ========================================================================= -->
+                                                    <section class="py-5" id="support-levels">
+                                                        <div class="container py-4">
+                                                            <div class="section-header">
+                                                                <span class="section-tag">Tiered Support Options</span>
+                                                                <h2 class="section-title">Choose the Level of Support</h2>
+                                                                <p class="section-subtitle">
+                                                                    Flexible plans structured for growing web presences, busy e-commerce stores, and mission-critical
+                                                                    enterprise systems.
+                                                                </p>
+                                                            </div>
+
+                                                            <div class="scs-table-wrapper mb-5">
+                                                                <div class="table-responsive">
+                                                                    <table class="table scs-table">
+                                                                        <thead>
+                                                                            <tr>
+                                                                                <th style="width: 28%;">Features</th>
+                                                                                <th style="width: 24%;" class="text-center">Essential</th>
+                                                                                <th style="width: 24%;" class="text-center highlight-col">Business</th>
+                                                                                <th style="width: 24%;" class="text-center">Complete</th>
+                                                                            </tr>
+                                                                        </thead>
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Monitoring Coverage</td>
+                                                                                <td class="text-center">8 Hours</td>
+                                                                                <td class="text-center highlight-col fw-bold text-primary">12 Hours</td>
+                                                                                <td class="text-center fw-bold">24/7</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Monitoring Type</td>
+                                                                                <td class="text-center">Business Hours</td>
+                                                                                <td class="text-center highlight-col">Extended Hours</td>
+                                                                                <td class="text-center">Round-the-Clock</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Manual Server Monitoring</td>
+                                                                                <td class="text-center">During Coverage</td>
+                                                                                <td class="text-center highlight-col">During Coverage</td>
+                                                                                <td class="text-center">24/7</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Server Health Checks</td>
+                                                                                <td class="text-center">During Coverage</td>
+                                                                                <td class="text-center highlight-col">During Coverage</td>
+                                                                                <td class="text-center">Continuous</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Performance Monitoring</td>
+                                                                                <td class="text-center">During Coverage</td>
+                                                                                <td class="text-center highlight-col">During Coverage</td>
+                                                                                <td class="text-center">Continuous</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Resource Utilization Checks</td>
+                                                                                <td class="text-center">During Coverage</td>
+                                                                                <td class="text-center highlight-col">During Coverage</td>
+                                                                                <td class="text-center">Continuous</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Issue Identification</td>
+                                                                                <td class="text-center">During Coverage</td>
+                                                                                <td class="text-center highlight-col">During Coverage</td>
+                                                                                <td class="text-center">24/7</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Technical Support Availability</td>
+                                                                                <td class="text-center">Business Hours</td>
+                                                                                <td class="text-center highlight-col">Extended Hours</td>
+                                                                                <td class="text-center">24/7</td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Weekend Monitoring</td>
+                                                                                <td class="text-center text-muted">Not Included</td>
+                                                                                <td class="text-center highlight-col text-muted">Not Included*</td>
+                                                                                <td class="text-center text-success fw-bold"><i class="bi bi-check-circle-fill me-1"></i>
+                                                                                    Included</td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td class="fw-bold">Holiday Monitoring</td>
+                                                                                    <td class="text-center text-muted">Not Included</td>
+                                                                                    <td class="text-center highlight-col text-muted">Not Included*</td>
+                                                                                    <td class="text-center text-success fw-bold"><i class="bi bi-check-circle-fill me-1"></i>
+                                                                                        Included</td>
+                                                                                    </tr>
+                                                                                    <tr>
+                                                                                        <td class="fw-bold">Pricing</td>
+                                                                                        <td class="text-center fw-bold">Custom Quote</td>
+                                                                                        <td class="text-center highlight-col fw-bold text-primary">Custom Quote</td>
+                                                                                        <td class="text-center fw-bold">Custom Quote</td>
+                                                                                    </tr>
+                                                                                    <tr>
+                                                                                        <td></td>
+                                                                                        <td class="text-center">
+                                                                                            <a href="#management-form" class="btn btn-sm btn-outline-scs select-mgmt-plan"
+                                                                                               data-level="Essential">Select Essential</a>
+                                                                                        </td>
+                                                                                        <td class="text-center highlight-col">
+                                                                                            <a href="#management-form" class="btn btn-sm btn-primary-scs select-mgmt-plan"
+                                                                                               data-level="Business">Select Business</a>
+                                                                                        </td>
+                                                                                        <td class="text-center">
+                                                                                            <a href="#management-form" class="btn btn-sm btn-outline-scs select-mgmt-plan"
+                                                                                               data-level="Complete">Select Complete</a>
+                                                                                        </td>
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </div>
+                                                                        <p class="small text-muted mt-2 mb-0 px-2">* Weekend & Holiday monitoring for Business tier is available as
+                                                                            an on-demand add-on or scheduled support window.</p>
+                                                                        </div>
+                                                                    </div>
+                                                                </section>
+
+                                                                <!-- =========================================================================
+     5. WHO IS IT FOR & WHY CHOOSE US (TABBED)
+     ========================================================================= -->
+<section class="py-5 bg-light" id="who-is-it-for">
+    <div class="container py-4">
+        <!-- Anchors for direct links -->
+        <span id="why-choose-management" class="d-block position-relative" style="top: -90px; visibility: hidden;"></span>
+
+        <!-- Tab Navigation Buttons -->
+        <div class="d-flex justify-content-center mb-4">
+            <ul class="nav comparison-tabs-nav" id="managementAudienceTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="audience-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-audience" type="button" role="tab" aria-controls="tab-audience"
+                            aria-selected="true">
+                        <i class="bi bi-people-fill text-primary"></i> Who Is It For?
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="why-choose-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-why-choose" type="button" role="tab" aria-controls="tab-why-choose"
+                            aria-selected="false">
+                        <i class="bi bi-shield-check text-primary"></i> Why Choose Us?
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content" id="managementAudienceTabContent">
+            <!-- TAB 1: Who Is It For? -->
+            <div class="tab-pane fade show active" id="tab-audience" role="tabpanel" aria-labelledby="audience-tab">
+                <div class="section-header">
+                    <span class="section-tag">Ideal Audience</span>
+                    <h2 class="section-title">Who Is Server Management For?</h2>
+                    <p class="section-subtitle">
+                        Designed for businesses, agencies, and teams that need rock-solid uptime without managing servers themselves.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card h-100">
+                            <i class="bi bi-briefcase-fill use-case-icon"></i>
+                            <h4>Business owners</h4>
+                            <p class="text-secondary">
+                                Business owners who have no in-house IT team and need reliable experts handling server operations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card h-100">
+                            <i class="bi bi-cart4 use-case-icon"></i>
+                            <h4>Online stores</h4>
+                            <p class="text-secondary">
+                                Online stores that cannot afford downtime or sluggish checkouts during sales and festival rushes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card h-100">
+                            <i class="bi bi-people-fill use-case-icon"></i>
+                            <h4>Agencies & web developers</h4>
+                            <p class="text-secondary">
+                                Agencies and web developers looking after many client sites who want to delegate backend server care.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card h-100">
+                            <i class="bi bi-rocket-takeoff-fill use-case-icon"></i>
+                            <h4>Start-ups</h4>
+                            <p class="text-secondary">
+                                Start-ups that want expert enterprise server administration without hiring a full-time in-house sysadmin.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card h-100">
+                            <i class="bi bi-cloud-arrow-up-fill use-case-icon"></i>
+                            <h4>Companies with external servers</h4>
+                            <p class="text-secondary">
+                                Companies with servers elsewhere that want a reliable team to take over day-to-day care and maintenance.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card h-100">
+                            <i class="bi bi-database-lock use-case-icon"></i>
+                            <h4>Mission-Critical Databases</h4>
+                            <p class="text-secondary">
+                                Companies running production databases requiring strict backup validation, tuning, and firewall isolation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: Why Choose SuperCloudServer for Server Management? -->
+            <div class="tab-pane fade" id="tab-why-choose" role="tabpanel" aria-labelledby="why-choose-tab">
+                <div class="section-header">
+                    <span class="section-tag">Our Strengths</span>
+                    <h2 class="section-title">Why Choose SuperCloudServers.com for Server Management?</h2>
+                    <p class="section-subtitle">
+                        Expertise, accountability, and responsive support built into every engagement.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon-wrapper">
+                                <i class="bi bi-server"></i>
+                            </div>
+                            <h4>Run by the people who run the servers</h4>
+                            <p>The team that manages your server also operates the platform it sits on, so problems are traced faster.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon-wrapper">
+                                <i class="bi bi-window-split"></i>
+                            </div>
+                            <h4>Linux and Windows under one roof</h4>
+                            <p>One team and one point of contact for both Linux and Windows operating environments.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon-wrapper">
+                                <i class="bi bi-file-earmark-text"></i>
+                            </div>
+                            <h4>Plain-language reporting</h4>
+                            <p>You get clear summaries of what was done, without unnecessary technical jargon.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon-wrapper">
+                                <i class="bi bi-clock-history"></i>
+                            </div>
+                            <h4>Support at any hour & No lock-in</h4>
+                            <p>Issues do not wait for office hours, and neither do we. Stop or change your plan whenever you choose.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     6. COMPARISON: SELF-MANAGED OR MANAGED
+     ========================================================================= -->
+                                                                <section class="py-5" id="self-vs-managed">
+                                                                    <div class="container py-4">
+                                                                        <div class="section-header">
+                                                                            <span class="section-tag">Comparison</span>
+                                                                            <h2 class="section-title">Self-Managed or Managed? Pick What Suits You</h2>
+                                                                            <p class="section-subtitle">
+                                                                                Compare internal administration with full white-glove engineering support.
+                                                                            </p>
+                                                                        </div>
+
+                                                                        <div class="scs-table-wrapper mb-3">
+                                                                            <div class="table-responsive">
+                                                                                <table class="table scs-table">
+                                                                                    <thead>
+                                                                                        <tr>
+                                                                                            <th style="width: 25%;">Criteria</th>
+                                                                                            <th style="width: 37.5%;"><i class="bi bi-sliders me-2"></i> Self-managed server</th>
+                                                                                            <th style="width: 37.5%;"><i class="bi bi-shield-check me-2"></i> Fully managed server</th>
+                                                                                        </tr>
+                                                                                    </thead>
+                                                                                    <tbody>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Who manages the server</td>
+                                                                                            <td>You or your in-house administrator</td>
+                                                                                            <td class="highlight-col">Provider's certified server management engineers</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Initial server setup & deployment</td>
+                                                                                            <td>Configured entirely by you or your technical team</td>
+                                                                                            <td class="highlight-col">Setup, stack configuration and initial hardening handled by provider</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Operating system choice & reinstall</td>
+                                                                                            <td>You choose and rebuild the OS from standard cloud templates</td>
+                                                                                            <td class="highlight-col">Provider assists with OS selection, template setup, rebuilds and reinstall</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">OS updates, patches & licence management</td>
+                                                                                            <td>You identify, test, and apply updates; manage Windows licences manually</td>
+                                                                                            <td class="highlight-col">Provider schedules, tests, and applies OS patches; handles licence activation</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Control panel management (cPanel / Plesk)</td>
+                                                                                            <td>Optional; you install, configure, license, and maintain the control panel</td>
+                                                                                            <td class="highlight-col">Installed, secured, optimized, and maintained by the provider</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Software runtimes (PHP, Python, MySQL, IIS)</td>
+                                                                                            <td>You install, configure, upgrade, and test required runtimes and modules</td>
+                                                                                            <td class="highlight-col">Provider configures and upgrades supported runtime versions within service scope</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Resizing CPU, RAM & storage (Cloud scaling)</td>
+                                                                                            <td>You monitor, trigger, resize, and test resource upgrades from the dashboard</td>
+                                                                                            <td class="highlight-col">Provider reviews resource trends, advises on sizing, and applies upgrades</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Failover & high availability</td>
+                                                                                            <td>Automatic hardware failover; you configure and verify application redundancy</td>
+                                                                                            <td class="highlight-col">Provider actively monitors failover events and verifies that services restart correctly</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Snapshots, backups & image archives</td>
+                                                                                            <td>You schedule, verify, create, and delete server snapshots and backup sets</td>
+                                                                                            <td class="highlight-col">Provider configures, schedules, and manages backup policies included in plan</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Data restoration & disaster recovery</td>
+                                                                                            <td>You perform restorations, spin up recovery instances, and validate data</td>
+                                                                                            <td class="highlight-col">Provider assists with rapid recovery and file restoration from covered backups</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Firewall configuration & DDoS protection</td>
+                                                                                            <td>Platform-level DDoS protection; you write and maintain local firewall rules</td>
+                                                                                            <td class="highlight-col">Provider tunes firewall policies, reviews attack patterns, and adapts defenses</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Security hardening & malware scanning</td>
+                                                                                            <td>You run periodic scans, apply hardening standards, and clean up threats</td>
+                                                                                            <td class="highlight-col">Provider executes scheduled malware scans, audits security, and cleans covered threats</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">SSL certificates & DNS management</td>
+                                                                                            <td>You generate CSRs, install certificates, track renewals, and edit DNS</td>
+                                                                                            <td class="highlight-col">Provider provisions, installs, and renews SSL certificates; assists with server DNS</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Email server (SMTP, spam & virus filters)</td>
+                                                                                            <td>You configure mail daemons, SPF/DKIM/DMARC records, and spam filters</td>
+                                                                                            <td class="highlight-col">Provider configures, monitors, and optimizes mail transport and filtering services</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Server health & resource monitoring</td>
+                                                                                            <td>You deploy your own monitoring agents, track metrics, and review alerts</td>
+                                                                                            <td class="highlight-col">24x7 proactive monitoring of server availability, disk space, CPU, and memory</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Troubleshooting & incident investigation</td>
+                                                                                            <td>You diagnose and resolve server-side errors, crashed daemons, and slowdowns</td>
+                                                                                            <td class="highlight-col">Provider investigates and resolves covered server-level and OS-level incidents</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Downtime response & emergency recovery</td>
+                                                                                            <td>You coordinate internal diagnosis, restart services, and handle recovery</td>
+                                                                                            <td class="highlight-col">Provider responds immediately to covered outages according to service SLA</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Server migration assistance</td>
+                                                                                            <td>You migrate websites, databases, and emails manually or purchase migration</td>
+                                                                                            <td class="highlight-col">Provider assists with or executes full data migration and testing before cutover</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Application code management</td>
+                                                                                            <td>You maintain and debug your custom applications, scripts, and code</td>
+                                                                                            <td class="highlight-col">Application code remains customer-owned; server environment is tuned for it</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Root / administrator access</td>
+                                                                                            <td>Full, unrestricted root / administrator access provided</td>
+                                                                                            <td class="highlight-col">Shared or coordinated administrative access based on service scope</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Support coverage & response time</td>
+                                                                                            <td>24x7 support for cloud platform, network, and hardware issues</td>
+                                                                                            <td class="highlight-col">24x7 server-level engineering support with guaranteed alert response times</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Hardware & network SLA</td>
+                                                                                            <td>99.999% platform and infrastructure uptime SLA</td>
+                                                                                            <td class="highlight-col">99.999% platform SLA plus guaranteed response commitments for server alerts</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Service cost & pricing model</td>
+                                                                                            <td>Included in base cloud server price (no management surcharge)</td>
+                                                                                            <td class="highlight-col">Predictable monthly management fee or bundled in managed server tier</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Scope exclusions (What is not covered)</td>
+                                                                                            <td>All server OS, security, and software maintenance outside core hardware</td>
+                                                                                            <td class="highlight-col">Custom code fixes, third-party software bugs, and recovery without backups</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Time spent on server administration</td>
+                                                                                            <td>Regular time needed for routine maintenance, patching, and issue handling</td>
+                                                                                            <td class="highlight-col">Reduced day-to-day server administration effort</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Technical expertise required</td>
+                                                                                            <td>Requires in-house Linux/Windows server administration skills</td>
+                                                                                            <td class="highlight-col">Minimal in-house server administration knowledge required</td>
+                                                                                        </tr>
+                                                                                        <tr>
+                                                                                            <td class="fw-bold">Best suited for</td>
+                                                                                            <td>Developers, DevOps, and IT teams with server management capability</td>
+                                                                                            <td class="highlight-col">Businesses wanting to focus on core operations without managing infrastructure</td>
+                                                                                        </tr>
+                                                                                    </tbody>
+                                                                                </table>
+                                                                            </div>
+                                                                            <p class="small text-muted mt-3 mb-0 px-2"><span class="fw-bold">Note:</span> Fully managed service does not
+                                                                                automatically mean that every application, custom configuration, backup, or data-recovery task is
+                                                                                included. Confirm the exact inclusions, exclusions and response commitments in the service plan.</p>
+                                                                        </div>
+                                                                    </div>
+                                                                </section>
+
+<!-- =========================================================================
+     7. FREQUENTLY ASKED QUESTIONS
+     ========================================================================= -->
+                                                                                                                                            <section class="py-5 bg-light" id="management-faq">
+                                                                                                                                                <div class="container py-4">
+                                                                                                                                                    <div class="section-header">
+                                                                                                                                                        <span class="section-tag">GOT QUESTIONS?</span>
+                                                                                                                                                        <h2 class="section-title">Frequently Asked Questions</h2>
+                                                                                                                                                        <p class="section-subtitle">
+                                                                                                                                                            Answers to common questions about managed server support, access, and response times.
+                                                                                                                                                        </p>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- FAQ Search Input -->
+                                                                                                                                                    <div class="faq-search-wrapper mb-4">
+                                                                                                                                                        <i class="bi bi-search faq-search-icon"></i>
+                                                                                                                                                        <input type="text" id="faqSearch" class="form-control form-control-lg faq-search-input"
+                                                                                                                                                               placeholder="Search server management FAQs (e.g., root access, monitoring, OS, updates)..." />
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- FAQ Category Filter Pills -->
+                                                                                                                                                    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                                                                                                                                                        <button type="button" class="btn faq-cat-pill active rounded-pill" data-category="All">All FAQs</button>
+                                                                                                                                                        <button type="button" class="btn faq-cat-pill rounded-pill" data-category="General">General</button>
+                                                                                                                                                        <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Technical & OS">Technical &
+                                                                                                                                                            OS</button>
+                                                                                                                                                            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Plans & Billing">Plans &
+                                                                                                                                                                Billing</button>
+                                                                                                                                                                <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Support & SLA">Support &
+                                                                                                                                                                    SLA</button>
+                                                                                                                                                                </div>
+
+                                                                                                                                                                <div class="row justify-content-center">
+                                                                                                                                                                    <div class="col-lg-9">
+                                                                                                                                                                        <div class="accordion accordion-scs" id="faqAccordionMgmt">
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="General">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-1">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-1" aria-expanded="false" aria-controls="collapse-m-1">
+                                                                                                                                                                                        What does a managed server include?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-1" class="accordion-collapse collapse" aria-labelledby="heading-m-1"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        Setup, security hardening, updates, 24x7 monitoring, backups and troubleshooting. The
+                                                                                                                                                                                        exact list depends on the plan you choose.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Technical & OS">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-2">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-2" aria-expanded="false" aria-controls="collapse-m-2">
+                                                                                                                                                                                        Do I still get access to my server?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-2" class="accordion-collapse collapse" aria-labelledby="heading-m-2"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        Yes, you keep access to your control panel and files. Full root or administrator access
+                                                                                                                                                                                        depends on the plan and platform.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="General">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-3">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-3" aria-expanded="false" aria-controls="collapse-m-3">
+                                                                                                                                                                                        Can you manage a server that is not hosted with you?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-3" class="accordion-collapse collapse" aria-labelledby="heading-m-3"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        Yes, our engineers can manage and monitor servers hosted with external cloud providers,
+                                                                                                                                                                                        VPS hosts, and colocation facilities worldwide.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Technical & OS">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-4">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-4" aria-expanded="false" aria-controls="collapse-m-4">
+                                                                                                                                                                                        Which operating systems and software do you support?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-4" class="accordion-collapse collapse" aria-labelledby="heading-m-4"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        Linux (Ubuntu, CentOS, AlmaLinux, Debian, RHEL) and Windows Server, with common web
+                                                                                                                                                                                        servers (Apache, Nginx, IIS), databases (MySQL, MSSQL, PostgreSQL), and control panels
+                                                                                                                                                                                        (cPanel, Plesk).
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Support & SLA">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-5">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-5" aria-expanded="false" aria-controls="collapse-m-5">
+                                                                                                                                                                                        How fast will you respond when something goes wrong?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-5" class="accordion-collapse collapse" aria-labelledby="heading-m-5"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        We guarantee fast response times according to your selected plan. Critical problems are
+                                                                                                                                                                                        prioritized immediately 24x7x365.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Technical & OS">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-6">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-6" aria-expanded="false" aria-controls="collapse-m-6">
+                                                                                                                                                                                        Will you install my application?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-6" class="accordion-collapse collapse" aria-labelledby="heading-m-6"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        We install and configure common applications and frameworks (WordPress, Laravel,
+                                                                                                                                                                                        Node.js, .NET). Custom application development or source code debugging is not included.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Plans & Billing">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-7">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-7" aria-expanded="false" aria-controls="collapse-m-7">
+                                                                                                                                                                                        Can I upgrade or downgrade my management plan?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-7" class="accordion-collapse collapse" aria-labelledby="heading-m-7"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        Yes. You can upgrade your support tier anytime, or downgrade effective at your next
+                                                                                                                                                                                        billing cycle.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Plans & Billing">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-8">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-8" aria-expanded="false" aria-controls="collapse-m-8">
+                                                                                                                                                                                        How do I pay?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-8" class="accordion-collapse collapse" aria-labelledby="heading-m-8"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        We accept cards, Net Banking, UPI (Google Pay, PhonePe, Paytm), and direct bank
+                                                                                                                                                                                        transfers, with transparent GST invoices generated for every transaction.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Support & SLA">
+                                                                                                                                                                                <h2 class="accordion-header" id="heading-m-9">
+                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                            data-bs-target="#collapse-m-9" aria-expanded="false" aria-controls="collapse-m-9">
+                                                                                                                                                                                        What happens if you cannot fix an issue?
+                                                                                                                                                                                    </button>
+                                                                                                                                                                                </h2>
+                                                                                                                                                                                <div id="collapse-m-9" class="accordion-collapse collapse" aria-labelledby="heading-m-9"
+                                                                                                                                                                                     data-bs-parent="#faqAccordionMgmt">
+                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                        All complex issues are automatically escalated to our senior infrastructure architects
+                                                                                                                                                                                        and platform engineering leadership until fully resolved.
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+                                                                                                                                                                        </div>
+                                                                                                                                                                    </div>
+                                                                                                                                                                </div>
+                                                                                                                                                            </div>
+                                                                                                                                                        </section>
+
+<!-- =========================================================================
+     8. READY TO MOVE TO THE CLOUD? (CTA)
+     ========================================================================= -->
+                                                                                                                                                                        <section class="py-5">
+                                                                                                                                                                            <div class="container">
+                                                                                                                                                                                <div class="cta-banner">
+                                                                                                                                                                                    <h2 class="display-6 fw-extrabold mb-3 text-white">Ready to move to the cloud?</h2>
+                                                                                                                                                                                    <p class="fs-5 text-white-50 max-w-700 mx-auto mb-4" style="max-width: 680px;">
+                                                                                                                                                                                        Tell us what you run and we will recommend the right level of support, with no obligation.
+                                                                                                                                                                                    </p>
+                                                                                                                                                                                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                                                                                                                                                                                        <a href="#management-form" class="btn btn-light text-primary fw-bold px-4 py-3 rounded-pill fs-6 shadow">
+                                                                                                                                                                                            <i class="bi bi-shield-check me-1"></i> Get in Touch
+                                                                                                                                                                                        </a>
+                                                                                                                                                                                        <a href="https://wa.me/917401666633?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Server%20Management%20services%20on%20SuperCloudServers.com." target="_blank" rel="noopener" class="btn btn-outline-light fw-bold px-4 py-3 rounded-pill fs-6">
+                                                                                                                                                                                            <i class="bi bi-person-lines-fill me-1"></i> WhatsApp Us
+                                                                                                                                                                                        </a>
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+                                                                                                                                                                        </section>
+
+<!-- =========================================================================
+     9. EXPERT REVIEW - TALK TO A SERVER ENGINEER
+     ========================================================================= -->
+                                                                                                                                                        <section class="py-5 bg-light" id="management-form">
+                                                                                                                                                            <div class="container py-4">
+                                                                                                                                                                <div class="row justify-content-center">
+                                                                                                                                                                    <div class="col-lg-8">
+                                                                                                                                                                        <div class="form-card">
+                                                                                                                                                                            <div class="text-center mb-4">
+                                                                                                                                                                                <span class="section-tag">Expert Review</span>
+                                                                                                                                                                                <h2 class="fw-bold mb-2">Talk to a server engineer</h2>
+                                                                                                                                                                                <p class="text-secondary">
+                                                                                                                                                                                    Tell us about your server and what you need. A server engineer will review your request and
+                                                                                                                                                                                    recommend the right level of support. Fields marked <span class="text-danger">*</span> are
+                                                                                                                                                                                    required.
+                                                                                                                                                                                </p>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <div id="mgmtSubmitFeedback">
+                                                                                                                                                                                @if (ViewBag.SubmissionMessage != null)
+                                                                                                                                                                                {
+                                                                                                                                                                                    <div class="alert @(ViewBag.SubmissionStatus == "SUCCESS" ? "alert-success" : "alert-danger") alert-dismissible fade show p-4 rounded-4 shadow-sm mb-4"
+                                                                                                                                                                                         role="alert">
+                                                                                                                                                                                        <div class="d-flex align-items-start gap-3">
+                                                                                                                                                                                            <i
+                                                                                                                                                                                            class="bi @(ViewBag.SubmissionStatus == "SUCCESS" ? "bi-check-circle-fill text-success" : "bi-exclamation-triangle-fill text-danger") fs-2 flex-shrink-0"></i>
+                                                                                                                                                                                            <div>
+                                                                                                                                                                                                <h5 class="alert-heading fw-bold mb-1">
+                                                                                                                                                                                                    @(ViewBag.SubmissionStatus == "SUCCESS" ? "Request Submitted Successfully!" :
+                                                                                                                                                               "Submission Alert")
+                                                                                                                                                                                                </h5>
+                                                                                                                                                                                                <p class="mb-2">@ViewBag.SubmissionMessage</p>
+                                                                                                                                                                                                @if (ViewBag.ReferenceCode != null)
+                                                                                                                                                                                                {
+                                                                                                                                                                                                    <div
+                                                                                                                                                                                                        class="bg-white p-2 px-3 rounded-3 border d-inline-block text-dark fw-bold mb-2">
+                                                                                                                                                                                                        <small class="text-muted text-uppercase d-block"
+                                                                                                                                                                                                               style="font-size: 0.7rem;">Tracking Reference</small>
+                                                                                                                                                                                                        <span class="text-primary font-monospace fs-5">@ViewBag.ReferenceCode</span>
+                                                                                                                                                                                                    </div>
+                                                                                                                                                                                                }
+                                                                                                                                                                                            </div>
+                                                                                                                                                                                        </div>
+                                                                                                                                                                                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                }
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <form asp-controller="Home" asp-action="SubmitServerManagement" method="post"
+                                                                                                                                                                                  id="serverManagementForm">
+                                                                                                                                                                                @Html.AntiForgeryToken()
+
+                                                                                                                                                                                <div class="row g-3">
+                                                                                                                                                                                    <!-- Full name -->
+                                                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                                                        <label asp-for="FullName" class="form-label">
+                                                                                                                                                                                            Full name <span class="required-star">*</span>
+                                                                                                                                                                                        </label>
+                                                                                                                                                                                        <input asp-for="FullName" class="form-control" placeholder="e.g. Ramesh Chandra"
+                                                                                                                                                                                               required />
+                                                                                                                                                                                        <span asp-validation-for="FullName" class="text-danger small"></span>
+                                                                                                                                                                                    </div>
+
+                                                                                                                                                                                    <!-- Email -->
+                                                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                                                        <label asp-for="Email" class="form-label">
+                                                                                                                                                                                            Email <span class="required-star">*</span>
+                                                                                                                                                                                        </label>
+                                                                                                                                                                                        <input asp-for="Email" type="email" class="form-control" placeholder="name@company.com"
+                                                                                                                                                                                               required />
+                                                                                                                                                                                        <span asp-validation-for="Email" class="text-danger small"></span>
+                                                                                                                                                                                    </div>
+
+                                                                                                                                                                                    <!-- Phone -->
+                                                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                                                        <label asp-for="Phone" class="form-label">
+                                                                                                                                                                                            Phone <span class="required-star">*</span>
+                                                                                                                                                                                        </label>
+                                                                                                                                                                                        <input asp-for="Phone" type="tel" class="form-control" placeholder="+91 7401 6666 33"
+                                                                                                                                                                                               required />
+                                                                                                                                                                                        <span asp-validation-for="Phone" class="text-danger small"></span>
+                                                                                                                                                                                    </div>
+
+                                                                                                                                                                                    <!-- Company -->
+                                                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                                                        <label asp-for="Company" class="form-label">
+                                                                                                                                                                                            Company
+                                                                                                                                                                                        </label>
+                                                                                                                                                                                        <input asp-for="Company" class="form-control" placeholder="Company or organization" />
+                                                                                                                                                                                        <span asp-validation-for="Company" class="text-danger small"></span>
+                                                                                                                                                                                    </div>
+
+                                                                                                                                                                                    <!-- Where is your server hosted? -->
+                                                        <div class="col-md-6">
+                                                            <label asp-for="HostedWhere" class="form-label">
+                                                                Where is your server hosted? <span class="required-star">*</span>
+                                                            </label>
+                                                            <select asp-for="HostedWhere" id="hostedWhereSelect" class="form-select" required>
+                                                                <option value="SuperCloudServer">SuperCloudServers.com</option>
+                                                                <option value="Another provider">Another provider</option>
+                                                                <option value="I do not have a server yet">I do not have a server yet</option>
+                                                            </select>
+                                                            <span asp-validation-for="HostedWhere" class="text-danger small"></span>
+                                                        </div>
+
+                                                        <!-- Support level -->
+                                                        <div class="col-md-6">
+                                                            <label asp-for="SupportLevel" class="form-label">
+                                                                Support level
+                                                            </label>
+                                                            <select asp-for="SupportLevel" id="supportLevelSelect" class="form-select">
+                                                                <option value="Essential">Essential</option>
+                                                                <option value="Business" selected>Business</option>
+                                                                <option value="Complete">Complete</option>
+                                                                <option value="Not sure">Not sure</option>
+                                                            </select>
+                                                            <span asp-validation-for="SupportLevel" class="text-danger small"></span>
+                                                        </div>
+
+                                                        <!-- Provider Name (Shown conditionally if Another provider) -->
+                                                        <div class="col-12 d-none" id="providerNameWrapper">
+                                                            <label asp-for="ProviderName" class="form-label">
+                                                                Provider name
+                                                            </label>
+                                                            <input asp-for="ProviderName" class="form-control"
+                                                                   placeholder="e.g. AWS, DigitalOcean, GoDaddy, Hetzner, etc." />
+                                                            <span asp-validation-for="ProviderName" class="text-danger small"></span>
+                                                        </div>
+
+                                                        <!-- What do you need help with? -->
+                                                        <div class="col-12">
+                                                            <label asp-for="HelpNeeded" class="form-label">
+                                                                What do you need help with?
+                                                            </label>
+                                                            <textarea asp-for="HelpNeeded" class="form-control" rows="3"
+                                                                      placeholder="Tell us what runs on the server and any problems you face (e.g. slow database, frequent crashes, high CPU)..."></textarea>
+                                                            <div class="form-text text-muted">Hint: Tell us what runs on the server and any problems you face. Please do NOT share passwords in this form.</div>
+                                                            <span asp-validation-for="HelpNeeded" class="text-danger small"></span>
+                                                        </div>
+
+                                                        <!-- Consent Checkbox -->
+                                                        <div class="col-12">
+                                                            <div class="form-check">
+                                                                <input asp-for="Consent" class="form-check-input" type="checkbox" />
+                                                                <label asp-for="Consent" class="form-check-label text-secondary small">
+                                                                    I would like to be contacted about my enquiry, and to receive offers and promotions from SuperCloudServers by email and WhatsApp.
+                                                                </label>
+                                                            </div>
+                                                            <span asp-validation-for="Consent" class="text-danger small d-block"></span>
+                                                        </div>
+
+                                                        <!-- Submit Button -->
+                                                                                                                                                                                                    <div class="col-12 text-center mt-4">
+                                                                                                                                                                                                        <button type="submit" class="btn btn-primary-scs btn-lg px-5 py-3 fs-5"
+                                                                                                                                                                                                                id="mgmtSubmitBtn">
+                                                                                                                                                                                                            <span>Request a Callback</span> <i class="bi bi-arrow-right"></i>
+                                                                                                                                                                                                        </button>
+                                                                                                                                                                                                        
+                                                                                                                                                                                                    </div>
+                                                                                                                                                                                                </div>
+                                                                                                                                                                                            </form>
+                                                                                                                                                                                        </div>
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+                                                                                                                                                                        </section>
+
+@section Scripts {
+                                                                                                                                                                            <script>
+                                                                                                                                                                                document.addEventListener('DOMContentLoaded', () => {
+                                                                                                                                                                                    const hostedWhere = document.getElementById('hostedWhereSelect');
+                                                                                                                                                                                    const providerWrapper = document.getElementById('providerNameWrapper');
+
+                                                                                                                                                                                    function checkProvider() {
+                                                                                                                                                                                        if (hostedWhere && providerWrapper) {
+                                                                                                                                                                                            if (hostedWhere.value === 'Another provider') {
+                                                                                                                                                                                                providerWrapper.classList.remove('d-none');
+                                                                                                                                                                                            } else {
+                                                                                                                                                                                                providerWrapper.classList.add('d-none');
+                                                                                                                                                                                            }
+                                                                                                                                                                                        }
+                                                                                                                                                                                    }
+
+                                                                                                                                                                                    hostedWhere?.addEventListener('change', checkProvider);
+                                                                                                                                                                                    checkProvider();
+
+                                                                                                                                                                                    // Support level selection buttons
+                                                                                                                                                                                    const selectMgmtBtns = document.querySelectorAll('.select-mgmt-plan');
+                                                                                                                                                                                    const supportSelect = document.getElementById('supportLevelSelect');
+                                                                                                                                                                                    selectMgmtBtns.forEach(btn => {
+                                                                                                                                                                                        btn.addEventListener('click', (e) => {
+                                                                                                                                                                                            const level = btn.getAttribute('data-level');
+                                                                                                                                                                                            if (supportSelect && level) {
+                                                                                                                                                                                                supportSelect.value = level;
+                                                                                                                                                                                            }
+                                                                                                                                                                                        });
+                                                                                                                                                                                    });
+                                                                                                                                                                                });
+                                                                                                                                                                            </script>
+                                                                                                                                                                        }

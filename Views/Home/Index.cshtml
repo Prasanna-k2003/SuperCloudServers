@@ -1,0 +1,1589 @@
+@model supercloudserver.Models.HomeViewModel
+@{
+    ViewData["Title"] = "Windows & Linux Cloud Server Hosting in India | SuperCloudServers.com";
+    ViewData["MetaDescription"] = "Get a Windows or Linux cloud server on dedicated hardware, deployed in minutes. Instant scaling, 24x7 support and a 30-day money-back guarantee. Plans from ₹250/month.";
+    ViewData["MetaKeywords"] = "cloud server hosting, windows cloud hosting, linux cloud hosting, cloud server hosting providers India, dynamic cloud servers, cloud web hosting, scalable cloud server, managed cloud server";
+}
+
+<!-- =========================================================================
+     1. HERO SECTION
+     ========================================================================= -->
+<section class="hero-section" id="overview">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="hero-pill">
+                    <i class="bi bi-shield-check"></i> Dedicated Hardware, Never Shared
+                </div>
+                <h1 class="hero-title">
+                    Cloud Servers That <span class="text-primary">Grow When You Do</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Launch a powerful, private cloud server in minutes. Pick the resources you need today, add more
+                    tomorrow, and pay only for what you use.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mb-4">
+                    <a href="#plans" class="btn btn-primary-scs fs-6">
+                        <i class="bi bi-grid-fill"></i> View Cloud Plans
+                    </a>
+                </div>
+
+                <div class="hero-trust-bar">
+                    <div class="hero-trust-item">
+                        <i class="bi bi-shield-check text-success"></i> 30-day money-back guarantee
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-headset text-primary"></i> 24x7x365 support
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-cpu-fill text-info"></i> Dedicated hardware, never shared
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-activity text-warning"></i> 99.999% SLA
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cloud Infrastructure Visual Presentation with Integrated 3-Step Process -->
+            <div class="col-lg-6">
+                <div class="hero-datacenter-wrapper">
+                    <div class="hero-datacenter-card">
+                        <!-- Datacenter Graphic -->
+                        <img src="~/images/home-cloud-hero.jpg" asp-append-version="true"
+                             alt="High Performance Enterprise Cloud Infrastructure" class="hero-datacenter-img" />
+
+                        <!-- Top Floating Status Pill -->
+                        <div class="hero-datacenter-top-pill">
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="server-status-dot"></span>
+                                <span class="fw-semibold">High-Speed Cloud Infrastructure</span>
+                            </div>
+                            <span class="badge-stat">
+                                <i class="bi bi-shield-check text-success me-1"></i> 99.999% SLA
+                            </span>
+                        </div>
+
+                        <!-- Integrated 3-Step Process in Banner -->
+                        <div class="hero-banner-stepper">
+                            <div class="stepper-header">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="stepper-tag">How It Works</span>
+                                    <span class="stepper-heading">Get Started in Three Steps</span>
+                                </div>
+                                <span class="stepper-subtext text-white-50 small d-none d-sm-inline">
+                                    <i class="bi bi-clock-history text-info me-1"></i> Go live in minutes
+                                </span>
+                            </div>
+
+                            <div class="stepper-items-grid">
+                                <!-- Step 1 -->
+                                <a href="#plans" class="stepper-step-item" title="Choose a plan - Select project size">
+                                    <span class="stepper-step-num">1</span>
+                                    <div class="stepper-step-body">
+                                        <span class="stepper-step-title">Choose a plan</span>
+                                        <span class="stepper-step-desc">Select project size</span>
+                                    </div>
+                                </a>
+
+                                <!-- Step 2 -->
+                                <a href="#get-started" class="stepper-step-item" title="Configure server - Pick OS & add-ons">
+                                    <span class="stepper-step-num">2</span>
+                                    <div class="stepper-step-body">
+                                        <span class="stepper-step-title">Configure server</span>
+                                        <span class="stepper-step-desc">Pick OS & add-ons</span>
+                                    </div>
+                                </a>
+
+                                <!-- Step 3 -->
+                                <a href="#get-started" class="stepper-step-item" title="Go live - Ready in minutes">
+                                    <span class="stepper-step-num">3</span>
+                                    <div class="stepper-step-body">
+                                        <span class="stepper-step-title">Go live</span>
+                                        <span class="stepper-step-desc">Ready in minutes</span>
+                                    </div>
+                                </a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     2. WHY CHOOSE SUPERCLOUDSERVER CLOUD SERVERS?
+     ========================================================================= -->
+<section class="py-5" id="benefits">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Key Benefits</span>
+            <h2 class="section-title">Why Choose SuperCloudServers.com Cloud Servers?</h2>
+            <p class="section-subtitle">
+                Engineered for maximum reliability, speed, and elasticity without shared hosting limits.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Benefit 1: Performance without the wait -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-lightning-charge-fill"></i>
+                    </div>
+                    <h4>Performance without the wait</h4>
+                    <p>
+                        Fast NVMe storage and modern processors keep pages and apps responsive at peak hours.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 2: Resources that are truly yours -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-pie-chart-fill"></i>
+                    </div>
+                    <h4>Resources that are truly yours</h4>
+                    <p>
+                        Dedicated CPU and RAM reserved for your server with zero noisy-neighbour throttling.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 3: Scale in a few clicks -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <h4>Scale in a few clicks</h4>
+                    <p>
+                        Upgrade CPU, memory or storage from your dashboard with no rebuild or downtime.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 4: Built-in protection -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-shield-lock-fill"></i>
+                    </div>
+                    <h4>Built-in protection</h4>
+                    <p>
+                        Firewall controls, regular backups and active monitoring keep your services online.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 5: Real people, any hour -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+                    <h4>Real people, any hour</h4>
+                    <p>
+                        Our engineers are available 24×7 to help with setup, tuning and troubleshooting.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 6: Automatic Failover -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-layers-fill"></i>
+                    </div>
+                    <h4>Automatic Failover</h4>
+                    <p>
+                        If a hardware node drops, another node picks up your workload automatically.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 7: Cloud Load Balancing -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-diagram-3-fill"></i>
+                    </div>
+                    <h4>Cloud Load Balancing</h4>
+                    <p>
+                        Distribute incoming traffic across cloud instances to keep responses fast.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 8: Horizontal Scale-Out Capacity -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-boxes"></i>
+                    </div>
+                    <h4>Horizontal Scale-Out Capacity</h4>
+                    <p>
+                        Add cloud instances as demand grows instead of scaling only a single server.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 9: Workload-Optimised Compute Profiles -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-cpu-fill"></i>
+                    </div>
+                    <h4>Workload-Optimised Compute Profiles</h4>
+                    <p>
+                        Pick compute, memory or storage-focused profiles tailored to your workload.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 10: Regional Deployment Options -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <h4>Regional Deployment Options</h4>
+                    <p>
+                        Deploy in available regions to place workloads closer to your end users.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 11: One-Click Application Deployment -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-rocket-takeoff-fill"></i>
+                    </div>
+                    <h4>One-Click Application Deployment</h4>
+                    <p>
+                        Launch supported apps from ready templates to speed up initial server setup.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 12: Flexible Cloud Billing Options -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-calendar2-check-fill"></i>
+                    </div>
+                    <h4>Flexible Cloud Billing Options</h4>
+                    <p>
+                        Choose supported hourly or monthly billing to match infrastructure with usage.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     3. CLOUD SERVER PLANS & PRICING
+     ========================================================================= -->
+<section class="pricing-section" id="plans">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Plans &amp; Pricing</span>
+            <h2 class="section-title">Cloud Server Plans That Match Your Workload</h2>
+            <p class="section-subtitle">
+                Every plan runs on dedicated hardware with reserved CPU and RAM, fast NVMe storage and automatic failover.
+                Start with the size you need today and move up in a few clicks when your traffic grows.
+            </p>
+        </div>
+
+        <!-- Controls: Platform Switcher & Billing Term Switcher -->
+        <div class="d-flex flex-column align-items-center mb-4">
+            <!-- Platform Tabs Switcher (Linux / Windows) -->
+            <div class="platform-pill-toggle mb-3">
+                <button type="button" class="platform-btn active" data-platform="Linux" id="tab-btn-linux">
+                    <i class="bi bi-ubuntu text-primary"></i> Linux Cloud Server
+                </button>
+                <button type="button" class="platform-btn" data-platform="Windows" id="tab-btn-windows">
+                    <i class="bi bi-windows text-info"></i> Windows Cloud Server
+                </button>
+            </div>
+
+            <!-- Billing Cycle Switcher (Monthly or Yearly) -->
+            <div class="billing-term-pill-toggle p-1 bg-white border rounded-pill shadow-sm d-inline-flex gap-1 justify-content-center">
+                <button type="button" class="btn btn-sm rounded-pill billing-cycle-btn px-4 py-2" data-cycle="monthly">
+                    <span>Monthly</span>
+                </button>
+                <button type="button" class="btn btn-sm rounded-pill billing-cycle-btn px-4 py-2 active" data-cycle="yearly">
+                    <span>Yearly</span>
+                    <span class="badge bg-success text-white ms-2 small">Save 20%</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Customer Savings Highlights Strip -->
+        <div class="savings-highlights-strip mb-5">
+            <div class="row g-2 justify-content-center text-center">
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="savings-chip">
+                        <i class="bi bi-gift-fill text-primary me-2"></i> Save 20% on all yearly cloud server plans
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="savings-chip" id="savings-chip-scale">
+                        <i class="bi bi-cash-stack text-success me-2"></i> Save ₹36,000/yr on Corporate plan
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="savings-chip">
+                        <i class="bi bi-shield-lock-fill text-info me-2"></i> Lock in your price for a full year
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 1: Linux Cloud Server Plans (3 Tiers) -->
+        <div id="linux-plans-view">
+            <div class="row g-4 justify-content-center">
+                @foreach (var plan in Model.LinuxPlans)
+                {
+                    <div class="col-lg-4 col-md-6">
+                        <div class="pricing-card h-100 d-flex flex-column">
+                            <div class="plan-header text-center">
+                                <h3 class="plan-name">@plan.Name.ToUpper()</h3>
+                                <p class="plan-tagline">@plan.Tagline</p>
+
+                                <div class="plan-price-box text-center"
+                                     data-inr-monthly="@plan.PriceMonthlyInr"
+                                     data-inr-normal-monthly="@plan.NormalPriceMonthlyInr"
+                                     data-inr-annual="@plan.PriceAnnualInr"
+                                     data-inr-normal-annual="@plan.NormalAnnualInr">
+                                    <div class="plan-crossed-price text-muted text-decoration-line-through small mb-1">₹@plan.NormalAnnualInr.ToString("N0")</div>
+                                    <div class="d-flex align-items-baseline justify-content-center flex-wrap gap-1">
+                                        <span class="plan-currency">₹</span>
+                                        <span class="plan-amount">@plan.PriceAnnualInr.ToString("N0")</span>
+                                        <span class="plan-period">/ year</span>
+                                    </div>
+                                    <div class="mt-2">
+                                        <span class="plan-save-pill-badge">Save 20%</span>
+                                    </div>
+                                    <p class="plan-price-note text-muted mt-2 mb-0">Yearly billing is shown with a 20% saving. Pay monthly or yearly. Storage and bandwidth are shown on each package.</p>
+                                </div>
+
+                                <div class="plan-specs-summary specs-grid-4 text-start">
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-cpu"></i> Processor</span>
+                                        <span class="spec-val">@plan.VCpu</span>
+                                    </div>
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-memory"></i> RAM</span>
+                                        <span class="spec-val">@plan.Ram</span>
+                                    </div>
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-hdd-rack"></i> Storage</span>
+                                        <span class="spec-val">@plan.DiskSpace</span>
+                                    </div>
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-arrow-left-right"></i> Bandwidth</span>
+                                        <span class="spec-val">@plan.DataTransfer</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul class="plan-features-list flex-grow-1">
+                                @foreach (var feat in plan.Highlights)
+                                {
+                                    var iconClass = feat.Contains("vCPU") || feat.Contains("RAM") ? "bi-cpu"
+                                        : feat.Contains("Disk") || feat.Contains("Bandwidth") ? "bi-hdd-network"
+                                        : feat.Contains("Dedicated IP") ? "bi-globe2"
+                                        : feat.Contains("Ubuntu") || feat.Contains("SSH") ? "bi-terminal"
+                                        : feat.Contains("cPanel") ? "bi-window-desktop"
+                                        : feat.Contains("Scaling") ? "bi-graph-up-arrow"
+                                        : feat.Contains("Failover") ? "bi-arrow-repeat"
+                                        : feat.Contains("Firewall") || feat.Contains("Malware") ? "bi-shield-check"
+                                        : "bi-headset";
+                                    <li>
+                                        <span class="feature-icon-box"><i class="bi @iconClass"></i></span>
+                                        <span>@feat</span>
+                                    </li>
+                                }
+                            </ul>
+
+                            <button type="button"
+                                    class="btn btn-primary-scs w-100 justify-content-center select-plan-trigger"
+                                    data-platform="Linux"
+                                    data-plan="@plan.Name"
+                                    data-inr-monthly="@plan.PriceMonthlyInr"
+                                    data-inr-annual="@plan.PriceAnnualInr">
+                                <span>Buy Now</span> <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Tab 2: Windows Cloud Server Plans (3 Tiers) -->
+        <div id="windows-plans-view" class="d-none">
+            <div class="row g-4 justify-content-center">
+                @foreach (var plan in Model.WindowsPlans)
+                {
+                    <div class="col-lg-4 col-md-6">
+                        <div class="pricing-card h-100 d-flex flex-column">
+                            <div class="plan-header text-center">
+                                <h3 class="plan-name">@plan.Name.ToUpper()</h3>
+                                <p class="plan-tagline">@plan.Tagline</p>
+
+                                <div class="plan-price-box text-center"
+                                     data-inr-monthly="@plan.PriceMonthlyInr"
+                                     data-inr-normal-monthly="@plan.NormalPriceMonthlyInr"
+                                     data-inr-annual="@plan.PriceAnnualInr"
+                                     data-inr-normal-annual="@plan.NormalAnnualInr">
+                                    <div class="plan-crossed-price text-muted text-decoration-line-through small mb-1">₹@plan.NormalAnnualInr.ToString("N0")</div>
+                                    <div class="d-flex align-items-baseline justify-content-center flex-wrap gap-1">
+                                        <span class="plan-currency">₹</span>
+                                        <span class="plan-amount">@plan.PriceAnnualInr.ToString("N0")</span>
+                                        <span class="plan-period">/ year</span>
+                                    </div>
+                                    <div class="mt-2">
+                                        <span class="plan-save-pill-badge">Save 20%</span>
+                                    </div>
+                                    <p class="plan-price-note text-muted mt-2 mb-0">Yearly billing is shown with a 20% saving. Pay monthly or yearly. Storage and bandwidth are shown on each package.</p>
+                                </div>
+
+                                <div class="plan-specs-summary specs-grid-4 text-start">
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-cpu"></i> Processor</span>
+                                        <span class="spec-val">@plan.VCpu</span>
+                                    </div>
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-memory"></i> RAM</span>
+                                        <span class="spec-val">@plan.Ram</span>
+                                    </div>
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-hdd-rack"></i> Storage</span>
+                                        <span class="spec-val">@plan.DiskSpace</span>
+                                    </div>
+                                    <div class="spec-item">
+                                        <span class="spec-label"><i class="bi bi-arrow-left-right"></i> Bandwidth</span>
+                                        <span class="spec-val">@plan.DataTransfer</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul class="plan-features-list flex-grow-1">
+                                @foreach (var feat in plan.Highlights)
+                                {
+                                    var iconClass = feat.Contains("vCPU") || feat.Contains("RAM") ? "bi-cpu"
+                                        : feat.Contains("Disk") || feat.Contains("Bandwidth") ? "bi-hdd-network"
+                                        : feat.Contains("Dedicated IP") ? "bi-globe2"
+                                        : feat.Contains("Windows") || feat.Contains("RDP") ? "bi-windows"
+                                        : feat.Contains("ASP.NET") || feat.Contains("IIS") || feat.Contains("SQL") ? "bi-code-slash"
+                                        : feat.Contains("Failover") ? "bi-arrow-repeat"
+                                        : feat.Contains("DNS") ? "bi-diagram-3"
+                                        : "bi-headset";
+                                    <li>
+                                        <span class="feature-icon-box"><i class="bi @iconClass"></i></span>
+                                        <span>@feat</span>
+                                    </li>
+                                }
+                            </ul>
+
+                            <button type="button"
+                                    class="btn btn-primary-scs w-100 justify-content-center select-plan-trigger"
+                                    data-platform="Windows"
+                                    data-plan="@plan.Name"
+                                    data-inr-monthly="@plan.PriceMonthlyInr"
+                                    data-inr-annual="@plan.PriceAnnualInr">
+                                <span>Buy Now</span> <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Custom Enterprise Setup Banner -->
+        <div class="custom-quote-banner mt-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <span class="badge bg-primary text-white mb-2 px-3 py-1">Custom Infrastructure</span>
+                    <h3 class="fw-bold mb-2 text-white">Need more power? Custom quote for larger or dedicated setups.</h3>
+                    <p class="text-secondary mb-0">
+                        We build custom high-capacity cloud clusters, multi-node load balanced setups, and dedicated database servers tailored to your specific enterprise traffic.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="#calculator" class="btn btn-primary-scs">
+                        <i class="bi bi-calculator"></i> Calculate Custom Price
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- =========================================================================
+     4. INTERACTIVE CLOUD RESOURCE CALCULATOR
+     ========================================================================= -->
+                                        <section class="py-5" id="calculator">
+                                            <div class="container py-4">
+                                                <div class="section-header">
+                                                    <span class="section-tag">Resource Sizing</span>
+                                                    <h2 class="section-title">Interactive Cloud Price Calculator</h2>
+                                                    <p class="section-subtitle">
+                                                        Estimate the monthly investment for CPU, RAM, disk space, and bandwidth allocations.
+                                                    </p>
+                                                </div>
+
+                                                <div class="d-flex justify-content-center mb-4">
+                                                    <div class="platform-pill-toggle">
+                                                        <button type="button" class="platform-btn active" data-platform="Linux" id="calc-tab-btn-linux">
+                                                            <i class="bi bi-ubuntu text-primary"></i> Linux Cloud Server
+                                                        </button>
+                                                        <button type="button" class="platform-btn" data-platform="Windows" id="calc-tab-btn-windows">
+                                                            <i class="bi bi-windows text-info"></i> Windows Cloud Server
+                                                        </button>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row justify-content-center">
+                                                    <div class="col-lg-10">
+                                                        <div class="calculator-card">
+                                                            <div class="row g-4 align-items-center">
+                                                                <div class="col-lg-7">
+                                                                    <!-- vCPU Slider -->
+                                                                    <div class="mb-4">
+                                                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                                                            <label class="fw-bold fs-6"><i class="bi bi-cpu text-primary me-2"></i> Dedicated vCPU cores</label>
+                                                                            <span id="calc-cpu-val" class="badge bg-primary px-3 py-2 fs-6">2 vCPUs</span>
+                                                                        </div>
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-cpu" min="2" max="6" step="1" value="2">
+                                                                        <div class="d-flex justify-content-between text-secondary small" id="calc-cpu-scale">
+                                                                            <span>2 Cores</span>
+                                                                            <span>4 Cores</span>
+                                                                            <span>6 Cores</span>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- RAM Slider -->
+                                                                    <div class="mb-4">
+                                                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                                                            <label class="fw-bold fs-6"><i class="bi bi-memory text-info me-2"></i> Guaranteed RAM</label>
+                                                                            <span id="calc-ram-val" class="badge bg-info text-dark px-3 py-2 fs-6">2 GB RAM</span>
+                                                                        </div>
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-ram" min="2" max="32" step="2" value="2">
+                                                                        <div class="d-flex justify-content-between text-secondary small" id="calc-ram-scale">
+                                                                            <span>2 GB</span>
+                                                                            <span>8 GB</span>
+                                                                            <span>16 GB</span>
+                                                                            <span>32 GB</span>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Disk Slider -->
+                                                                    <div class="mb-4">
+                                                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                                                            <label class="fw-bold fs-6"><i class="bi bi-device-hdd text-warning me-2"></i> Disk space</label>
+                                                                            <span id="calc-disk-val" class="badge bg-warning text-dark px-3 py-2 fs-6">20 GB</span>
+                                                                        </div>
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-disk" min="20" max="240" step="20" value="20">
+                                                                        <div class="d-flex justify-content-between text-secondary small" id="calc-disk-scale">
+                                                                            <span>20 GB</span>
+                                                                            <span>100 GB</span>
+                                                                            <span>240 GB</span>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <!-- Bandwidth Slider -->
+                                                                    <div class="mb-2">
+                                                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                                                            <label class="fw-bold fs-6"><i class="bi bi-speedometer2 text-primary me-2"></i> Bandwidth</label>
+                                                                            <span id="calc-bw-val" class="badge bg-primary px-3 py-2 fs-6">2 TB</span>
+                                                                        </div>
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-bw" min="2" max="10" step="1" value="2">
+                                                                        <div class="d-flex justify-content-between text-secondary small" id="calc-bw-scale">
+                                                                            <span>2 TB</span>
+                                                                            <span>5 TB</span>
+                                                                            <span>10 TB</span>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+
+                                                                <!-- Price summary column -->
+                                                                <div class="col-lg-5 text-center border-start border-secondary border-opacity-25 ps-lg-4">
+                                                                    <span class="text-uppercase small fw-bold text-secondary">Estimated investment</span>
+                                                                    <div id="calc-price-wrapper">
+                                                                        <div class="my-3 d-inline-flex align-items-baseline justify-content-center flex-wrap gap-2">
+                                                                            <span class="fs-2 fw-bold text-primary" id="calc-currency-symbol">₹</span>
+                                                                            <span class="display-4 fw-extrabold text-white" id="calc-total-price">1,500</span>
+                                                                            <span class="text-secondary" id="calc-period-label">/ month</span>
+                                                                        </div>
+                                                                    </div>
+                                                                    <p class="small text-secondary mb-4" id="calc-billing-note">
+                                                                        Monthly price for the package that matches your selected configuration. Storage and bandwidth are shown on each package.
+                                                                    </p>
+                                                                    <button type="button" class="btn btn-primary-scs w-100 justify-content-center mt-2"
+                                                                            id="calc-apply-btn">
+                                                                        <i class="bi bi-check2-circle"></i> Start With This Plan
+                                                                    </button>
+                                                                </div>
+                                                                                </div>
+                                                                            </div>
+
+
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </section>
+
+                                                            <!-- =========================================================================
+     5. SERVER MANAGEMENT & SERVER MIGRATION (TABBED)
+     ========================================================================= -->
+<section class="py-5" id="management">
+    <div class="container py-4">
+        <!-- Anchor for #support or #migration URLs -->
+        <span id="support" class="d-block position-relative" style="top: -90px; visibility: hidden;"></span>
+        <span id="migration" class="d-block position-relative" style="top: -90px; visibility: hidden;"></span>
+
+        <!-- Tab Navigation Buttons -->
+        <div class="d-flex justify-content-center mb-5">
+            <ul class="nav comparison-tabs-nav" id="servicesTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="server-management-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-server-management" type="button" role="tab"
+                            aria-controls="tab-server-management" aria-selected="true">
+                        <i class="bi bi-gear-wide-connected text-primary"></i> Server Management
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="server-migration-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-server-migration" type="button" role="tab"
+                            aria-controls="tab-server-migration" aria-selected="false">
+                        <i class="bi bi-arrow-left-right text-primary"></i> Server Migration
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content" id="servicesTabsContent">
+            <!-- TAB 1: SERVER MANAGEMENT -->
+            <div class="tab-pane fade show active" id="tab-server-management" role="tabpanel" aria-labelledby="server-management-tab">
+                <div class="section-header">
+                    <span class="section-tag">Management Level</span>
+                    <h2 class="section-title">Choose Your Level of Management</h2>
+                    <p class="section-subtitle">
+                        Select between complete administrative autonomy or full white-glove engineering support.
+                    </p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- Self-Managed -->
+                    <div class="col-lg-5 col-md-6">
+                        <div class="mgmt-card self-managed">
+                            <span class="mgmt-badge self"><i class="bi bi-terminal-fill me-2"></i>Self Managed</span>
+                            <h3 class="fw-bold mb-3">You Hold the Keys</h3>
+                            <p class="text-secondary mb-4">
+                                Install your own software, configure the stack your way and manage updates on your schedule.
+                                Ideal for developers and system administrators.
+                            </p>
+                            <ul class="plan-features-list mb-4">
+                                <li><i class="bi bi-check-circle-fill"></i> Full administrative & root/SSH control</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Install any custom software, libraries, and frameworks</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Manage custom cron jobs and daemons</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 24x7 infrastructure and network monitoring</li>
+                            </ul>
+                            <a href="#plans" class="btn btn-cyan-scs w-100 justify-content-center">Choose a Plan</a>
+                        </div>
+                    </div>
+
+                    <!-- Fully Managed -->
+                    <div class="col-lg-5 col-md-6">
+                        <div class="mgmt-card fully-managed">
+                            <span class="mgmt-badge fully"><i class="bi bi-shield-check me-2"></i>Fully Managed</span>
+                            <h3 class="fw-bold mb-3">Hands-Off Server Care</h3>
+                            <p class="text-secondary mb-4">
+                                Our engineers handle server setup, security patches, monitoring and performance tuning, so you
+                                can concentrate on your business instead of your infrastructure.
+                            </p>
+                            <ul class="plan-features-list mb-4">
+                                <li><i class="bi bi-check-circle-fill"></i> 24x7 proactive monitoring & rapid incident response</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Security hardening, firewall rules & OS patch management</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Database optimization & web server fine-tuning</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Dedicated engineer assistance & backup checks</li>
+                            </ul>
+                            <a asp-controller="Home" asp-action="ServerManagement"
+                               class="btn btn-primary-scs w-100 justify-content-center">
+                                <span>Explore Server Management Services</span> <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: SERVER MIGRATION -->
+            <div class="tab-pane fade" id="tab-server-migration" role="tabpanel" aria-labelledby="server-migration-tab">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <span class="section-tag">24x7x365 Help</span>
+                        <h2 class="section-title">Support Server Migration</h2>
+                        <p class="text-secondary mb-4">
+                            Our support team is available 24x7x365 to guide you through setup and day-to-day management. Reach
+                            us by phone, chat, support ticket or our enquiry form. Our team can help transfer your website, applications
+                            and databases smoothly.
+                        </p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div class="p-3 border rounded-3 bg-white shadow-sm">
+                                    <i class="bi bi-telephone-inbound-fill text-primary fs-4 mb-2 d-block"></i>
+                                    <h6 class="fw-bold mb-1">Direct Phone Support</h6>
+                                    <a href="tel:+917401666633" class="text-primary fw-bold">+91 7401 6666 33</a>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 border rounded-3 bg-white shadow-sm">
+                                    <i class="bi bi-chat-square-text-fill text-info fs-4 mb-2 d-block"></i>
+                                    <h6 class="fw-bold mb-1">Online Enquiry Form</h6>
+                                    <a href="#get-started" class="text-primary fw-bold small">Submit a request online</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-3 bg-primary bg-opacity-10 border border-primary border-opacity-25">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <i class="bi bi-box-arrow-in-right text-primary"></i>
+                                <strong class="text-primary">Need a complete website or server transfer?</strong>
+                            </div>
+                            <p class="small text-secondary mb-2">
+                                We move websites, databases, email inboxes and configurations with careful planning, testing,
+                                and minimal downtime.
+                            </p>
+                            <a asp-controller="Home" asp-action="ServerMigration" class="btn btn-sm btn-primary-scs">
+                                <span>View Migration Services & Request Move</span> <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Migration Summary Card -->
+                    <div class="col-lg-6">
+                        <div class="bg-light p-4 p-lg-5 rounded-4 border">
+                            <h5 class="fw-bold mb-4">How Our Migration Process Works</h5>
+
+                            <div class="d-flex gap-3 mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold"
+                                     style="width: 36px; height: 36px; flex-shrink: 0;">1</div>
+                                <div>
+                                    <strong class="d-block text-dark">Discovery & Plan</strong>
+                                    <span class="text-secondary small">Share your current server details, databases and email.
+                                        We plan a quiet period for the switch.</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex gap-3 mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold"
+                                     style="width: 36px; height: 36px; flex-shrink: 0;">2</div>
+                                <div>
+                                    <strong class="d-block text-dark">Copy Data Across</strong>
+                                    <span class="text-secondary small">We build the new server and copy your data without
+                                        touching or disrupting the original live site.</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex gap-3 mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold"
+                                     style="width: 36px; height: 36px; flex-shrink: 0;">3</div>
+                                <div>
+                                    <strong class="d-block text-dark">Test Pages & Services</strong>
+                                    <span class="text-secondary small">We verify pages, forms, databases and email on the new
+                                        server before anyone else sees it.</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex gap-3">
+                                <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center fw-bold"
+                                     style="width: 36px; height: 36px; flex-shrink: 0;">4</div>
+                                <div>
+                                    <strong class="d-block text-dark">Switch & Support</strong>
+                                    <span class="text-secondary small">We update DNS, monitor closely, and keep your old server
+                                        available as a rollback safety net.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     6. SECURITY, WHAT IS INCLUDED & WHO IS IT FOR (TABBED)
+     ========================================================================= -->
+<section class="py-5 bg-light" id="features">
+    <div class="container py-4">
+        <!-- Anchor for #security URL -->
+        <span id="security" class="d-block position-relative" style="top: -90px; visibility: hidden;"></span>
+
+        <!-- Tab Navigation Buttons -->
+        <div class="d-flex justify-content-center mb-4">
+            <ul class="nav comparison-tabs-nav" id="featureTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="security-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-security" type="button" role="tab" aria-controls="tab-security"
+                            aria-selected="true">
+                        <i class="bi bi-shield-check text-primary"></i> Security &amp; Reliability
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="included-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-included" type="button" role="tab" aria-controls="tab-included"
+                            aria-selected="false">
+                        <i class="bi bi-grid-fill text-primary"></i> What Is Included
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="usecases-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-usecases" type="button" role="tab" aria-controls="tab-usecases"
+                            aria-selected="false">
+                        <i class="bi bi-people-fill text-primary"></i> Who Is It For?
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content" id="featuresTabContent">
+            <!-- TAB 1: Security & Reliability -->
+            <div class="tab-pane fade show active" id="tab-security" role="tabpanel" aria-labelledby="security-tab">
+                <div class="row align-items-start g-5">
+                    <div class="col-lg-6">
+                        <span class="section-tag">SECURITY &amp; RELIABILITY</span>
+                        <h2 class="section-title">Built-In Protection for Critical Workloads</h2>
+                        <p class="text-secondary mb-4">
+                            Your data sits on mirrored (RAID 1) drives and is spread across several servers, so one hardware
+                            fault does not take your service offline; if a server drops, another picks up the load
+                            automatically. ClamAV scans for viruses, spam filtering protects your mail, and you control the
+                            firewall settings for your package. Password-protected directories, secure FTP, IP blocking and
+                            hotlink protection add account-level control. Backups run every 5 days.
+                        </p>
+
+                        <div class="d-flex flex-column gap-3">
+                            <div class="security-list-item">
+                                <span class="security-list-icon"><i class="bi bi-shield-fill-check"></i></span>
+                                <div>
+                                    <h6 class="fw-bold mb-1">ClamAV &amp; Spam Filtering</h6>
+                                    <p class="text-secondary small mb-0">Automated virus scanning and proactive spam defence help protect incoming and outgoing mail and supported workloads.</p>
+                                </div>
+                            </div>
+
+                            <div class="security-list-item">
+                                <span class="security-list-icon"><i class="bi bi-hdd-network-fill"></i></span>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Mirrored (RAID 1) Drives &amp; Backups Every 5 Days</h6>
+                                    <p class="text-secondary small mb-0">Mirrored storage and scheduled five-day backups help protect data against drive failure and support recovery.</p>
+                                </div>
+                            </div>
+
+                            <div class="security-list-item">
+                                <span class="security-list-icon"><i class="bi bi-lock-fill"></i></span>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Account-Level Security Controls</h6>
+                                    <p class="text-secondary small mb-0">Account-level controls help manage access to protected directories, IP restrictions and other available security settings.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="bg-white p-4 p-lg-5 rounded-4 border shadow-sm">
+                            <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom">
+                                <div>
+                                    <span class="text-muted small text-uppercase fw-bold">Platform Architecture</span>
+                                    <h3 class="fw-extrabold text-primary mb-0">Security at a Glance</h3>
+                                </div>
+                                <i class="bi bi-shield-lock-fill text-primary display-5"></i>
+                            </div>
+
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <span class="d-block h4 fw-bold text-dark mb-1">99.999% SLA</span>
+                                        <small class="text-muted fw-bold">Service Level Agreement</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <span class="d-block h4 fw-bold text-dark mb-1">RAID 1</span>
+                                        <small class="text-muted fw-bold">Mirrored Storage</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <span class="d-block h4 fw-bold text-dark mb-1">5-Day Cycle</span>
+                                        <small class="text-muted fw-bold">Five-Day Backup Cycle</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <span class="d-block h4 fw-bold text-dark mb-1">&lt; 15 Minutes</span>
+                                        <small class="text-muted fw-bold">Under 15-Minute Deployment</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <span class="d-block h4 fw-bold text-dark mb-1">24×7 Support</span>
+                                        <small class="text-muted fw-bold">Real Human Support</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 bg-light rounded-3 text-center">
+                                        <span class="d-block h4 fw-bold text-dark mb-1">Failover</span>
+                                        <small class="text-muted fw-bold">Multi-Node Redundancy</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: What Is Included With Every Cloud Server -->
+            <div class="tab-pane fade" id="tab-included" role="tabpanel" aria-labelledby="included-tab">
+                <div class="section-header">
+                    <span class="section-tag">Features in Detail</span>
+                    <h2 class="section-title">What Is Included With Every Cloud Server</h2>
+                    <p class="section-subtitle">
+                        Hardware and platform features designed to deliver sustained performance, high availability, and complete operational control.
+                    </p>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-cpu"></i>
+                            <span>Dedicated vCPU Cores</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-gpu-card"></i>
+                            <span>Server-Grade Processors</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-memory"></i>
+                            <span>Dedicated RAM</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-hdd-rack"></i>
+                            <span>Mirrored NVMe SSD Storage</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-activity"></i>
+                            <span>Unmetered Bandwidth</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-globe2"></i>
+                            <span>Dedicated IPv4 Addresses</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-window-desktop"></i>
+                            <span>cPanel &amp; Management Tools</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-terminal"></i>
+                            <span>Root &amp; Administrator Access</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-headset"></i>
+                            <span>Free Migration &amp; 24×7 Support</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-braces"></i>
+                            <span>API-Based Cloud Server Management</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-disc"></i>
+                            <span>Custom OS Image &amp; ISO Deployment</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="included-row-card">
+                            <i class="bi bi-hdd-stack"></i>
+                            <span>Expandable Block Storage Volumes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: Who Is a Cloud Server For? (Use Cases) -->
+            <div class="tab-pane fade" id="tab-usecases" role="tabpanel" aria-labelledby="usecases-tab">
+                <div class="section-header">
+                    <span class="section-tag">USE CASES</span>
+                    <h2 class="section-title">Who Is a Cloud Server For?</h2>
+                    <p class="section-subtitle">
+                        Engineered for workloads where reliability, dedicated compute, and instant scaling matter.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card">
+                            <i class="use-case-icon bi bi-cart3"></i>
+                            <h5 class="fw-bold mb-2 text-dark">Online Stores</h5>
+                            <p class="text-secondary small mb-0">Online stores that need steady speed during sales and festive traffic spikes.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card">
+                            <i class="use-case-icon bi bi-buildings"></i>
+                            <h5 class="fw-bold mb-2 text-dark">Businesses & Agencies</h5>
+                            <p class="text-secondary small mb-0">Businesses and agencies hosting multiple client websites in one place with cPanel and predictable performance.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card">
+                            <i class="use-case-icon bi bi-code-square"></i>
+                            <h5 class="fw-bold mb-2 text-dark">Developers & Start-ups</h5>
+                            <p class="text-secondary small mb-0">Developers and start-ups building, testing and launching applications on modern runtimes.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card">
+                            <i class="use-case-icon bi bi-cloud"></i>
+                            <h5 class="fw-bold mb-2 text-dark">SaaS & Web App Owners</h5>
+                            <p class="text-secondary small mb-0">SaaS and web app owners who need predictable performance and room to scale as users grow.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card">
+                            <i class="use-case-icon bi bi-database"></i>
+                            <h5 class="fw-bold mb-2 text-dark">Databases, CRMs & ERPs</h5>
+                            <p class="text-secondary small mb-0">Teams running databases, CRMs or ERP tools that require dedicated resources and zero noisy neighbors.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="use-case-card">
+                            <i class="use-case-icon bi bi-graph-up-arrow"></i>
+                            <h5 class="fw-bold mb-2 text-dark">Growing Websites</h5>
+                            <p class="text-secondary small mb-0">Growing websites that have outgrown shared hosting and need guaranteed CPU and RAM.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     7. INFRASTRUCTURE & PLATFORM COMPARISON (TABBED)
+     ========================================================================= -->
+                                                                                <section class="py-5" id="compare">
+    <div class="container py-4">
+        <!-- Tab Navigation Buttons -->
+        <div class="d-flex justify-content-center mb-4">
+            <ul class="nav comparison-tabs-nav" id="comparisonTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="platform-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-platform" type="button" role="tab" aria-controls="tab-platform"
+                            aria-selected="true">
+                        <i class="bi bi-cpu text-primary"></i> Linux or Windows?
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="architecture-tab" data-bs-toggle="pill"
+                            data-bs-target="#tab-architecture" type="button" role="tab" aria-controls="tab-architecture"
+                            aria-selected="false">
+                        <i class="bi bi-hdd-network text-primary"></i> Dedicated vs. Cloud Server
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content" id="comparisonTabContent">
+            <!-- TAB 1: Linux or Windows? Choose Your Platform -->
+            <div class="tab-pane fade show active" id="tab-platform" role="tabpanel" aria-labelledby="platform-tab">
+                <div class="section-header">
+                    <span class="section-tag">Choosing a Platform</span>
+                    <h2 class="section-title">Linux or Windows? Choose Your Platform</h2>
+                    <p class="section-subtitle">
+                        Select the operating system that fits your application framework, development stack, and workload requirements.
+                    </p>
+                </div>
+
+                <div class="scs-table-wrapper mb-4">
+                    <div class="table-responsive">
+                        <table class="table scs-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 25%;">Feature</th>
+                                    <th class="highlight-col" style="width: 37.5%;"><i class="bi bi-ubuntu text-primary me-2"></i> Linux Cloud Server</th>
+                                    <th style="width: 37.5%;"><i class="bi bi-windows text-info me-2"></i> Windows Cloud Server</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">Operating System</td>
+                                    <td class="highlight-col">Linux</td>
+                                    <td>Windows Server</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Web Applications</td>
+                                    <td class="highlight-col">PHP, Python, Perl</td>
+                                    <td>ASP.NET, .NET</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Web Server</td>
+                                    <td class="highlight-col">Apache / Nginx</td>
+                                    <td>IIS</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Database</td>
+                                    <td class="highlight-col">MySQL</td>
+                                    <td>Microsoft SQL Server</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Server Management</td>
+                                    <td class="highlight-col">SSH / Command Line (if enabled)</td>
+                                    <td>Remote Desktop (if enabled)</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Software Support</td>
+                                    <td class="highlight-col">Linux-based applications</td>
+                                    <td>Windows-based applications</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Best For</td>
+                                    <td class="highlight-col">Websites, blogs and online stores</td>
+                                    <td>Business applications and corporate websites</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Main Benefit</td>
+                                    <td class="highlight-col">Works well with open-source applications</td>
+                                    <td>Works well with Microsoft applications</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Action</td>
+                                    <td class="highlight-col">
+                                        <a href="#plans" class="btn btn-sm btn-primary-scs select-platform-tab-btn" data-platform="Linux">Choose Linux Plan</a>
+                                    </td>
+                                    <td>
+                                        <a href="#plans" class="btn btn-sm btn-cyan-scs select-platform-tab-btn" data-platform="Windows">Choose Windows Plan</a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: Dedicated Server vs. Cloud Server -->
+            <div class="tab-pane fade" id="tab-architecture" role="tabpanel" aria-labelledby="architecture-tab">
+                <div class="section-header">
+                    <span class="section-tag">Architectural Comparison</span>
+                    <h2 class="section-title">Dedicated Server vs. Cloud Server</h2>
+                    <p class="section-subtitle">
+                        Compare the infrastructure, performance, scalability and management options to find the right server environment for your workload.
+                    </p>
+                </div>
+
+                <div class="scs-table-wrapper mb-4">
+                    <div class="table-responsive">
+                        <table class="table scs-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 22%;">Comparison Criteria</th>
+                                    <th style="width: 39%;"><i class="bi bi-server me-2"></i> Dedicated Server</th>
+                                    <th style="width: 39%;" class="highlight-col"><i class="bi bi-cloud-check-fill text-primary me-2"></i> Cloud Server</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">Infrastructure</td>
+                                    <td>A physical server is assigned exclusively to your workload.</td>
+                                    <td class="highlight-col">Virtual server resources are delivered through a cloud infrastructure built across a pool or cluster of physical hardware.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Resource allocation</td>
+                                    <td>CPU, RAM and storage are tied to the specifications of the assigned machine.</td>
+                                    <td class="highlight-col">CPU, RAM and storage can be provisioned as virtual resources, depending on the cloud platform and selected plan.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Performance</td>
+                                    <td>Provides consistent access to the assigned physical hardware and can suit sustained, resource-intensive workloads.</td>
+                                    <td class="highlight-col">Performance depends on the allocated resources, underlying infrastructure and workload; resources can be adjusted as requirements change.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Deployment</td>
+                                    <td>Requires server provisioning and hardware preparation before the environment is ready.</td>
+                                    <td class="highlight-col">Virtual instances can typically be provisioned much faster through the cloud platform.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Scalability</td>
+                                    <td>Scaling usually requires a hardware upgrade, additional server or migration.</td>
+                                    <td class="highlight-col">Resources can generally be scaled by adjusting the virtual server configuration.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">High availability</td>
+                                    <td>High availability requires additional servers, failover systems or a separate redundancy design.</td>
+                                    <td class="highlight-col">Cloud platforms can support redundancy and failover across infrastructure when these features are configured and included.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Hardware failure</td>
+                                    <td>A hardware issue may interrupt service until repair or failover to a backup system.</td>
+                                    <td class="highlight-col">A cloud platform with suitable redundancy may restart or move workloads to healthy infrastructure; behaviour depends on its configuration.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Maintenance</td>
+                                    <td>Physical hardware maintenance and upgrades need to be planned around the assigned server.</td>
+                                    <td class="highlight-col">The cloud provider manages the underlying physical infrastructure; customers remain responsible for their operating system and applications unless managed support is included.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Backup and recovery</td>
+                                    <td>Backup and disaster recovery need to be planned and configured separately.</td>
+                                    <td class="highlight-col">Cloud environments can integrate snapshots, backups and recovery options, subject to the services configured.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Resource flexibility</td>
+                                    <td>Available capacity is limited to the installed hardware unless the server is upgraded.</td>
+                                    <td class="highlight-col">Virtual resources can be adjusted more flexibly to respond to changing workload requirements.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Control and access</td>
+                                    <td>Typically provides full administrator or root-level control over the dedicated machine.</td>
+                                    <td class="highlight-col">Can provide root or administrator access to the virtual server, depending on the hosting plan and management model.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Isolation</td>
+                                    <td>The physical server is assigned to one customer, providing single-tenant hardware isolation.</td>
+                                    <td class="highlight-col">Isolation is provided at the virtualization and platform level; the underlying physical infrastructure may be shared.</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Best suited for</td>
+                                    <td>Consistent, resource-intensive workloads that require dedicated physical hardware and predictable capacity.</td>
+                                    <td class="highlight-col">Growing applications, changing workloads and services that benefit from flexible resources and configured redundancy.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     14. FREQUENTLY ASKED QUESTIONS (FAQS)
+     ========================================================================= -->
+                                                                                                                                                            <section class="py-5" id="faq">
+                                <div class="container py-4">
+                                                                                                                                                                    <div class="section-header">
+                                                                                                                                                                        <span class="section-tag">GOT QUESTIONS?</span>
+                                                                                                                                                                        <h2 class="section-title">Frequently Asked Questions</h2>
+                                                                                                                                                                        <p class="section-subtitle">
+                                                                                                                                                                            Clear, transparent answers about our cloud architecture, payment options, backups, and migration
+                                                                                                                                                                            support.
+                                                                                                                                                                        </p>
+                                                                                                                                                                    </div>
+
+                                                                                                                                                                    <!-- FAQ Search Input -->
+                                                                                                                                                                    <div class="faq-search-wrapper mb-4">
+                                                                                                                                                                        <i class="bi bi-search faq-search-icon"></i>
+                                                                                                                                                                        <input type="text" id="faqSearch" class="form-control form-control-lg faq-search-input"
+                                                                                                                                                                               placeholder="Search FAQs (e.g., VPS, backups, upgrade, SSH)..." />
+                                                                                                                                                                    </div>
+
+                                                                                                                                                                    <!-- FAQ Category Filter Pills -->
+                                                                                                                                                                    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                                                                                                                                                                        <button type="button" class="btn faq-cat-pill active rounded-pill" data-category="All">All FAQs</button>
+                                                                                                                                                                        <button type="button" class="btn faq-cat-pill rounded-pill" data-category="General">General</button>
+                                                                                                                                                                        <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Plans & Billing">Plans &
+                                                                                                                                                                            Billing</button>
+                                                                                                                                                                            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Technical">Technical</button>
+                                                                                                                                                                            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Security & Migration">Security &
+                                                                                                                                                                                Migration</button>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                            <!-- FAQ Accordion -->
+                                                <div class="row justify-content-center">
+                                                                                                                                                                                <div class="col-lg-9">
+                                                                                                                                                                                    <div class="accordion accordion-scs" id="faqAccordion">
+                                                                                                                                                                                        @for (int i = 0; i < Model.Faqs.Count; i++)
+                                                                                                                                                                                        {
+                                                                                                                                                                                            var faq = Model.Faqs[i];
+                                                                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="@faq.Category">
+                                                                                                                                                                                                <h2 class="accordion-header" id="heading-@faq.Id">
+                                                                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                                                                            data-bs-target="#collapse-@faq.Id" aria-expanded="false"
+                                                                                                                                                                                                            aria-controls="collapse-@faq.Id">
+                                                                                                                                                                                                        @faq.Question
+                                                                                                                                                                                                    </button>
+                                                                                                                                                                                                </h2>
+                                                                                                                                                                                                <div id="collapse-@faq.Id" class="accordion-collapse collapse" aria-labelledby="heading-@faq.Id"
+                                                                                                                                                                                                     data-bs-parent="#faqAccordion">
+                                                                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                                                                        @faq.Answer
+                                                                                                                                                                                                    </div>
+                                                                                                                                                                                                </div>
+                                                                                                                                                                                            </div>
+                                                                                                                                                                                        }
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+                                                                                                                                                                        </div>
+                                                                                                                                                                    </section>
+
+                                                                                                                                                                    <!-- =========================================================================
+     10. READY TO MOVE TO THE CLOUD? (CTA)
+     ========================================================================= -->
+                                                                                                                                                                    <section class="py-5">
+                                                                                                                                                                        <div class="container">
+                                                                                                                                                                            <div class="cta-banner">
+                                                                                                                                                                                <h2 class="display-6 fw-extrabold mb-3 text-white">Ready to move to the cloud?</h2>
+                                                                                                                                                                                <p class="fs-5 text-white-50 max-w-700 mx-auto mb-4" style="max-width: 680px;">
+                                                                                                                                                                                    Start with a plan that fits today and grow without limits. Not sure which one to choose? Our experts
+                                                                                                                                                                                    will recommend the right setup, free of charge.
+                                                                                                                                                                                </p>
+                                                                                                                                                                                <div class="d-flex flex-wrap justify-content-center gap-3">
+                                                                                                                                                                                    <a href="#get-started" class="btn btn-light text-primary fw-bold px-4 py-3 rounded-pill fs-6 shadow">
+                                                                                                                                                                                        <i class="bi bi-rocket-takeoff-fill me-1"></i> Get in Touch
+                                                                                                                                                                                    </a>
+                                                                                                                                                                                    <a href="https://wa.me/917401666633?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Cloud%20Servers%20on%20SuperCloudServers.com." target="_blank" rel="noopener" class="btn btn-outline-light fw-bold px-4 py-3 rounded-pill fs-6">
+                                                                                                                                                                                        <i class="bi bi-grid-3x3-gap-fill me-1"></i> WhatsApp Us
+                                                                                                                                                                                    </a>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+                                                                                                                                                                        </div>
+                                                                                                                                                                    </section>
+
+<!-- =========================================================================
+     11. DIRECT SETUP - GET STARTED FORM
+     ========================================================================= -->
+                                                                                                                                                                    <section class="py-5 bg-light" id="get-started">
+                                        <div class="container py-4">
+                                                <div class="row justify-content-center">
+                                                                                                                                                                                <div class="col-lg-8">
+                                                                                                                                                                                    <div class="form-card">
+                                                                                                                                                                                        <div class="text-center mb-4">
+                                                                                                                                                                                            <span class="section-tag">Direct Setup</span>
+                                                                                                                                                                                            <h2 class="fw-bold mb-2">Get started</h2>
+                                                                                                                                                                                            <p class="text-secondary">
+                                                                                                                                                                                                Tell us what you need and our team will set up your cloud server and answer your questions.
+                                                                                                                                                                                                Fields marked <span class="text-danger">*</span> are required.
+                                                                                                                                                                                            </p>
+                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                        <!-- Dynamic Feedback Message Area -->
+                                                                                                                                                                                        <div id="submitFeedback">
+                                                                                                                                                                                            @if (!string.IsNullOrEmpty(Model.SubmissionMessage))
+                                                                                                                                                                                            {
+                                                                                                                                                                                                <div class="alert @(Model.SubmissionStatus == "SUCCESS" ? "alert-success" : "alert-danger") alert-dismissible fade show p-4 rounded-4 shadow-sm mb-4"
+                                                                                                                                                                                                     role="alert">
+                                                                                                                                                                                                    <div class="d-flex align-items-start gap-3">
+                                                                                                                                                                                                        <i
+                                                                                                                                                                                                        class="bi @(Model.SubmissionStatus == "SUCCESS" ? "bi-check-circle-fill text-success" : "bi-exclamation-triangle-fill text-danger") fs-2 flex-shrink-0"></i>
+                                                                                                                                                                                                        <div>
+                                                                                                                                                                                                            <h5 class="alert-heading fw-bold mb-1">
+                                                                                                                                                                                                                @(Model.SubmissionStatus == "SUCCESS" ? "Request Submitted Successfully!" :
+                                                                                                                                                                                       "Submission Notice")
+                                                                                                                                                                                                            </h5>
+                                                                                                                                                                                                            <p class="mb-2">@Model.SubmissionMessage</p>
+                                                                                                                                                                                                            @if (!string.IsNullOrEmpty(Model.ReferenceCode))
+                                                                                                                                                                                                            {
+                                                                                                                                                                                                                <div
+                                                                                                                                                                                                                    class="bg-white p-2 px-3 rounded-3 border d-inline-block text-dark fw-bold mb-2">
+                                                                                                                                                                                                                    <small class="text-muted text-uppercase d-block"
+                                                                                                                                                                                                                           style="font-size: 0.7rem;">Tracking Reference</small>
+                                                                                                                                                                                                                    <span class="text-primary font-monospace fs-5">@Model.ReferenceCode</span>
+                                                                                                                                                                                                                </div>
+                                                                                                                                                                                                            }
+                                                                                                                                                                                                        </div>
+                                                                                                                                                                                                    </div>
+                                                                                                                                                                                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                                                                                                                                                                                </div>
+                                                                                                                                                                                            }
+                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                        <form asp-controller="Home" asp-action="SubmitRequest" method="post" id="getStartedForm">
+                                                                                                                                                                                            @Html.AntiForgeryToken()
+
+                                                                                                                                                                                            <div class="row g-3">
+                                                                                                                                                                                                <!-- Full Name -->
+                                                                                                                                                                                                <div class="col-md-6">
+                                                                                                                                                                                                    <label asp-for="FormModel.FullName" class="form-label">
+                                                                                                                                                                                                        Full Name <span class="required-star">*</span>
+                                                                                                                                                                                                    </label>
+                                                                                                                                                                                                    <input asp-for="FormModel.FullName" class="form-control" placeholder="e.g. Rajesh Kumar"
+                                                                                                                                                                                                           required />
+                                                                                                                                                                                                    <span asp-validation-for="FormModel.FullName" class="text-danger small"></span>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                <!-- Email -->
+                                                                                                                                                                                                <div class="col-md-6">
+                                                                                                                                                                                                    <label asp-for="FormModel.Email" class="form-label">
+                                                                                                                                                                                                        Email <span class="required-star">*</span>
+                                                                                                                                                                                                    </label>
+                                                                                                                                                                                                    <input asp-for="FormModel.Email" type="email" class="form-control"
+                                                                                                                                                                                                           placeholder="name@company.com" required />
+                                                                                                                                                                                                    <span asp-validation-for="FormModel.Email" class="text-danger small"></span>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                <!-- Phone Number -->
+                                                                                                                                                                                                <div class="col-md-6">
+                                                                                                                                                                                                    <label asp-for="FormModel.Phone" class="form-label">
+                                                                                                                                                                                                        Phone Number <span class="required-star">*</span>
+                                                                                                                                                                                                    </label>
+                                                                                                                                                                                                    <input asp-for="FormModel.Phone" type="tel" class="form-control"
+                                                                                                                                                                                                           placeholder="+91 7401 6666 33" required />
+                                                                                                                                                                                                    <span asp-validation-for="FormModel.Phone" class="text-danger small"></span>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                <!-- Company Name -->
+                                                                                                                                                                                                <div class="col-md-6">
+                                                                                                                                                                                                    <label asp-for="FormModel.Company" class="form-label">
+                                                                                                                                                                                                        Company Name
+                                                                                                                                                                                                    </label>
+                                                                                                                                                                                                    <input asp-for="FormModel.Company" class="form-control"
+                                                                                                                                                                                                           placeholder="Company or organization" />
+                                                                                                                                                                                                    <span asp-validation-for="FormModel.Company" class="text-danger small"></span>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                <!-- Message -->
+                                                                                                                                                                                                <div class="col-12">
+                                                                                                                                                                                                    <label asp-for="FormModel.Message" class="form-label">
+                                                                                                                                                                                                        Message
+                                                                                                                                                                                                    </label>
+                                                                                                                                                                                                    <textarea asp-for="FormModel.Message" class="form-control" rows="4"
+                                                                                                                                                                                                              placeholder="Tell us about your project or technical requirements..."></textarea>
+                                                                                                                                                                                                    <span asp-validation-for="FormModel.Message" class="text-danger small"></span>
+                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                <!-- Hidden platform & plan to retain selection context -->
+                                                                                                                                                                                                <input type="hidden" asp-for="FormModel.Platform" id="FormModel_Platform" value="Linux" />
+                                                                                                                                                                                                <input type="hidden" asp-for="FormModel.Plan" id="FormModel_Plan"
+                                                                                                                                                                                                       value="Launch (₹250/month)" />
+
+                                                                                                                                                                                                <!-- Consent Checkbox -->
+                                                                    <div class="col-12">
+                                                                        <div class="form-check">
+                                                                            <input asp-for="FormModel.Consent" class="form-check-input" type="checkbox" />
+                                                                            <label asp-for="FormModel.Consent" class="form-check-label text-secondary small">
+                                                                                I would like to be contacted about my enquiry, and to receive offers and promotions from SuperCloudServers by email and WhatsApp.
+                                                                            </label>
+                                                                        </div>
+                                                                        <span asp-validation-for="FormModel.Consent" class="text-danger small d-block"></span>
+                                                                    </div>
+
+                                                                    <!-- Submit Button -->
+                                                                                                                                                                                                <div class="col-12 text-center mt-4">
+                                                                                                                                                                                                    <button type="submit" class="btn btn-primary-scs btn-lg px-5 py-3 fs-5" id="submitBtn">
+                                                                                                                                                                                                        <span>Get started</span> <i class="bi bi-arrow-right"></i>
+                                                                                                                                                                                                    </button>
+                                                                                                                                                                                                </div>
+                                                                                                                                                                                            </div>
+                                                                                                                                                                                        </form>
+                                                                                                                                                                                    </div>
+                                                                                                                                                                                </div>
+                                                                                                                                                                            </div>
+                                                                                                                                                                        </div>
+                                                                                                                                                                    </section>
+
+<!-- =========================================================================
+     12. INTERNATIONAL & INDIAN CLIENTS (CLOUD SERVER PAGE ONLY)
+     ========================================================================= -->
+<section class="py-5 clients-showcase-section" id="clients">
+    <div class="container py-3">
+        <div class="text-center mb-5">
+            <span class="section-tag">OUR CLIENTELE</span>
+            <h2 class="section-title">International &amp; Indian Clients</h2>
+            <p class="section-subtitle mx-auto">Organisations across global and Indian markets relying on our business solutions.</p>
+        </div>
+
+        <!-- International Clients (15 in exact slide order) -->
+        <div class="mb-5">
+            <div class="text-center mb-4">
+                <h3 class="clients-group-heading"><i class="bi bi-globe2 me-2"></i>International Clients</h3>
+            </div>
+            <div class="clients-marquee-wrapper">
+                <div class="clients-marquee-track">
+                    @for (var pass = 0; pass < 2; pass++)
+                    {
+                        <div class="d-flex gap-3 @(pass == 1 ? "clients-marquee-clone" : "")" aria-hidden="@(pass == 1 ? "true" : "false")">
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/vestas.png" alt="Vestas" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/startower.webp" alt="Star Tower and Parts" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide-compact" src="~/images/clients/microsoft.svg" alt="Microsoft" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/redhat.png" alt="Red Hat" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/suse.png" alt="SUSE" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/esab.png" alt="ESAB" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide-compact" src="~/images/clients/valeo.svg" alt="Valeo" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/nvtphybridge.png" alt="NVT Phybridge" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/svm.png" alt="SVM" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/westernunion.png" alt="Western Union" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/uzairways.png" alt="Uzbekistan Airways" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/irishweb.png" alt="Irish Web Solutions" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/vtn-vcash.png" alt="VTN VCASH" /></div>
+                            <div class="client-logo-tile"><img class="logo-dark-box" src="~/images/clients/tph.jpg" alt="TPH The Printing House" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/cleancayman.png" alt="Clean Cayman" /></div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Indian Clients (18 in exact slide order) -->
+        <div>
+            <div class="text-center mb-4">
+                <h3 class="clients-group-heading"><i class="bi bi-geo-alt-fill me-2"></i>Indian Clients</h3>
+            </div>
+            <div class="clients-marquee-wrapper">
+                <div class="clients-marquee-track reverse">
+                    @for (var pass = 0; pass < 2; pass++)
+                    {
+                        <div class="d-flex gap-3 @(pass == 1 ? "clients-marquee-clone" : "")" aria-hidden="@(pass == 1 ? "true" : "false")">
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/tvs.png" alt="TVS Motor" /></div>
+                            <div class="client-logo-tile"><img class="logo-dark-box" src="~/images/clients/mercedes.png" alt="Mercedes-Benz India" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/hyundai.png" alt="Hyundai India" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/vestas.png" alt="Vestas India" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/hindustanmotors.png" alt="Hindustan Motors" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/zoho.png" alt="Zoho" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/icg.webp" alt="Indian Coast Guard" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/congress.webp" alt="Indian National Congress" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/csk.webp" alt="Chennai Super Kings" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/exnora.png" alt="ExNoRa International" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/witco.svg" alt="Witco" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/tatacomm.svg" alt="Tata Communications" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/sunbeam.png" alt="Sunbeam Schools" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/chettinad.png?v=2" alt="Chettinad Group" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/tngov.webp" alt="Government of Tamil Nadu" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/tnpcb.png" alt="TNPCB" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/anjappar.png" alt="Anjappar" /></div>
+                            <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/sdb.png" alt="SDB World" /></div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

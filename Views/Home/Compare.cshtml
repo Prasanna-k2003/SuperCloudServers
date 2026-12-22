@@ -1,0 +1,77 @@
+@model supercloudserver.Models.HomeViewModel
+@{
+    ViewData["Title"] = "Dedicated Server vs. Cloud Server Comparison | SuperCloudServers.com";
+    ViewData["MetaDescription"] = "Compare Dedicated Servers vs Cloud Servers on scalability, setup time, failure recovery, hardware allocation, control and cost. Find the right server for your project.";
+}
+
+<section class="py-5 bg-light">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Infrastructure Comparison</span>
+            <h1 class="section-title">Dedicated Server vs. Cloud Server</h1>
+            <p class="section-subtitle">
+                A transparent, side-by-side comparison to help you understand which infrastructure model matches your performance, scalability, and budget requirements.
+            </p>
+        </div>
+
+        <div class="scs-table-wrapper mb-5">
+            <div class="table-responsive">
+                <table class="table scs-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">Comparison Criteria</th>
+                            <th style="width: 37.5%;" class="text-muted"><i class="bi bi-server me-2"></i> Dedicated Server</th>
+                            <th style="width: 37.5%;" class="highlight-col"><i class="bi bi-cloud-check-fill text-primary me-2"></i> Cloud Server</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold">What you get</td>
+                            <td>An entire physical machine reserved for you</td>
+                            <td class="highlight-col text-primary fw-bold">Reserved CPU and RAM, pooled from several dedicated servers</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Setup time</td>
+                            <td>Hardware is prepared for you; usually hours to days</td>
+                            <td class="highlight-col text-primary fw-bold">Deployed within minutes</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Scalability</td>
+                            <td>Fixed by the machine; a bigger spec usually means a hardware upgrade or a move</td>
+                            <td class="highlight-col text-primary fw-bold">Increase CPU, RAM or storage from the dashboard</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">If hardware fails</td>
+                            <td>Your service depends on one machine unless you pay for a backup setup</td>
+                            <td class="highlight-col text-primary fw-bold">Workloads can move to healthy hardware automatically</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Control</td>
+                            <td>Full root or administrator access</td>
+                            <td class="highlight-col text-primary fw-bold">Root access (or fully managed by experts)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Cost</td>
+                            <td>Higher fixed monthly cost, even when traffic is low</td>
+                            <td class="highlight-col text-primary fw-bold">Starts at ₹250 / month; grow as you need</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Best for</td>
+                            <td>Steady, heavy workloads and strict compliance needs on single-tenant hardware</td>
+                            <td class="highlight-col text-primary fw-bold">Growing, seasonal or business-critical projects that need flexibility and resilience</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a asp-controller="Home" asp-action="Index" class="btn btn-outline-scs me-2">
+                <i class="bi bi-house-door"></i> Back to Overview
+            </a>
+            <a asp-controller="Home" asp-action="Index" asp-fragment="plans" class="btn btn-primary-scs">
+                <i class="bi bi-grid-fill"></i> View Cloud Plans
+            </a>
+        </div>
+    </div>
+</section>

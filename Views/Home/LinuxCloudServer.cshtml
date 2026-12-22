@@ -1,0 +1,916 @@
+@model supercloudserver.Models.HomeViewModel
+@{
+    ViewData["Title"] = "Linux Cloud Server Hosting in India | cPanel, 24x7 Support | SuperCloudServers.com";
+    ViewData["MetaDescription"] = "Host websites, online stores and applications on a Linux cloud server with dedicated hardware, cPanel, automatic failover and 24x7 support. Plans from ₹250/month.";
+    ViewData["MetaKeywords"] = "linux cloud server, linux cloud hosting, linux cloud server hosting India, cPanel cloud hosting, PHP cloud hosting, MySQL cloud hosting, scalable Linux hosting, Linux server with email hosting";
+}
+
+<!-- =========================================================================
+     1. HERO SECTION
+     ========================================================================= -->
+<section class="hero-section" id="linux-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="hero-pill">
+                    <i class="bi bi-ubuntu"></i> High-Performance Linux Cloud Server
+                </div>
+                <h1 class="hero-title">
+                    Linux Cloud Servers for Websites That <span class="text-primary">Can’t Afford to Go Down</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Run your website, store or application on a private Linux cloud server. Your resources are spread across several machines, so one hardware fault doesn’t take you offline, and you can move to a bigger plan whenever your traffic grows.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mb-4">
+                    <a href="#plans" class="btn btn-primary-scs fs-6">
+                        <i class="bi bi-grid-fill"></i> See Linux Plans
+                    </a>
+                    <a href="#get-started" class="btn btn-outline-scs fs-6">
+                        <i class="bi bi-chat-dots-fill"></i> Talk to a Cloud Expert
+                    </a>
+                </div>
+
+                <div class="hero-trust-bar">
+                    <div class="hero-trust-item">
+                        <i class="bi bi-shield-check text-success"></i> 30-day money-back guarantee
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-headset text-primary"></i> 24x7x365 support
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-tag-fill text-warning"></i> Plans from ₹250/month
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-activity text-info"></i> 99.999% SLA
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cloud Infrastructure Visual Presentation -->
+            <div class="col-lg-6">
+                <div class="hero-datacenter-wrapper">
+                    <div class="hero-datacenter-card">
+                        <img src="~/images/home-cloud-hero.jpg" asp-append-version="true" alt="High Performance Enterprise Linux Cloud Infrastructure" class="hero-datacenter-img" />
+                        <div class="hero-datacenter-badge">
+                            <div class="badge-status">
+                                <span class="server-status-dot"></span>
+                                <span>High-Speed Cloud Infrastructure</span>
+                            </div>
+                            <div class="badge-stat">
+                                <i class="bi bi-shield-check text-success me-1"></i> 99.999% SLA
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     2. WHY CHOOSE A LINUX CLOUD SERVER?
+     ========================================================================= -->
+<section class="py-5" id="benefits">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Key Benefits</span>
+            <h2 class="section-title">Why Choose a Linux Cloud Server?</h2>
+            <p class="section-subtitle">
+                Engineered for maximum reliability, speed, and elasticity without shared hosting limits.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Benefit 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-code-slash"></i>
+                    </div>
+                    <h4>A natural fit for open-source</h4>
+                    <p>
+                        Most popular website software, from WordPress and Joomla to online store platforms, is built for Linux and PHP. You get a hosting environment those tools were made for.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-cpu-fill"></i>
+                    </div>
+                    <h4>Resources that stay yours</h4>
+                    <p>
+                        Your cloud server is built on dedicated hardware, so another customer’s traffic spike can’t slow your pages down. Reserved CPU, RAM, and storage always yours.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-hdd-stack-fill"></i>
+                    </div>
+                    <h4>Built to keep running</h4>
+                    <p>
+                        Your data sits on mirrored drives and your workload is spread across several servers. If one machine fails, another takes over automatically with zero downtime.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 4 -->
+            <div class="col-lg-6 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-sliders2"></i>
+                    </div>
+                    <h4>Easy to manage with cPanel</h4>
+                    <p>
+                        cPanel puts your files, email accounts, databases and site statistics behind one simple dashboard, with no command line needed. Full web-based control at your fingertips.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Benefit 5 -->
+            <div class="col-lg-6 col-md-12">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <h4>Room to grow on demand</h4>
+                    <p>
+                        Start small and upgrade to a larger plan whenever your site needs it. Seamless vertical scaling with no migrations, IP changes, or lengthy downtime required.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     3. LINUX CLOUD SERVER PLANS
+     ========================================================================= -->
+<section class="py-5 bg-light" id="plans">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Plans & Pricing</span>
+            <h2 class="section-title">Linux Cloud Server Plans</h2>
+            <p class="section-subtitle">
+                Compare compute, storage, and bandwidth allocations with transparent Indian Rupee and USD rates.
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            @foreach (var plan in Model.LinuxPlans)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card @(plan.IsPopular ? "featured" : "")">
+                        @if (plan.IsPopular)
+                        {
+                            <span class="featured-badge">Most Popular</span>
+                        }
+                        <div class="plan-header">
+                            <h3 class="plan-name">@plan.Name</h3>
+                            <p class="plan-tagline">@plan.Tagline</p>
+
+                            <div class="plan-price-box" data-inr-monthly="@plan.PriceMonthlyInr"
+                                 data-inr-annual="@plan.PriceAnnualInr" data-usd-monthly="@plan.PriceMonthlyUsd"
+                                 data-usd-annual="@plan.PriceAnnualUsd">
+                                <span class="plan-currency">₹</span>
+                                <span class="plan-amount">@plan.PriceMonthlyInr.ToString("N0")</span>
+                                <span class="plan-period">/ month</span>
+                            </div>
+
+                            <div class="plan-save-pill text-center">
+                                <i class="bi bi-tag-fill text-success me-1"></i>
+                                <span class="save-badge-text">@plan.AnnualDiscountBadgeText</span>
+                            </div>
+
+                            <div class="plan-specs-summary specs-grid-4">
+                                <div class="spec-item">
+                                    <span class="spec-label">Processor</span>
+                                    <span class="spec-val">@plan.VCpu</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">RAM</span>
+                                    <span class="spec-val">@plan.Ram</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Storage</span>
+                                    <span class="spec-val">@plan.DiskSpace</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Bandwidth</span>
+                                    <span class="spec-val">@plan.DataTransfer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul class="plan-features-list">
+                            @foreach (var feat in plan.Highlights)
+                            {
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>@feat</span>
+                                </li>
+                            }
+                        </ul>
+
+                        <button type="button"
+                                class="btn @(plan.IsPopular ? "btn-primary-scs" : "btn-outline-scs") w-100 justify-content-center select-plan-trigger"
+                                data-platform="Linux"
+                                data-plan="@(plan.DiskSpace == "Unlimited" ? "Unlimited (₹2,500/month)" : $"{plan.DiskSpace} (₹{plan.PriceMonthlyInr}/month)")">
+                            <span>Buy Now</span> <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="text-center mt-4 text-secondary small">
+            <i class="bi bi-info-circle me-1"></i> All Linux cloud plans include cPanel, automatic node failover, mirrored RAID-1 storage, and 24x7x365 support.
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     4. WHAT IS INCLUDED
+     ========================================================================= -->
+<section class="py-5" id="included">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Enterprise Features</span>
+            <h2 class="section-title">What Is Included with Every Linux Plan</h2>
+            <p class="section-subtitle">
+                Everything you need to deploy, manage, and scale high-traffic websites and applications.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @{
+                var includedItems = new[]
+                {
+                    new { Icon = "bi-server", Title = "Automatic Node Failover", Desc = "Cloud resources pooled across dedicated physical nodes. If one machine fails, another takes over instantly." },
+                    new { Icon = "bi-hdd-network", Title = "Mirrored (RAID 1) Storage", Desc = "Continuous hardware mirroring across fast enterprise NVMe SSDs for zero data loss." },
+                    new { Icon = "bi-window-stack", Title = "cPanel Control Panel", Desc = "The industry standard control panel for managing websites, domains, emails, databases, and cron jobs." },
+                    new { Icon = "bi-globe2", Title = "Free DNS Management", Desc = "Manage DNS zones, parked domains, subdomains, and URL redirection with ease." },
+                    new { Icon = "bi-database-fill-check", Title = "Unlimited MySQL Databases", Desc = "Create and administer fast MySQL/MariaDB databases with integrated phpMyAdmin." },
+                    new { Icon = "bi-folder-symlink", Title = "FTP & Secure SFTP", Desc = "Granular FTP account management, SFTP file transfer, and web-based file manager." },
+                    new { Icon = "bi-envelope-check-fill", Title = "Corporate Email Hosting", Desc = "Complete mail server with POP3, IMAP, SMTP, Roundcube webmail, aliases, and auto-responders." },
+                    new { Icon = "bi-shield-shaded", Title = "Spam & ClamAV Protection", Desc = "Multi-tier anti-spam filtering and real-time ClamAV antivirus scanning on all inbound mail and files." },
+                    new { Icon = "bi-lock-fill", Title = "Directory & IP Security", Desc = "Password-protected directories, IP blocking, leech protection, and hotlink defense." },
+                    new { Icon = "bi-clock-history", Title = "Cron Jobs & Automation", Desc = "Schedule automated command-line scripts, database backups, and scheduled maintenance tasks." },
+                    new { Icon = "bi-bar-chart-line-fill", Title = "cPanel Web Statistics", Desc = "Built-in visitor metrics with AWStats, Webalizer, raw access logs, and bandwidth graphs." },
+                    new { Icon = "bi-patch-check-fill", Title = "SSL Certificates", Desc = "Free automated Let's Encrypt SSL and support for commercial private SSL certificates." },
+                    new { Icon = "bi-router-fill", Title = "Dedicated IP Availability", Desc = "Optional dedicated IPv4 addresses for custom reverse DNS, SSL, and enterprise reputability." },
+                    new { Icon = "bi-arrow-up-circle-fill", Title = "Instant Plan Upgrades", Desc = "Upgrade disk space, bandwidth, and compute specs at any time without data re-upload." },
+                    new { Icon = "bi-headset", Title = "30-Day Money-Back & 24x7 Support", Desc = "Backed by our 30-day money-back guarantee and seasoned Linux systems engineers on call 24x7x365." }
+                };
+            }
+
+            @foreach (var item in includedItems)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon-wrapper">
+                            <i class="bi @item.Icon"></i>
+                        </div>
+                        <h4>@item.Title</h4>
+                        <p>@item.Desc</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     5. TECHNOLOGY AT A GLANCE
+     ========================================================================= -->
+<section class="py-5 bg-light" id="technology">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Specifications</span>
+            <h2 class="section-title">Technology at a Glance</h2>
+            <p class="section-subtitle">
+                A transparent look at the core software stack powering your Linux cloud server.
+            </p>
+        </div>
+
+        <div class="scs-table-wrapper">
+            <div class="table-responsive">
+                <table class="table scs-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">Area</th>
+                            <th style="width: 70%;" class="highlight-col"><i class="bi bi-ubuntu text-primary me-2"></i> What You Get</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold">Operating System</td>
+                            <td class="highlight-col text-primary fw-bold">Enterprise Linux (AlmaLinux / Rocky Linux / CloudLinux OS)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Control Panel</td>
+                            <td class="highlight-col text-primary fw-bold">cPanel & WHM Control Panel</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Programming Languages</td>
+                            <td class="highlight-col text-primary fw-bold">PHP (8.1, 8.2, 8.3), Perl, Python, Ruby on Rails</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Database</td>
+                            <td class="highlight-col text-primary fw-bold">MySQL 8.0 & MariaDB with phpMyAdmin</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Web Server</td>
+                            <td class="highlight-col text-primary fw-bold">Apache HTTP Server / LiteSpeed High-Performance</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Email Protocol</td>
+                            <td class="highlight-col text-primary fw-bold">POP3, IMAP, SMTP, and Roundcube Webmail</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Security</td>
+                            <td class="highlight-col text-primary fw-bold">ClamAV scanning, spam filtering, IP blocking, hotlink protection</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">Access Protocols</td>
+                            <td class="highlight-col text-primary fw-bold">cPanel File Manager, Secure FTP (SFTP), SSH access on request</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     6. WHO IS A LINUX CLOUD SERVER FOR?
+     ========================================================================= -->
+<section class="py-5" id="who-is-it-for">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Use Cases</span>
+            <h2 class="section-title">Who Is a Linux Cloud Server For?</h2>
+            <p class="section-subtitle">
+                Designed to meet the demands of developers, fast-growing companies, and digital agencies.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-wordpress"></i>
+                    </div>
+                    <h4>WordPress & PHP Websites</h4>
+                    <p>
+                        WordPress, Joomla and other PHP websites that need fast response times, database stability, and seamless caching under heavy visitor loads.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-cart-check-fill"></i>
+                    </div>
+                    <h4>Online Stores</h4>
+                    <p>
+                        E-commerce platforms (WooCommerce, Magento, OpenCart) that must stay online during sales, holiday rushes, and promotional marketing spikes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-terminal-fill"></i>
+                    </div>
+                    <h4>Modern Web Applications</h4>
+                    <p>
+                        Python (Django/Flask) and Ruby on Rails applications that require a flexible, customizable Linux environment with custom dependencies.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-envelope-at-fill"></i>
+                    </div>
+                    <h4>Corporate Mail & Web</h4>
+                    <p>
+                        Businesses with email-heavy teams that want unified domain web hosting, corporate mailboxes, and automated anti-spam in a single console.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+                    <h4>Web Designers & Agencies</h4>
+                    <p>
+                        Creative agencies hosting dozens of client sites, granting client cPanel logins while keeping billing and infrastructure unified.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-rocket-takeoff-fill"></i>
+                    </div>
+                    <h4>Growing Platforms</h4>
+                    <p>
+                        Websites that have outgrown the constraints and noisy neighbours of shared hosting and need guaranteed, dedicated hardware resources.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     7. HOW YOUR SERVER STAYS ONLINE
+     ========================================================================= -->
+<section class="py-5 bg-light" id="architecture">
+    <div class="container py-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="section-tag">High Availability Architecture</span>
+                <h2 class="section-title mb-4">How Your Server Stays Online</h2>
+                <p class="fs-5 text-secondary mb-3">
+                    A normal server is a single machine: if it fails, your site goes with it. Your Linux cloud server works differently.
+                </p>
+                <p class="text-secondary mb-4">
+                    Its power comes from several connected servers, and your data is stored on mirrored drives. When one machine has a problem, the others carry its load automatically, so visitors keep seeing your site while the fault is fixed behind the scenes.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#plans" class="btn btn-primary-scs">
+                        <span>Explore Linux Plans</span> <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <a href="#get-started" class="btn btn-outline-scs">
+                        <span>Buy Now</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="bg-white p-4 p-lg-5 rounded-4 border shadow-sm">
+                    <h5 class="fw-bold mb-4 text-dark"><i class="bi bi-check2-all text-primary me-2"></i> Cloud Architecture Highlights</h5>
+                    <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
+                        <li class="d-flex align-items-start gap-3">
+                            <i class="bi bi-shield-check text-success fs-4"></i>
+                            <div>
+                                <strong class="d-block text-dark">Multi-Node Compute Failover</strong>
+                                <span class="text-secondary small">Instant automated hardware failover across redundant cloud compute nodes.</span>
+                            </div>
+                        </li>
+                        <li class="d-flex align-items-start gap-3">
+                            <i class="bi bi-hdd-network text-primary fs-4"></i>
+                            <div>
+                                <strong class="d-block text-dark">Mirrored RAID-1 NVMe Volumes</strong>
+                                <span class="text-secondary small">Synchronous NVMe mirroring protects all databases, emails, and site files.</span>
+                            </div>
+                        </li>
+                        <li class="d-flex align-items-start gap-3">
+                            <i class="bi bi-speedometer text-info fs-4"></i>
+                            <div>
+                                <strong class="d-block text-dark">Tier-III Carrier Neutral Facility</strong>
+                                <span class="text-secondary small">Redundant 2N+1 power, enterprise cooling, and carrier-grade fiber backbones.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     8. GET STARTED IN THREE STEPS
+     ========================================================================= -->
+<section class="py-5" id="steps">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Quick Deployment</span>
+            <h2 class="section-title">Get Started in Three Steps</h2>
+            <p class="section-subtitle">
+                Deploy your dedicated Linux cloud server in minutes.
+            </p>
+        </div>
+
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper mx-auto">
+                        <span class="fw-bold fs-5">1</span>
+                    </div>
+                    <h4>Pick your plan</h4>
+                    <p>
+                        Choose the Linux plan that fits your site today. You can upgrade later at any time as your traffic and storage needs increase.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper mx-auto">
+                        <span class="fw-bold fs-5">2</span>
+                    </div>
+                    <h4>Tell us about your project</h4>
+                    <p>
+                        Fill in the short form below with your domain and any questions. Our engineering team prepares your instance immediately.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper mx-auto">
+                        <span class="fw-bold fs-5">3</span>
+                    </div>
+                    <h4>Go live</h4>
+                    <p>
+                        Log in to cPanel, upload your site or install your application, and our 24x7 team is on hand if you need any assistance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     9. WANT US TO RUN IT FOR YOU? / NOT ON LINUX?
+     ========================================================================= -->
+<section class="py-5 bg-light" id="cross-links">
+    <div class="container py-4">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-gear-wide-connected"></i>
+                    </div>
+                    <h4>Want us to run it for you?</h4>
+                    <p class="mb-3">
+                        If you would rather not handle updates, security and monitoring yourself, add Server Management. Our engineers look after your Linux server around the clock.
+                    </p>
+                    <a asp-controller="Home" asp-action="ServerManagement" class="btn btn-outline-scs btn-sm">
+                        Explore Server Management <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-arrow-repeat"></i>
+                    </div>
+                    <h4>Already hosting elsewhere?</h4>
+                    <p class="mb-3">
+                        Our migration engineers can move your website, databases, email and configuration with zero downtime and zero headaches.
+                    </p>
+                    <a asp-controller="Home" asp-action="ServerMigration" class="btn btn-outline-scs btn-sm">
+                        Request Server Migration <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon-wrapper">
+                        <i class="bi bi-windows"></i>
+                    </div>
+                    <h4>Not on Linux?</h4>
+                    <p class="mb-3">
+                        If your software needs Microsoft technology, ASP.NET, IIS, or Windows Server environment, explore our dedicated Windows Cloud Server plans.
+                    </p>
+                    <a href="/cloud-servers/windows" class="btn btn-outline-scs btn-sm">
+                        View Windows Cloud Servers <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     10. GET STARTED FORM
+     ========================================================================= -->
+<section class="py-5" id="get-started">
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="form-card">
+                    <div class="text-center mb-4">
+                        <span class="section-tag">Direct Setup</span>
+                        <h2 class="fw-bold mb-2">Get started with Linux Cloud Server</h2>
+                        <p class="text-secondary">
+                            Tell us what you need and our team will set up your Linux cloud server and answer your questions.
+                            Fields marked <span class="text-danger">*</span> are required.
+                        </p>
+                    </div>
+
+                    <!-- Dynamic Feedback Message Area -->
+                    <div id="submitFeedback">
+                        @if (!string.IsNullOrEmpty(Model.SubmissionMessage))
+                        {
+                            <div class="alert @(Model.SubmissionStatus == "SUCCESS" ? "alert-success" : "alert-danger") alert-dismissible fade show p-4 rounded-4 shadow-sm mb-4" role="alert">
+                                <div class="d-flex align-items-start gap-3">
+                                    <i class="bi @(Model.SubmissionStatus == "SUCCESS" ? "bi-check-circle-fill text-success" : "bi-exclamation-triangle-fill text-danger") fs-2 flex-shrink-0"></i>
+                                    <div>
+                                        <h5 class="alert-heading fw-bold mb-1">
+                                            @(Model.SubmissionStatus == "SUCCESS" ? "Request Submitted Successfully!" : "Submission Notice")
+                                        </h5>
+                                        <p class="mb-2">@Model.SubmissionMessage</p>
+                                        @if (!string.IsNullOrEmpty(Model.ReferenceCode))
+                                        {
+                                            <div class="bg-white p-2 px-3 rounded-3 border d-inline-block text-dark fw-bold mb-2">
+                                                <small class="text-muted text-uppercase d-block" style="font-size: 0.7rem;">Tracking Reference</small>
+                                                <span class="text-primary font-monospace fs-5">@Model.ReferenceCode</span>
+                                            </div>
+                                        }
+                                    </div>
+                                </div>
+                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                            </div>
+                        }
+                    </div>
+
+                    <form asp-controller="Home" asp-action="SubmitRequest" method="post" id="getStartedForm">
+                        @Html.AntiForgeryToken()
+
+                        <div class="row g-3">
+                            <!-- Full Name -->
+                            <div class="col-md-6">
+                                <label asp-for="FormModel.FullName" class="form-label">
+                                    Full Name <span class="required-star">*</span>
+                                </label>
+                                <input asp-for="FormModel.FullName" class="form-control" placeholder="e.g. Rajesh Kumar" required />
+                                <span asp-validation-for="FormModel.FullName" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-md-6">
+                                <label asp-for="FormModel.Email" class="form-label">
+                                    Email <span class="required-star">*</span>
+                                </label>
+                                <input asp-for="FormModel.Email" type="email" class="form-control" placeholder="name@company.com" required />
+                                <span asp-validation-for="FormModel.Email" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="col-md-6">
+                                <label asp-for="FormModel.Phone" class="form-label">
+                                    Phone Number <span class="required-star">*</span>
+                                </label>
+                                <input asp-for="FormModel.Phone" type="tel" class="form-control" placeholder="+91 7401 6666 33" required />
+                                <span asp-validation-for="FormModel.Phone" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Company Name -->
+                            <div class="col-md-6">
+                                <label asp-for="FormModel.Company" class="form-label">
+                                    Company Name
+                                </label>
+                                <input asp-for="FormModel.Company" class="form-control" placeholder="Company or organization" />
+                                <span asp-validation-for="FormModel.Company" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Hidden Platform & Plan -->
+                            <input type="hidden" asp-for="FormModel.Platform" id="FormModel_Platform" value="Linux" />
+                            <input type="hidden" asp-for="FormModel.Plan" id="FormModel_Plan" value="20 GB (₹500/month)" />
+
+                            <!-- Domain Name -->
+                            <div class="col-12">
+                                <label asp-for="FormModel.DomainName" class="form-label">
+                                    Domain Name
+                                </label>
+                                <input asp-for="FormModel.DomainName" class="form-control" placeholder="yourdomain.com (optional)" />
+                                <span asp-validation-for="FormModel.DomainName" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="col-12">
+                                <label asp-for="FormModel.Message" class="form-label">
+                                    Message
+                                </label>
+                                <textarea asp-for="FormModel.Message" class="form-control" rows="4" placeholder="Tell us about your project or technical requirements..."></textarea>
+                                <span asp-validation-for="FormModel.Message" class="text-danger small"></span>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn btn-primary-scs btn-lg px-5 py-3 fs-5" id="submitBtn">
+                                    <span>Get started</span> <i class="bi bi-arrow-right"></i>
+                                </button>
+                                <div class="mt-3 text-secondary small">
+                                    <i class="bi bi-shield-check text-success me-1"></i> 30-day money-back guarantee · 24x7x365 support
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================================
+     11. FREQUENTLY ASKED QUESTIONS
+     ========================================================================= -->
+<section class="py-5 bg-light" id="faq">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">GOT QUESTIONS?</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">
+                Clear, transparent answers about our Linux cloud architecture, cPanel, backups, and migration support.
+            </p>
+        </div>
+
+        <!-- FAQ Search Input -->
+        <div class="faq-search-wrapper mb-4">
+            <i class="bi bi-search faq-search-icon"></i>
+            <input type="text" id="faqSearch" class="form-control form-control-lg faq-search-input"
+                   placeholder="Search Linux cloud FAQs (e.g., cPanel, WordPress, SSH, backups)..." />
+        </div>
+
+        <!-- FAQ Category Filter Pills -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+            <button type="button" class="btn faq-cat-pill active rounded-pill" data-category="All">All FAQs</button>
+            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="General">General</button>
+            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Technical & cPanel">Technical & cPanel</button>
+            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Plans & Billing">Plans & Billing</button>
+            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Backups & Migration">Backups & Migration</button>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="accordion accordion-scs" id="faqAccordion">
+                    <div class="accordion-item faq-item-entry" data-category="Technical & cPanel">
+                        <h2 class="accordion-header" id="heading-l1">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l1" aria-expanded="false" aria-controls="collapse-l1">
+                                Which Linux distribution do you use?
+                            </button>
+                        </h2>
+                        <div id="collapse-l1" class="accordion-collapse collapse" aria-labelledby="heading-l1" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We run enterprise-grade Linux distributions including AlmaLinux, Rocky Linux, and CloudLinux. These distributions are optimized for high-performance cPanel environments, kernel-level resource isolation, and rock-solid stability.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Technical & cPanel">
+                        <h2 class="accordion-header" id="heading-l2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l2" aria-expanded="false" aria-controls="collapse-l2">
+                                Can I run WordPress on a Linux cloud server?
+                            </button>
+                        </h2>
+                        <div id="collapse-l2" class="accordion-collapse collapse" aria-labelledby="heading-l2" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. WordPress runs on PHP and MySQL, both of which are supported and fully optimized on our Linux cloud servers. You also get one-click WordPress installers, automated updates, and opcode caching for maximum page speed.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Technical & cPanel">
+                        <h2 class="accordion-header" id="heading-l3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l3" aria-expanded="false" aria-controls="collapse-l3">
+                                Is cPanel included?
+                            </button>
+                        </h2>
+                        <div id="collapse-l3" class="accordion-collapse collapse" aria-labelledby="heading-l3" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes, every plan comes with cPanel for managing files, email, databases and domains with zero command-line complexity.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Technical & cPanel">
+                        <h2 class="accordion-header" id="heading-l4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l4" aria-expanded="false" aria-controls="collapse-l4">
+                                Do I get root or SSH access?
+                            </button>
+                        </h2>
+                        <div id="collapse-l4" class="accordion-collapse collapse" aria-labelledby="heading-l4" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Secure FTP (SFTP) and jailed SSH access are available on request for developer accounts. Full dedicated server root environments are available through our custom setups.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Plans & Billing">
+                        <h2 class="accordion-header" id="heading-l5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l5" aria-expanded="false" aria-controls="collapse-l5">
+                                Can I upgrade later?
+                            </button>
+                        </h2>
+                        <div id="collapse-l5" class="accordion-collapse collapse" aria-labelledby="heading-l5" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. You can move to a bigger plan at any time as your site grows. Upgrades take effect immediately with pro-rated billing and zero downtime.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Backups & Migration">
+                        <h2 class="accordion-header" id="heading-l6">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l6" aria-expanded="false" aria-controls="collapse-l6">
+                                How often is my data backed up?
+                            </button>
+                        </h2>
+                        <div id="collapse-l6" class="accordion-collapse collapse" aria-labelledby="heading-l6" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Backups run every 5 days, and your data sits on mirrored drives. You can also generate on-demand backups directly from cPanel at any time.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Technical & cPanel">
+                        <h2 class="accordion-header" id="heading-l7">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l7" aria-expanded="false" aria-controls="collapse-l7">
+                                Is email hosting included?
+                            </button>
+                        </h2>
+                        <div id="collapse-l7" class="accordion-collapse collapse" aria-labelledby="heading-l7" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes, with POP3, IMAP, SMTP and webmail. The number of accounts depends on your plan: 5, 50 or unlimited.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Backups & Migration">
+                        <h2 class="accordion-header" id="heading-l8">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l8" aria-expanded="false" aria-controls="collapse-l8">
+                                Can you help me move my existing site?
+                            </button>
+                        </h2>
+                        <div id="collapse-l8" class="accordion-collapse collapse" aria-labelledby="heading-l8" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes, our team can help transfer your website, files and databases. Free migration is included for eligible annual plans.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="Plans & Billing">
+                        <h2 class="accordion-header" id="heading-l9">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l9" aria-expanded="false" aria-controls="collapse-l9">
+                                What is your refund policy?
+                            </button>
+                        </h2>
+                        <div id="collapse-l9" class="accordion-collapse collapse" aria-labelledby="heading-l9" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Every Linux cloud server comes with a 30-day money-back guarantee. If you are not satisfied for any reason, contact our support team for a full refund of your base hosting fee.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item faq-item-entry" data-category="General">
+                        <h2 class="accordion-header" id="heading-l10">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-l10" aria-expanded="false" aria-controls="collapse-l10">
+                                What is the difference between Linux and Windows cloud servers?
+                            </button>
+                        </h2>
+                        <div id="collapse-l10" class="accordion-collapse collapse" aria-labelledby="heading-l10" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Linux suits PHP, Perl, Python and Ruby on Rails sites and online stores. Windows suits Microsoft-based applications. Both start at ₹250 per month.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     12. FINAL CALL TO ACTION
+     ========================================================================= -->
+<section class="py-5">
+    <div class="container">
+        <div class="cta-banner">
+            <h2 class="display-6 fw-extrabold mb-3 text-white">Ready to host on Linux?</h2>
+            <p class="fs-5 text-white-50 max-w-700 mx-auto mb-4" style="max-width: 680px;">
+                Choose a plan, tell us about your project and your cloud server will be ready in minutes.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#get-started" class="btn btn-light text-primary fw-bold px-4 py-3 rounded-pill fs-6 shadow">
+                    <i class="bi bi-rocket-takeoff-fill me-1"></i> Get in Touch
+                </a>
+                <a href="https://wa.me/917401666633?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Linux%20Cloud%20Servers%20on%20SuperCloudServers.com." target="_blank" rel="noopener" class="btn btn-outline-light fw-bold px-4 py-3 rounded-pill fs-6">
+                    <i class="bi bi-grid-3x3-gap-fill me-1"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

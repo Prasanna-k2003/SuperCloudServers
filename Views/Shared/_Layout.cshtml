@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@(ViewData["Title"] != null ? ViewData["Title"] : "Windows & Linux Cloud Server Hosting in India | SuperCloudServers.com")</title>
+    <meta name="description" content="@(ViewData["MetaDescription"] ?? "Get a Windows or Linux cloud server on dedicated hardware, deployed in minutes. Instant scaling, 24x7 support and a 30-day money-back guarantee. Plans from ₹250/month.")" />
+    <meta name="keywords" content="@(ViewData["MetaKeywords"] ?? "cloud server hosting, windows cloud hosting, linux cloud hosting, cloud server hosting providers India, dynamic cloud servers, cloud web hosting, scalable cloud server, managed cloud server")" />
+    <meta name="author" content="SuperCloudServers.com / Powered by CELEXSA" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="@(ViewData["Title"] ?? "Windows & Linux Cloud Server Hosting in India | SuperCloudServers.com")" />
+    <meta property="og:description" content="@(ViewData["MetaDescription"] ?? "Launch a powerful, private cloud server in minutes. Pick the resources you need today, add more tomorrow, and pay only for what you use.")" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://supercloudserver.com" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <!-- Custom Site CSS -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="top-announcement">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex align-items-center gap-3">
+                <span><i class="bi bi-shield-check text-success me-1"></i> Dedicated Hardware, Never Shared</span>
+                <span class="d-none d-md-inline text-secondary">|</span>
+                <span class="d-none d-md-inline"><i class="bi bi-clock-history text-info me-1"></i> 30-Day Money-Back Guarantee</span>
+                <span class="d-none d-lg-inline text-secondary">|</span>
+                <span class="d-none d-lg-inline"><i class="bi bi-activity text-warning me-1"></i> 99.999% SLA</span>
+            </div>
+            <div class="d-flex align-items-center gap-3 ms-auto">
+                <a href="tel:+917401666633" class="text-light fw-bold"><i class="bi bi-telephone-fill text-primary me-1"></i> 24x7 Sales: +91 7401 6666 33</a>
+                <span class="text-secondary">|</span>
+                <div class="btn-group btn-group-sm" role="group" aria-label="Currency Switcher">
+                    <button type="button" class="btn btn-primary btn-sm px-2 py-0 currency-toggle-btn active" data-currency="INR">₹ INR</button>
+                    <button type="button" class="btn btn-outline-primary btn-sm px-2 py-0 currency-toggle-btn text-white" data-currency="USD">$ USD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar (Simplified 5 items + 1 button) -->
+    <header>
+        <nav class="navbar navbar-expand-lg scs-navbar">
+            <div class="container">
+                <a class="navbar-brand scs-brand" asp-controller="Home" asp-action="Index" aria-label="SuperCloudServers.com Home">
+                    <span class="scs-brand-icon" aria-hidden="true">
+                        <i class="bi bi-cloud-arrow-up-fill"></i>
+                    </span>
+                    <span class="scs-brand-text">
+                        <span class="scs-brand-wordmark">
+                            <span class="scs-brand-super">Super</span><span class="scs-brand-cloud">Cloud</span><span class="scs-brand-server">Servers.com</span>
+                        </span>
+                        <span class="scs-brand-badge">Powered by CELEXSA</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#scsNavbar" aria-controls="scsNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="scsNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <!-- 1. Cloud Server (Home) -->
+                        <li class="nav-item">
+                            <a class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")" asp-controller="Home" asp-action="Index">Cloud Server</a>
+                        </li>
+
+                        <!-- 2. Server Management -->
+                        <li class="nav-item">
+                            <a class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "ServerManagement" ? "active" : "")" asp-controller="Home" asp-action="ServerManagement">Server Management</a>
+                        </li>
+
+                        <!-- 3. Server Migration -->
+                        <li class="nav-item">
+                            <a class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "ServerMigration" ? "active" : "")" asp-controller="Home" asp-action="ServerMigration">Server Migration</a>
+                        </li>
+
+                        <!-- 4. Contact -->
+                        <li class="nav-item">
+                            <a class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Contact" ? "active" : "")" asp-controller="Home" asp-action="Contact">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Single Highlighted Get Started Button -->
+                    <div class="d-flex align-items-center">
+                        <a href="/#get-started" class="btn btn-primary-scs py-2 px-3 fs-6">
+                            <span>Get Started</span> <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Page Body -->
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <!-- Comprehensive Enterprise Footer -->
+    <footer class="scs-footer">
+        <div class="container">
+            <div class="row g-4 mb-2 justify-content-between">
+                <!-- 1. Brand -->
+                <div class="col-lg-4 col-md-12 mb-4 mb-lg-0">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="scs-brand-icon" aria-hidden="true">
+                            <i class="bi bi-cloud-arrow-up-fill"></i>
+                        </span>
+                        <div class="scs-brand-text">
+                            <span class="scs-brand-wordmark">
+                                <span class="scs-brand-super">Super</span><span class="scs-brand-cloud">Cloud</span><span class="scs-brand-server">Servers.com</span>
+                            </span>
+                            <span class="scs-brand-badge text-muted">Powered by CELEXSA</span>
+                        </div>
+                    </div>
+                    <p class="text-secondary small pe-lg-3 mb-0">
+                        SuperCloudServers.com delivers resilient, private cloud servers built on dedicated hardware and not shared between customers. Instant scaling, automatic failover, mirrored (RAID 1) storage, cPanel, and 24x7x365 support.
+                    </p>
+                </div>
+
+                <!-- 2. Super Suite -->
+                <div class="col-lg-3 col-md-4 col-6">
+                    <h5 class="footer-heading">Super Suite</h5>
+                    <ul class="footer-links">
+                        <li><a href="https://supercloudservers.com/" target="_blank" rel="noopener">Cloud Servers</a></li>
+                        <li><a href="https://superftpservers.com/" target="_blank" rel="noopener">FTP Servers</a></li>
+                        <li><span>VPS Servers</span></li>
+                        <li><a href="https://superlinuxservers.com/" target="_blank" rel="noopener">Linux Servers</a></li>
+                        <li><a href="https://superwindowsservers.com/" target="_blank" rel="noopener">Windows Servers</a></li>
+                        <li><a href="https://superemailservers.com/" target="_blank" rel="noopener">Email Servers</a></li>
+                        <li><a href="https://supermailservers.com/" target="_blank" rel="noopener">SMTP Servers</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3. Services -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h5 class="footer-heading">Services</h5>
+                    <ul class="footer-links">
+                        <li><a asp-controller="Home" asp-action="ServerManagement">Server Management</a></li>
+                        <li><a asp-controller="Home" asp-action="ServerMigration">Server Migration</a></li>
+                    </ul>
+                </div>
+
+                <!-- 4. Resources -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h5 class="footer-heading">Resources</h5>
+                    <ul class="footer-links">
+                        <li><a asp-controller="Home" asp-action="Contact" asp-fragment="support">Support</a></li>
+                        <li><a asp-controller="Home" asp-action="Contact" asp-fragment="enquiry">Contact</a></li>
+                        <li><a href="/#plans">Plans & Pricing</a></li>
+                        <li><a asp-controller="Home" asp-action="Privacy">Privacy Policy</a></li>
+                        <li><a asp-controller="Home" asp-action="Terms">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>
+                    &copy; @DateTime.UtcNow.Year SuperCloudServers.com. All rights reserved.
+                </div>
+                <div class="mt-2 mt-md-0">
+                    Powered by <a href="https://www.celexsa.com/" target="_blank" rel="noopener">CELEXSA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

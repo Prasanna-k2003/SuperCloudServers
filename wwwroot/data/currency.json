@@ -1,0 +1,9 @@
+{
+  "baseCurrency": "INR",
+  "quoteCurrency": "USD",
+  "rateInrPerUsd": 92.3659,
+  "displayRate": "₹92.37 = $1",
+  "date": "2026-12-18",
+  "displayDate": "18 Dec 2026",
+  "source": "FBIL/RBI reference rate"
+}

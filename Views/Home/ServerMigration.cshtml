@@ -1,0 +1,1164 @@
+@model supercloudserver.Models.ServerMigrationViewModel
+@{
+    ViewData["Title"] = "Website & Server Migration Services in India | SuperCloudServers.com";
+    ViewData["MetaDescription"] = "Move your website, applications, databases and email to SuperCloudServers.com with expert help. Careful planning, data checks and minimal downtime. Linux and Windows.";
+    ViewData["MetaKeywords"] = "server migration services, website migration, cPanel migration, move website to new server, cloud migration India, Linux server migration, Windows server migration, email migration, database migration, hosting migration service";
+}
+
+<!-- =========================================================================
+     1. HERO SECTION
+     ========================================================================= -->
+<section class="hero-section" id="migration-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="hero-pill">
+                    <i class="bi bi-box-arrow-in-right"></i> Zero-Stress Migration Services
+                </div>
+                <h1 class="hero-title">
+                    Move to the Cloud <span class="text-primary">Without the Headaches</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Our engineers move your websites, databases, email and applications to SuperCloudServers.com, test
+                    everything and switch you over at a time that suits you. You keep running while we do the heavy
+                    lifting.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mb-4">
+                    <a href="#migration-form" class="btn btn-primary-scs fs-6">
+                        <i class="bi bi-box-arrow-in-right"></i> Request a Migration
+                    </a>
+                </div>
+
+                <div class="hero-trust-two-lines">
+                    <div class="trust-line">
+                        <div class="hero-trust-item">
+                            <i class="bi bi-person-check-fill text-success"></i> Handled by experienced engineers
+                        </div>
+                        <div class="hero-trust-item">
+                            <i class="bi bi-headset text-primary"></i> 24x7x365 support
+                        </div>
+                    </div>
+                    <div class="trust-line">
+                        <div class="hero-trust-item">
+                            <i class="bi bi-shield-check text-info"></i> Old server stays untouched until approval
+                        </div>
+                    </div>
+                </div>
+                </div>
+
+                <!-- Server Migration Hero Image Presentation -->
+                <div class="col-lg-6">
+                    <div class="hero-datacenter-wrapper">
+                        <div class="hero-datacenter-card">
+                            <img src="~/images/server-migration-hero.jpg" asp-append-version="true"
+                                 alt="Zero-Downtime Server Migration" class="hero-datacenter-img hero-migration-img" />
+                            <div class="hero-datacenter-badge">
+                                <div class="badge-status">
+                                    <span class="server-status-dot"></span>
+                                    <span>Zero-Downtime Live Migration</span>
+                                </div>
+                                <div class="badge-stat">
+                                    <i class="bi bi-shield-check text-success me-1"></i> 100% Data Safe
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+     2. WHY MOVING A SERVER FEELS RISKY & HOW WE MAKE IT SAFE
+     ========================================================================= -->
+    <section class="py-5" id="why-risk-free">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="section-tag">Risk-Free Transition</span>
+                    <h2 class="section-title">Why Moving a Server Feels Risky, and How We Make It Safe</h2>
+                    <p class="fs-5 text-secondary mb-3">
+                        Moving a live website can mean lost files, broken email, missing databases or a site that goes
+                        offline at the worst moment.
+                    </p>
+                    <p class="text-secondary mb-4">
+                        We avoid this by planning the move in advance, copying your data without touching the original,
+                        testing the new server before it goes live and keeping the old one available until you are
+                        satisfied.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#migration-form" class="btn btn-primary-scs">
+                            <span>Request a Migration Quote</span> <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="#what-we-migrate" class="btn btn-outline-scs">
+                            What We Can Migrate
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="bg-light p-4 p-lg-5 rounded-4 border shadow-sm">
+                        <h5 class="fw-bold mb-4 text-dark"><i class="bi bi-shield-check text-success me-2"></i> Our 4 Safety
+                            Guardrails</h5>
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex gap-3">
+                                    <i class="bi bi-copy text-primary fs-3 flex-shrink-0"></i>
+                                    <div>
+                                        <strong class="d-block text-dark">Non-Destructive Copying</strong>
+                                        <span class="text-secondary small">We copy files and databases while your current host
+                                            remains 100% untouched and live.</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex gap-3">
+                                        <i class="bi bi-eye-fill text-info fs-3 flex-shrink-0"></i>
+                                        <div>
+                                            <strong class="d-block text-dark">Private Staging Verification</strong>
+                                            <span class="text-secondary small">We test forms, shopping carts, database connections
+                                                and logins on a private temp URL before DNS change.</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="d-flex gap-3">
+                                            <i class="bi bi-moon-stars-fill text-warning fs-3 flex-shrink-0"></i>
+                                            <div>
+                                                <strong class="d-block text-dark">Quiet-Hour Cutover</strong>
+                                                <span class="text-secondary small">DNS changes are coordinated during your lowest
+                                                    traffic window to ensure zero customer disruption.</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="d-flex gap-3">
+                                                <i class="bi bi-arrow-counterclockwise text-success fs-3 flex-shrink-0"></i>
+                                                <div>
+                                                    <strong class="d-block text-dark">Rollback Safety Net</strong>
+                                                    <span class="text-secondary small">Your old hosting stays intact throughout the
+                                                        transition, so you have a foolproof safety net at all times.</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- =========================================================================
+     3. WHAT WE CAN MIGRATE
+     ========================================================================= -->
+                        <section class="py-5 bg-light" id="what-we-migrate">
+                            <div class="container py-4">
+                                <div class="section-header">
+                                    <span class="section-tag">Supported Workloads</span>
+                                    <h2 class="section-title">What We Can Migrate</h2>
+                                    <p class="section-subtitle">
+                                        Our technicians handle the complete stack, ensuring everything works exactly as it did before.
+                                    </p>
+                                </div>
+
+                                <div class="row g-4">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="included-feature-card h-100">
+                                            <i class="bi bi-globe2"></i>
+                                            <h5>Websites and files</h5>
+                                            <p>Static sites, CMS sites such as WordPress, and custom-coded websites transferred with exact
+                                                directory structures.</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-4 col-md-6">
+                                            <div class="included-feature-card h-100">
+                                                <i class="bi bi-database-fill-gear"></i>
+                                                <h5>Databases</h5>
+                                                <p>MySQL, MariaDB, and external relational databases exported, verified, and re-imported with table
+                                                    collation integrity.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-4 col-md-6">
+                                                <div class="included-feature-card h-100">
+                                                    <i class="bi bi-envelope-check-fill"></i>
+                                                    <h5>Email inboxes & forwarders</h5>
+                                                    <p>Mailboxes, messages, passwords, aliases, auto-responders and forwarders transferred intact.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-4 col-md-6">
+                                                <div class="included-feature-card h-100">
+                                                    <i class="bi bi-code-square"></i>
+                                                    <h5>Applications & runtimes</h5>
+                                                    <p>PHP, Python, Ruby on Rails and Windows/.NET applications configured to run cleanly on the new
+                                                        environment.</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-lg-4 col-md-6">
+                                                    <div class="included-feature-card h-100">
+                                                        <i class="bi bi-window-stack"></i>
+                                                        <h5>Control panel accounts</h5>
+                                                        <p>Complete cPanel account backups and settings, including subdomains, FTP users, and cron
+                                                            schedules.</p>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-4 col-md-6">
+                                                        <div class="included-feature-card h-100">
+                                                            <i class="bi bi-shield-lock"></i>
+                                                            <h5>DNS records and SSL certificates</h5>
+                                                            <p>DNS zones, MX records, TXT/SPF/DKIM verification, and SSL certificates recreated and checked on
+                                                                the new server.</p>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="col-lg-12">
+                                                            <div class="p-3 rounded-3 bg-white border text-center text-secondary small">
+                                                                <i class="bi bi-clock-history text-primary me-2"></i> <strong>Scheduled jobs and settings:</strong>
+                                                                Cron jobs, .htaccess redirects, and configuration files are recreated and verified during the
+                                                                testing phase.
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+
+                                            <!-- =========================================================================
+     4. MIGRATION TYPES WE HANDLE
+     ========================================================================= -->
+                                            <section class="py-5" id="migration-types">
+                                                <div class="container py-4">
+                                                    <div class="section-header">
+                                                        <span class="section-tag">Versatile Expertise</span>
+                                                        <h2 class="section-title">Migration Types We Handle</h2>
+                                                        <p class="section-subtitle">
+                                                            Whether moving from shared hosting or consolidating complex infrastructure, we have proven runbooks.
+                                                        </p>
+                                                    </div>
+
+                                                    <div class="scs-table-wrapper mb-4">
+                                                        <div class="table-responsive">
+                                                            <table class="table scs-table">
+                                                                <thead>
+                                                                    <tr>
+                                                                        <th style="width: 35%;">Type of move</th>
+                                                                        <th style="width: 65%;">Details</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody>
+                                                                    <tr>
+                                                                        <td class="fw-bold">Shared hosting to cloud server</td>
+                                                                        <td>Ideal for sites that have outgrown shared hosting and need dedicated resources.</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td class="fw-bold">VPS to cloud server</td>
+                                                                        <td>Move to a platform that scales faster and recovers better from hardware problems.</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td class="fw-bold">Dedicated server to cloud server</td>
+                                                                        <td>Modernize legacy single physical machines to resilient, pooled dedicated cloud
+                                                                            infrastructure.</td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td class="fw-bold">Another host to SuperCloudServers.com</td>
+                                                                            <td>Moving from another provider, with your current host kept running until the switch.</td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td class="fw-bold">Linux to Linux / Windows to Windows</td>
+                                                                            <td>Same platform; the simplest and quickest type of move.</td>
+                                                                        </tr>
+                                                                            <tr>
+                                                                                <td class="fw-bold">Between SuperCloudServers.com plans</td>
+                                                                                <td>Moving to a bigger or different plan within our platform with zero data reconfiguration.
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </section>
+
+                                                    <!-- =========================================================================
+     5. HOW OUR MIGRATION PROCESS WORKS
+     ========================================================================= -->
+                                                    <section class="py-5 bg-light" id="migration-process">
+    <div class="container py-4">
+        <div class="section-header">
+            <span class="section-tag">Step-by-Step Execution</span>
+            <h2 class="section-title">How Our Migration Process Works</h2>
+            <p class="section-subtitle">
+                Six disciplined steps to ensure total data fidelity and uninterrupted online operations.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card h-100">
+                    <div class="step-number">1</div>
+                    <h4>Server Assessment</h4>
+                    <p>The engineer checks the existing server, website, databases, storage, and email configuration.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card h-100">
+                    <div class="step-number">2</div>
+                    <h4>Migration Preparation</h4>
+                    <p>The engineer prepares the new server and configures the required settings for migration.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card h-100">
+                    <div class="step-number">3</div>
+                    <h4>Data Migration</h4>
+                    <p>The engineer transfers website files, databases, emails, and other data to the new server.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card h-100">
+                    <div class="step-number">4</div>
+                    <h4>Server Testing & Verification</h4>
+                    <p>The engineer tests the new server to ensure it is working properly and verifies website access, databases, emails, security, and server configurations.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card h-100">
+                    <div class="step-number">5</div>
+                    <h4>Server Activation</h4>
+                    <p>The engineer points the domain to the new server and verifies that the website and services are running correctly.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="step-card h-100">
+                    <div class="step-number">6</div>
+                    <h4>Post-Migration Monitoring</h4>
+                    <p>The engineer monitors server performance, checks for issues, and provides technical support after migration.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                                                                        <!-- =========================================================================
+     6. OUR MIGRATION PROMISES & GUARANTEES
+     ========================================================================= -->
+<section class="py-5" id="migration-needs-promises">
+    <div class="container py-4">
+        <div class="section-header text-center mb-4">
+            <span class="section-tag">OUR GUARANTEES</span>
+            <h2 class="section-title">Our Migration Promises</h2>
+            <p class="section-subtitle max-w-700 mx-auto" style="max-width: 720px;">
+                Your website is your business, and we treat every move that way. We back each migration with clear commitments, so you can switch with confidence.
+            </p>
+        </div>
+        <div class="row g-4">
+            <!-- 1. Zero data loss -->
+            <div class="col-lg-4 col-md-6">
+                <div class="p-4 border rounded-4 bg-light h-100 shadow-sm text-center">
+                    <i class="bi bi-shield-check text-success fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-bold mb-2 text-dark">Zero data loss</h5>
+                    <p class="small text-secondary mb-0">We copy your data and never move it, so your original files stay untouched on the old server until you confirm the new site is perfect.</p>
+                </div>
+            </div>
+            <!-- 2. Near-zero downtime -->
+            <div class="col-lg-4 col-md-6">
+                <div class="p-4 border rounded-4 bg-light h-100 shadow-sm text-center">
+                    <i class="bi bi-clock-history text-info fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-bold mb-2 text-dark">Near-zero downtime</h5>
+                    <p class="small text-secondary mb-0">We copy and test everything first, then switch DNS in the quiet window you choose, so your visitors hardly notice the move.</p>
+                </div>
+            </div>
+            <!-- 3. Tested before it goes live -->
+            <div class="col-lg-4 col-md-6">
+                <div class="p-4 border rounded-4 bg-light h-100 shadow-sm text-center">
+                    <i class="bi bi-patch-check-fill text-primary fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-bold mb-2 text-dark">Tested before it goes live</h5>
+                    <p class="small text-secondary mb-0">Every site, database and email account is checked on the new server before the switch, and checked again after it.</p>
+                </div>
+            </div>
+            <!-- 4. Updates at every stage -->
+            <div class="col-lg-4 col-md-6">
+                <div class="p-4 border rounded-4 bg-light h-100 shadow-sm text-center">
+                    <i class="bi bi-chat-dots-fill text-warning fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-bold mb-2 text-dark">Updates at every stage</h5>
+                    <p class="small text-secondary mb-0">A named engineer keeps you informed from the first plan to final sign-off, so you are never left guessing.</p>
+                </div>
+            </div>
+            <!-- 5. Easy rollback -->
+            <div class="col-lg-4 col-md-6">
+                <div class="p-4 border rounded-4 bg-light h-100 shadow-sm text-center">
+                    <i class="bi bi-arrow-counterclockwise text-primary fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-bold mb-2 text-dark">Easy rollback</h5>
+                    <p class="small text-secondary mb-0">If anything looks wrong, we can point you back to your original server straight away.</p>
+                </div>
+            </div>
+            <!-- 6. Post-migration support -->
+            <div class="col-lg-4 col-md-6">
+                <div class="p-4 border rounded-4 bg-light h-100 shadow-sm text-center">
+                    <i class="bi bi-headset text-success fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-bold mb-2 text-dark">Post-migration support</h5>
+                    <p class="small text-secondary mb-0">We stay with you after the move and fix any migration-related issue at no extra cost for 14 days.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Promise Trust Strip -->
+        <div class="mt-4 p-3 bg-white rounded-pill border shadow-sm text-center d-flex flex-wrap align-items-center justify-content-center gap-3 gap-md-4 text-secondary small fw-semibold">
+            <span><i class="bi bi-check-circle-fill text-success me-1"></i> 100% of your data verified</span>
+            <span><i class="bi bi-shield-lock-fill text-primary me-1"></i> Credentials shared only through encrypted portal</span>
+            <span><i class="bi bi-hdd-fill text-info me-1"></i> Old server untouched until you approve</span>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     7. QUOTE-BASED PRICING (REPLACES PLANS & PRICING)
+     ========================================================================= -->
+<section class="py-5 bg-light" id="migration-pricing">
+    <div class="container py-4">
+        <!-- 1. Section Heading and Intro -->
+        <div class="section-header text-center mb-3">
+            <span class="section-tag">QUOTE-BASED PRICING</span>
+            <h2 class="section-title">Your Migration, Quoted to Your Exact Scope</h2>
+            <p class="section-subtitle max-w-700 mx-auto" style="max-width: 720px;">
+                Every server is different, so we don't sell flat-rate migration plans. Tell us what you are moving in a short form and our engineers will send a clear quote with no hidden charges.
+            </p>
+        </div>
+
+        <!-- 2, 3 & 4. Quote Details & Preparation (Unified 3-Tab Interface) -->
+        <div class="card border-0 shadow-sm rounded-4 p-3 p-md-4 mb-4 bg-white">
+            <!-- Tabs Nav Pills -->
+            <div class="d-flex justify-content-center mb-3">
+                <ul class="nav nav-pills d-inline-flex flex-wrap justify-content-center" id="migrationQuoteTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active px-4 py-2 rounded-pill fw-bold" id="tab-btn-calc" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-calc" type="button" role="tab" aria-controls="tab-pane-calc" aria-selected="true">
+                            <i class="bi bi-calculator text-primary me-2"></i>How Your Quote Is Calculated
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link px-4 py-2 rounded-pill fw-bold" id="tab-btn-scopes" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-scopes" type="button" role="tab" aria-controls="tab-pane-scopes" aria-selected="false">
+                            <i class="bi bi-columns-gap text-info me-2"></i>Typical Migration Scopes
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link px-4 py-2 rounded-pill fw-bold" id="tab-btn-prep" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-prep" type="button" role="tab" aria-controls="tab-pane-prep" aria-selected="false">
+                            <i class="bi bi-clipboard-check text-success me-2"></i>What We Need From You
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Tab Content Panes -->
+            <div class="tab-content" id="migrationQuoteTabsContent">
+                <!-- Tab Pane 1: How Your Quote Is Calculated -->
+                <div class="tab-pane fade show active" id="tab-pane-calc" role="tabpanel" aria-labelledby="tab-btn-calc">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill">TRANSPARENT FACTORS</span>
+                        <h3 class="fw-bold mb-0 text-dark">How Your Quote Is Calculated</h3>
+                    </div>
+                    <p class="text-secondary mb-4">
+                        The price depends on what has to be moved and how carefully it must be handled. These are the factors we look at:
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 28%;">What we look at</th>
+                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">What it means for your move</th>
+                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">How it affects the quote</th>
+                                </tr>
+                            </thead>
+                            <tbody class="border-top-0">
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-window-stack text-primary me-2"></i>Number of websites or applications</td>
+                                    <td class="py-3 px-4 text-secondary">One site, several sites, or a full store or portal</td>
+                                    <td class="py-3 px-4 text-secondary">More sites mean more testing and more DNS changes</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-hdd-network text-primary me-2"></i>Data size</td>
+                                    <td class="py-3 px-4 text-secondary">Website files, databases and mail storage</td>
+                                    <td class="py-3 px-4 text-secondary">Larger data takes longer to copy, verify and sync</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-database text-primary me-2"></i>Databases</td>
+                                    <td class="py-3 px-4 text-secondary">Number, type and size (for example MySQL or SQL Server)</td>
+                                    <td class="py-3 px-4 text-secondary">Large or complex databases need extra checks before cutover</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-envelope text-primary me-2"></i>Email accounts and forwarders</td>
+                                    <td class="py-3 px-4 text-secondary">Mailboxes, forwarders and mail history</td>
+                                    <td class="py-3 px-4 text-secondary">More mailboxes mean more transfer and verification time</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-sliders text-primary me-2"></i>Control panels and accounts</td>
+                                    <td class="py-3 px-4 text-secondary">cPanel accounts, Plesk or a manual setup</td>
+                                    <td class="py-3 px-4 text-secondary">Multiple accounts are moved and checked one by one</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-gear-wide-connected text-primary me-2"></i>Special software or settings</td>
+                                    <td class="py-3 px-4 text-secondary">Custom PHP modules, cron jobs, background services</td>
+                                    <td class="py-3 px-4 text-secondary">Custom setups must be rebuilt and tested on the new server</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-arrow-repeat text-primary me-2"></i>Platform change</td>
+                                    <td class="py-3 px-4 text-secondary">Linux to Linux, Windows to Windows, or Linux to Windows</td>
+                                    <td class="py-3 px-4 text-secondary">A platform change needs conversion work and extra testing</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-server text-primary me-2"></i>Number of servers</td>
+                                    <td class="py-3 px-4 text-secondary">A single server or several servers, VPS or dedicated</td>
+                                    <td class="py-3 px-4 text-secondary">Each server adds planning, transfer and validation</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-clock-history text-primary me-2"></i>Switch timing</td>
+                                    <td class="py-3 px-4 text-secondary">Normal hours or a quiet window such as late night or a weekend</td>
+                                    <td class="py-3 px-4 text-secondary">Out-of-hours cutovers need scheduled engineer time</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab Pane 2: Typical Migration Scopes -->
+                <div class="tab-pane fade" id="tab-pane-scopes" role="tabpanel" aria-labelledby="tab-btn-scopes">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill">SCOPE EXAMPLES</span>
+                        <h3 class="fw-bold mb-0 text-dark">Typical Migration Scopes</h3>
+                    </div>
+                    <p class="text-secondary mb-4">
+                        These examples help clients see where their move fits. The final quote is always based on the submitted details.
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="py-3 px-3 fw-bold text-dark" style="width: 22%;">Scope Aspect</th>
+                                    <th class="py-3 px-3 fw-bold text-primary" style="width: 26%;">Single website or app</th>
+                                    <th class="py-3 px-3 fw-bold text-primary" style="width: 26%;">Multiple websites, stores or accounts</th>
+                                    <th class="py-3 px-3 fw-bold text-primary" style="width: 26%;">Large or complex move</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">Typical case</td>
+                                    <td class="py-3 px-3 text-secondary">One website or basic application</td>
+                                    <td class="py-3 px-3 text-secondary">Up to 5 websites or cPanel accounts</td>
+                                    <td class="py-3 px-3 text-secondary">Multiple servers, large databases, special software or platform change</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">Data</td>
+                                    <td class="py-3 px-3 text-secondary">Up to 20 GB</td>
+                                    <td class="py-3 px-3 text-secondary">Larger combined data</td>
+                                    <td class="py-3 px-3 text-secondary">Large databases (over 50 GB) and complex storage</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">Files and databases</td>
+                                    <td class="py-3 px-3 text-secondary">Web files and database copied</td>
+                                    <td class="py-3 px-3 text-secondary">Everything in the single-site scope, for each site</td>
+                                    <td class="py-3 px-3 text-secondary">Planned in stages with extra validation</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">Email</td>
+                                    <td class="py-3 px-3 text-secondary">Up to 5 mailboxes moved</td>
+                                    <td class="py-3 px-3 text-secondary">Unlimited mailboxes and forwarders</td>
+                                    <td class="py-3 px-3 text-secondary">Full mail migration with verification</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">DNS</td>
+                                    <td class="py-3 px-3 text-secondary">Record check and guidance</td>
+                                    <td class="py-3 px-3 text-secondary">Scheduled quiet-hours DNS cutover</td>
+                                    <td class="py-3 px-3 text-secondary">Coordinated cutover plan with your DNS admin</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">Testing</td>
+                                    <td class="py-3 px-3 text-secondary">Post-move check</td>
+                                    <td class="py-3 px-3 text-secondary">Dedicated staging environment testing</td>
+                                    <td class="py-3 px-3 text-secondary">Staged testing and a rollback plan</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-3 fw-semibold text-dark">Platform changes</td>
+                                    <td class="py-3 px-3 text-secondary">Not usual</td>
+                                    <td class="py-3 px-3 text-secondary">Not usual</td>
+                                    <td class="py-3 px-3 text-secondary">Linux to Windows or Windows to Linux conversion</td>
+                                </tr>
+                                <tr class="table-light">
+                                    <td class="py-3 px-3 fw-bold text-dark">How it is quoted</td>
+                                    <td class="py-3 px-3 fw-bold text-primary">By scope</td>
+                                    <td class="py-3 px-3 fw-bold text-primary">By scope</td>
+                                    <td class="py-3 px-3 fw-bold text-primary">Tailored to the project</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab Pane 3: What We Need From You -->
+                <div class="tab-pane fade" id="tab-pane-prep" role="tabpanel" aria-labelledby="tab-btn-prep">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill">PREPARATION</span>
+                        <h3 class="fw-bold mb-0 text-dark">What We Need From You to Provide a Quote</h3>
+                    </div>
+                    <p class="text-secondary mb-4">
+                        Having these five details ready gives you the fastest and most accurate quote:
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 28%;">What we need</th>
+                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">Details</th>
+                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">Why we ask</th>
+                                </tr>
+                            </thead>
+                            <tbody class="border-top-0">
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-key-fill text-primary me-2"></i>Access to the current server</td>
+                                    <td class="py-3 px-4 text-secondary">Login details, shared only through our encrypted credentials portal, never by plain email</td>
+                                    <td class="py-3 px-4 text-secondary">To see the real size, software and settings before quoting</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-list-check text-primary me-2"></i>List of domains, databases and mailboxes</td>
+                                    <td class="py-3 px-4 text-secondary">Which sites and email accounts must move</td>
+                                    <td class="py-3 px-4 text-secondary">To define the exact scope and avoid surprises</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-globe2 text-primary me-2"></i>Access to your domain registrar or DNS</td>
+                                    <td class="py-3 px-4 text-secondary">Access to update nameservers or A records, or contact details of your DNS admin</td>
+                                    <td class="py-3 px-4 text-secondary">To point your domain to the new server at the right moment</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-gear-fill text-primary me-2"></i>Special software or custom settings</td>
+                                    <td class="py-3 px-4 text-secondary">Specific PHP modules, cron frequencies or software your site depends on</td>
+                                    <td class="py-3 px-4 text-secondary">To rebuild the same environment on the new server</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-calendar-event text-primary me-2"></i>Preferred date and time for the switch</td>
+                                    <td class="py-3 px-4 text-secondary">A quiet maintenance window such as late night or a weekend</td>
+                                    <td class="py-3 px-4 text-secondary">To schedule engineers and reduce downtime</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. Included With Every Migration & Call to Action -->
+        <div class="card border-0 shadow-sm rounded-4 p-3 p-md-4 bg-white">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="badge bg-success-subtle text-success fw-bold px-3 py-2 rounded-pill">OUR COMMITMENT</span>
+                        <h3 class="fw-bold mb-0 text-dark">Included With Every Migration</h3>
+                    </div>
+                    <p class="text-secondary mb-4">Every quote we provide includes end-to-end technical safeguards and support:</p>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Secure handling of your credentials through an encrypted portal</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">A full backup or copy of your data before the move</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Testing of your site and databases on the new server before the switch</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">Email and DNS guidance throughout the switch</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">A named engineer or team to contact during the move</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
+                                <span class="text-secondary small">No hidden charges: the quote lists everything clearly</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="p-4 bg-light rounded-4 border text-center">
+                        <h5 class="fw-bold mb-2 text-dark">Ready to move?</h5>
+                        <p class="text-secondary small mb-3">Fill in the short form and get your quote within 24 hours.</p>
+                        <a href="#migration-form" class="btn btn-primary-scs w-100 py-3 fw-bold rounded-pill shadow-sm">
+                            <i class="bi bi-send-fill me-1"></i> Request My Migration Quote
+                        </a>
+                        <div class="mt-2 text-muted small">
+                            <i class="bi bi-telephone-fill me-1"></i> Or call: +91 7401 6666 33
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     8. FREQUENTLY ASKED QUESTIONS
+     ========================================================================= -->
+                                                                                                            <section class="py-5" id="migration-faq">
+                                                                                                                <div class="container py-4">
+                                                                                                                    <div class="section-header">
+                                                                                                                        <span class="section-tag">GOT QUESTIONS?</span>
+                                                                                                                        <h2 class="section-title">Frequently Asked Questions</h2>
+                                                                                                                        <p class="section-subtitle">
+                                                                                                                            Clear answers about timelines, downtime, email handling, and post-migration support.
+                                                                                                                        </p>
+                                                                                                                    </div>
+
+                                                                                                                    <!-- FAQ Search Input -->
+                                                                                                                    <div class="faq-search-wrapper mb-4">
+                                                                                                                        <i class="bi bi-search faq-search-icon"></i>
+                                                                                                                        <input type="text" id="faqSearch" class="form-control form-control-lg faq-search-input"
+                                                                                                                               placeholder="Search migration FAQs (e.g., downtime, cPanel, email, safety)..." />
+                                                                                                                    </div>
+
+                                                                                                                    <!-- FAQ Category Filter Pills -->
+                                                                                                                    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                                                                                                                        <button type="button" class="btn faq-cat-pill active rounded-pill" data-category="All">All FAQs</button>
+                                                                                                                        <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Process & Downtime">Process &
+                                                                                                                            Downtime</button>
+                                                                                                                            <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Email & Data">Email &
+                                                                                                                                Data</button>
+                                                                                                                                <button type="button" class="btn faq-cat-pill rounded-pill" data-category="Pricing & Security">Pricing &
+                                                                                                                                    Security</button>
+                                                                                                                                    <button type="button" class="btn faq-cat-pill rounded-pill" data-category="General">General</button>
+                                                                                                                                </div>
+
+                                                                                                                                <div class="row justify-content-center">
+                                                                                                                                    <div class="col-lg-9">
+                                                                                                                                        <div class="accordion accordion-scs" id="faqAccordionMigr">
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Process & Downtime">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-1">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-1" aria-expanded="false" aria-controls="collapse-mg-1">
+                                                                                                                                                        Will my website go offline during the move?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-1" class="accordion-collapse collapse" aria-labelledby="heading-mg-1"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        We keep your current site running while we build and test the new server. The switch
+                                                                                                                                                        itself is short, and we schedule it for a quiet period so visitors experience minimal or
+                                                                                                                                                        zero downtime.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Process & Downtime">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-2">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-2" aria-expanded="false" aria-controls="collapse-mg-2">
+                                                                                                                                                        How long does a migration take?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-2" class="accordion-collapse collapse" aria-labelledby="heading-mg-2"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        It depends on the size of your data and the number of sites and mailboxes. A small site
+                                                                                                                                                        can move within hours; larger moves take longer. We give you a clear estimate after the
+                                                                                                                                                        discovery step.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Pricing & Security">
+                                                                                                                    <h2 class="accordion-header" id="heading-mg-3">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse-mg-3" aria-expanded="false" aria-controls="collapse-mg-3">
+            Why don't you show a fixed price?
+        </button>
+    </h2>
+    <div id="collapse-mg-3" class="accordion-collapse collapse" aria-labelledby="heading-mg-3"
+         data-bs-parent="#faqAccordionMigr">
+        <div class="accordion-body">
+            A small blog and a multi-server business setup need very different work. Quoting by scope means you pay only for what your move needs.
+        </div>
+    </div>
+</div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Email & Data">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-4">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-4" aria-expanded="false" aria-controls="collapse-mg-4">
+                                                                                                                                                        Will my email be moved too?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-4" class="accordion-collapse collapse" aria-labelledby="heading-mg-4"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        Yes, mailboxes and messages can be moved along with your website so you never lose
+                                                                                                                                                        customer conversations or critical invoices.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Email & Data">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-5">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-5" aria-expanded="false" aria-controls="collapse-mg-5">
+                                                                                                                                                        Will my email address, domain and search ranking change?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-5" class="accordion-collapse collapse" aria-labelledby="heading-mg-5"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        No. Your domain and email addresses stay the same. We take care to keep page addresses
+                                                                                                                                                        and redirects intact so your search ranking is not harmed.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="General">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-6">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-6" aria-expanded="false" aria-controls="collapse-mg-6">
+                                                                                                                                                        Can you move a site from a control panel other than cPanel?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-6" class="accordion-collapse collapse" aria-labelledby="heading-mg-6"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        Yes. We routinely migrate accounts from Plesk, DirectAdmin, Webmin, CyberPanel, or
+                                                                                                                                                        custom server setups with manual database and file transfer scripts.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Process & Downtime">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-7">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-7" aria-expanded="false" aria-controls="collapse-mg-7">
+                                                                                                                                                        What if something does not work after the move?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-7" class="accordion-collapse collapse" aria-labelledby="heading-mg-7"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        Our engineers fix it. Your old server stays available for a safety period, so you can
+                                                                                                                                                        compare and roll back if needed.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="Pricing & Security">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-8">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-8" aria-expanded="false" aria-controls="collapse-mg-8">
+                                                                                                                                                        Is my data safe during the migration?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-8" class="accordion-collapse collapse" aria-labelledby="heading-mg-8"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        Data is transferred over secure encrypted connections (SSH/SFTP/TLS), and your access
+                                                                                                                                                        credentials are shared and stored securely, then destroyed after sign-off.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="General">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-9">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-9" aria-expanded="false" aria-controls="collapse-mg-9">
+                                                                                                                                                        Do I need technical knowledge?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-9" class="accordion-collapse collapse" aria-labelledby="heading-mg-9"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        No. Tell us what you have; we handle the rest and explain each step in plain language.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div class="accordion-item faq-item-entry" data-category="General">
+                                                                                                                                                <h2 class="accordion-header" id="heading-mg-10">
+                                                                                                                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                                                                                                                            data-bs-target="#collapse-mg-10" aria-expanded="false" aria-controls="collapse-mg-10">
+                                                                                                                                                        Can you migrate my server to SuperCloudServers.com from outside India?
+                                                                                                                                                    </button>
+                                                                                                                                                </h2>
+                                                                                                                                                <div id="collapse-mg-10" class="accordion-collapse collapse" aria-labelledby="heading-mg-10"
+                                                                                                                                                     data-bs-parent="#faqAccordionMigr">
+                                                                                                                                                    <div class="accordion-body">
+                                                                                                                                                        Yes. We frequently migrate servers and websites from providers in the US, Europe,
+                                                                                                                                                        Singapore, and worldwide to SuperCloudServers.com.
+                                                                                                                                                    </div>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+                                                                                                                                        </div>
+                                                                                                                                    </div>
+                                                                                                                                </div>
+                                                                                                                            </div>
+                                                                                                                        </section>
+
+                                                                                                                        <!-- =========================================================================
+     9. READY TO MOVE? CTA
+     ========================================================================= -->
+<section class="py-5">
+    <div class="container">
+        <div class="cta-banner">
+            <h2 class="display-6 fw-extrabold mb-3 text-white">Ready to move?</h2>
+            <p class="fs-5 text-white-50 max-w-700 mx-auto mb-4" style="max-width: 680px;">
+                Fill in the short form and get your quote within 24 hours. Our engineers handle everything from planning to zero-downtime cutover.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#migration-form" class="btn btn-light text-primary fw-bold px-4 py-3 rounded-pill fs-6 shadow">
+                    <i class="bi bi-box-arrow-in-right me-1"></i> Get in Touch
+                </a>
+                <a href="https://wa.me/917401666633?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Server%20Migration%20services%20on%20SuperCloudServers.com." target="_blank" rel="noopener" class="btn btn-outline-light fw-bold px-4 py-3 rounded-pill fs-6">
+                    <i class="bi bi-telephone-fill me-1"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =========================================================================
+     10. GET STARTED FORM (REQUEST A MIGRATION)
+     ========================================================================= -->
+                                                                                                                        <section class="py-5 bg-light" id="migration-form">
+                                                                                                                            <div class="container py-4">
+                                                                                                                                <div class="row justify-content-center">
+                                                                                                                                    <div class="col-lg-8">
+                                                                                                                                        <div class="form-card">
+                                                                                                                                            <div class="text-center mb-4">
+                                                                                                                                                <span class="section-tag">Seamless Transfer</span>
+                                                                                                                                                <h2 class="fw-bold mb-2">Request a migration</h2>
+                                                                                                                                                <p class="text-secondary">
+                                                                                                                                                    Tell us where your site lives today and where you want it to go. A migration expert will
+                                                                                                                                                    review your details and contact you with a plan. Fields marked <span
+                                                                                                                                                    class="text-danger">*</span> are required.
+                                                                                                                                                </p>
+                                                                                                                                            </div>
+
+                                                                                                                                            <div id="migrSubmitFeedback">
+                                                                                                                                                @if (ViewBag.SubmissionMessage != null)
+                                                                                                                                                {
+                                                                                                                                                    <div class="alert @(ViewBag.SubmissionStatus == "SUCCESS" ? "alert-success" : "alert-danger") alert-dismissible fade show p-4 rounded-4 shadow-sm mb-4"
+                                                                                                                                                         role="alert">
+                                                                                                                                                        <div class="d-flex align-items-start gap-3">
+                                                                                                                                                            <i
+                                                                                                                                                            class="bi @(ViewBag.SubmissionStatus == "SUCCESS" ? "bi-check-circle-fill text-success" : "bi-exclamation-triangle-fill text-danger") fs-2 flex-shrink-0"></i>
+                                                                                                                                                            <div>
+                                                                                                                                                                <h5 class="alert-heading fw-bold mb-1">
+                                                                                                                                                                    @(ViewBag.SubmissionStatus == "SUCCESS" ? "Request Submitted Successfully!" :
+                                                                                                                                           "Submission Alert")
+                                                                                                                                                                </h5>
+                                                                                                                                                                <p class="mb-2">@ViewBag.SubmissionMessage</p>
+                                                                                                                                                                @if (ViewBag.ReferenceCode != null)
+                                                                                                                                                                {
+                                                                                                                                                                    <div
+                                                                                                                                                                        class="bg-white p-2 px-3 rounded-3 border d-inline-block text-dark fw-bold mb-2">
+                                                                                                                                                                        <small class="text-muted text-uppercase d-block"
+                                                                                                                                                                               style="font-size: 0.7rem;">Tracking Reference</small>
+                                                                                                                                                                        <span class="text-primary font-monospace fs-5">@ViewBag.ReferenceCode</span>
+                                                                                                                                                                    </div>
+                                                                                                                                                                }
+                                                                                                                                                            </div>
+                                                                                                                                                        </div>
+                                                                                                                                                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                                                                                                                                    </div>
+                                                                                                                                                }
+                                                                                                                                            </div>
+
+                                                                                                                                            <form asp-controller="Home" asp-action="SubmitServerMigration" method="post"
+                                                                                                                                                  id="serverMigrationForm">
+                                                                                                                                                @Html.AntiForgeryToken()
+
+                                                                                                                                                <div class="row g-3">
+                                                                                                                                                    <!-- Full name -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="FullName" class="form-label">
+                                                                                                                                                            Full name <span class="required-star">*</span>
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="FullName" class="form-control" placeholder="e.g. Ananya Roy" required />
+                                                                                                                                                        <span asp-validation-for="FullName" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Email -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="Email" class="form-label">
+                                                                                                                                                            Email <span class="required-star">*</span>
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="Email" type="email" class="form-control" placeholder="name@company.com"
+                                                                                                                                                               required />
+                                                                                                                                                        <span asp-validation-for="Email" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Phone -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="Phone" class="form-label">
+                                                                                                                                                            Phone <span class="required-star">*</span>
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="Phone" type="tel" class="form-control" placeholder="+91 7401 6666 33"
+                                                                                                                                                               required />
+                                                                                                                                                        <span asp-validation-for="Phone" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Company -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="Company" class="form-label">
+                                                                                                                                                            Company
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="Company" class="form-control" placeholder="Company or organization" />
+                                                                                                                                                        <span asp-validation-for="Company" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Current host or provider -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="CurrentHostProvider" class="form-label">
+                                                                                                                                                            Current host or provider
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="CurrentHostProvider" class="form-control"
+                                                                                                                                                               placeholder="e.g. GoDaddy, HostGator, AWS, Bluehost" />
+                                                                                                                                                        <div class="form-text text-muted">Hint: The company where your site is hosted today
+                                                                                                                                                        </div>
+                                                                                                                                                        <span asp-validation-for="CurrentHostProvider" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Current server type -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="CurrentServerType" class="form-label">
+                                                                                                                                                            Current server type <span class="required-star">*</span>
+                                                                                                                                                        </label>
+                                                                                                                                                        <select asp-for="CurrentServerType" class="form-select" required>
+                                                                                                                                                            <option value="Shared hosting">Shared hosting</option>
+                                                                                                                                                            <option value="VPS">VPS</option>
+                                                                                                                                                            <option value="Dedicated server">Dedicated server</option>
+                                                                                                                                                            <option value="Cloud server">Cloud server</option>
+                                                                                                                                                            <option value="Other">Other</option>
+                                                                                                                                                        </select>
+                                                                                                                                                        <span asp-validation-for="CurrentServerType" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Platform -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="Platform" class="form-label">
+                                                                                                                                                            Platform <span class="required-star">*</span>
+                                                                                                                                                        </label>
+                                                                                                                                                        <select asp-for="Platform" class="form-select" required>
+                                                                                                                                                            <option value="Linux">Linux</option>
+                                                                                                                                                            <option value="Windows">Windows</option>
+                                                                                                                                                        </select>
+                                                                                                                                                        <span asp-validation-for="Platform" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Number of websites -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="NumberOfWebsites" class="form-label">
+                                                                                                                                                            Number of websites
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="NumberOfWebsites" type="number" min="1" max="1000" class="form-control"
+                                                                                                                                                               placeholder="e.g. 1" />
+                                                                                                                                                        <span asp-validation-for="NumberOfWebsites" class="text-danger small"></span>
+                                                                                                                                                    </div>
+
+                                                                                                                                                    <!-- Approximate data size (GB) -->
+                                                                                                                                                    <div class="col-md-6">
+                                                                                                                                                        <label asp-for="ApproximateDataSizeGb" class="form-label">
+                                                                                                                                                            Approximate data size (GB)
+                                                                                                                                                        </label>
+                                                                                                                                                        <input asp-for="ApproximateDataSizeGb" type="number" min="1" max="50000"
+                                                                                                                                                               class="form-control" placeholder="e.g. 15" />
+                                                                                                                                                        <div class="form-text text-muted">Hint: Files, databases and email together. An estimate
+                                                                                                                                                            is fine</div>
+                                                                                                                                                            <span asp-validation-for="ApproximateDataSizeGb" class="text-danger small"></span>
+                                                                                                                                                        </div>
+
+                                                                                                                                                        <!-- Do you also need email moved? -->
+                                                                                                                                                        <div class="col-md-6">
+                                                                                                                                                            <label class="form-label d-block">
+                                                                                                                                                                Do you also need email moved? <span class="required-star">*</span>
+                                                                                                                                                            </label>
+                                                                                                                                                            <div class="d-flex gap-4 mt-2">
+                                                                                                                                                                <div class="form-check">
+                                                                                                                                                                    <input class="form-check-input" type="radio" asp-for="NeedEmailMoved"
+                                                                                                                                                                           id="emailMovedYes" value="Yes" checked>
+                                                                                                                                                                    <label class="form-check-label" for="emailMovedYes">Yes</label>
+                                                                                                                                                                </div>
+                                                                                                                                                                <div class="form-check">
+                                                                                                                                                                    <input class="form-check-input" type="radio" asp-for="NeedEmailMoved"
+                                                                                                                                                                           id="emailMovedNo" value="No">
+                                                                                                                                                                    <label class="form-check-label" for="emailMovedNo">No</label>
+                                                                                                                                                                </div>
+                                                                                                                                                                <div class="form-check">
+                                                                                                                                                                    <input class="form-check-input" type="radio" asp-for="NeedEmailMoved"
+                                                                                                                                                                           id="emailMovedNotSure" value="Not sure">
+                                                                                                                                                                    <label class="form-check-label" for="emailMovedNotSure">Not sure</label>
+                                                                                                                                                                </div>
+                                                                                                                                                            </div>
+                                                                                                                                                            <span asp-validation-for="NeedEmailMoved" class="text-danger small"></span>
+                                                                                                                                                        </div>
+
+                                                                                                                                                        <!-- Preferred switch date -->
+                                                                                                                                                        <div class="col-md-6">
+                                                                                                                                                            <label asp-for="PreferredSwitchDate" class="form-label">
+                                                                                                                                                                Preferred switch date
+                                                                                                                                                            </label>
+                                                                                                                                                            <input asp-for="PreferredSwitchDate" type="date" class="form-control" />
+                                                                                                                                                            <div class="form-text text-muted">Hint: We will confirm a convenient time with you</div>
+                                                                                                                                                            <span asp-validation-for="PreferredSwitchDate" class="text-danger small"></span>
+                                                                                                                                                        </div>
+
+                                                                                                                                                        <!-- Anything we should know? -->
+                                                                                                                                                        <div class="col-12">
+                                                                                                                                                            <label asp-for="Message" class="form-label">
+                                                                                                                                                                Anything we should know?
+                                                                                                                                                            </label>
+                                                                                                                                                            <textarea asp-for="Message" class="form-control" rows="3"
+                                                                                                                                                                      placeholder="Special software, large databases, tight deadlines..."></textarea>
+                                                                                                                                                            <div class="form-text text-muted">Hint: Special software, large databases, tight
+                                                                                                                                                                deadlines. Please do NOT share hosting passwords in this form.</div>
+                                                                                                                                                                <span asp-validation-for="Message" class="text-danger small"></span>
+                                                                                                                                                            </div>
+
+                                                                                                                                                            <!-- Consent Checkbox -->
+                                                                                                                                                            <div class="col-12">
+                                                                                                                                                                <div class="form-check">
+                                                                                                                                                                    <input asp-for="Consent" class="form-check-input" type="checkbox" />
+                                                                                                                                                                    <label asp-for="Consent" class="form-check-label text-secondary small">
+                                                                                                                                                                        I would like to be contacted about my enquiry, and to receive offers and promotions from SuperCloudServers by email and WhatsApp.
+                                                                                                                                                                    </label>
+                                                                                                                                                                </div>
+                                                                                                                                                                <span asp-validation-for="Consent" class="text-danger small d-block"></span>
+                                                                                                                                                            </div>
+
+                                                                                                                                                            <!-- Submit Button -->
+                                                                                                                                                            <div class="col-12 text-center mt-4">
+                                                                                                                                                                <button type="submit" class="btn btn-primary-scs btn-lg px-5 py-3 fs-5"
+                                                                                                                                                                        id="migrSubmitBtn">
+                                                                                                                                                                    <span>Request a Migration</span> <i class="bi bi-arrow-right"></i>
+                                                                                                                                                                </button>
+                                                                                                                                                                
+                                                                                                                                                            </div>
+                                                                                                                                                        </div>
+                                                                                                                                                    </form>
+                                                                                                                                                </div>
+                                                                                                                                            </div>
+                                                                                                                                        </div>
+                                                                                                                                    </div>
+                                                                                                                                </section>
