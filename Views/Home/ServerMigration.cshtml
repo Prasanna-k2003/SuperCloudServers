@@ -30,19 +30,15 @@
                     </a>
                 </div>
 
-                <div class="hero-trust-two-lines">
-                    <div class="trust-line">
-                        <div class="hero-trust-item">
-                            <i class="bi bi-person-check-fill text-success"></i> Handled by experienced engineers
-                        </div>
-                        <div class="hero-trust-item">
-                            <i class="bi bi-headset text-primary"></i> 24x7x365 support
-                        </div>
+                <div class="hero-trust-bar">
+                    <div class="hero-trust-item">
+                        <i class="bi bi-person-check-fill text-success"></i> <span>Handled by experienced engineers</span>
                     </div>
-                    <div class="trust-line">
-                        <div class="hero-trust-item">
-                            <i class="bi bi-shield-check text-info"></i> Old server stays untouched until approval
-                        </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-headset text-primary"></i> <span>24x7x365 support</span>
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="bi bi-shield-check text-info"></i> <span>Old server stays untouched until approval</span>
                     </div>
                 </div>
                 </div>
@@ -429,271 +425,247 @@
             </p>
         </div>
 
-        <!-- 2, 3 & 4. Quote Details & Preparation (Unified 3-Tab Interface) -->
-        <div class="card border-0 shadow-sm rounded-4 p-3 p-md-4 mb-4 bg-white">
-            <!-- Tabs Nav Pills -->
-            <div class="d-flex justify-content-center mb-3">
-                <ul class="nav nav-pills d-inline-flex flex-wrap justify-content-center" id="migrationQuoteTabs" role="tablist">
+        <!-- 2. Unified Tabbed Pricing Card -->
+        <div class="migration-quote-card">
+            <!-- Dark Green Pill Tab Bar -->
+            <div class="migration-quote-tabs-scroll">
+                <ul class="nav migration-quote-tabs" id="migrationQuoteTabs" role="tablist">
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link active px-4 py-2 rounded-pill fw-bold" id="tab-btn-calc" data-bs-toggle="pill"
-                                data-bs-target="#tab-pane-calc" type="button" role="tab" aria-controls="tab-pane-calc" aria-selected="true">
-                            <i class="bi bi-calculator text-primary me-2"></i>How Your Quote Is Calculated
+                        <button class="nav-link active" id="tab-btn-calc" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-calc" type="button" role="tab"
+                                aria-controls="tab-pane-calc" aria-selected="true">
+                            <i class="bi bi-calculator me-2"></i>How Your Quote Is Calculated
                         </button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link px-4 py-2 rounded-pill fw-bold" id="tab-btn-scopes" data-bs-toggle="pill"
-                                data-bs-target="#tab-pane-scopes" type="button" role="tab" aria-controls="tab-pane-scopes" aria-selected="false">
-                            <i class="bi bi-columns-gap text-info me-2"></i>Typical Migration Scopes
+                        <button class="nav-link" id="tab-btn-scopes" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-scopes" type="button" role="tab"
+                                aria-controls="tab-pane-scopes" aria-selected="false">
+                            <i class="bi bi-columns-gap me-2"></i>Typical Migration Scopes
                         </button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link px-4 py-2 rounded-pill fw-bold" id="tab-btn-prep" data-bs-toggle="pill"
-                                data-bs-target="#tab-pane-prep" type="button" role="tab" aria-controls="tab-pane-prep" aria-selected="false">
-                            <i class="bi bi-clipboard-check text-success me-2"></i>What We Need From You
+                        <button class="nav-link" id="tab-btn-prep" data-bs-toggle="pill"
+                                data-bs-target="#tab-pane-prep" type="button" role="tab"
+                                aria-controls="tab-pane-prep" aria-selected="false">
+                            <i class="bi bi-clipboard-check me-2"></i>What We Need From You
                         </button>
                     </li>
                 </ul>
             </div>
 
             <!-- Tab Content Panes -->
-            <div class="tab-content" id="migrationQuoteTabsContent">
-                <!-- Tab Pane 1: How Your Quote Is Calculated -->
+            <div class="tab-content mt-4" id="migrationQuoteTabsContent">
+                <!-- TAB 1: How Your Quote Is Calculated -->
                 <div class="tab-pane fade show active" id="tab-pane-calc" role="tabpanel" aria-labelledby="tab-btn-calc">
-                    <div class="d-flex align-items-center gap-2 mb-3">
-                        <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill">TRANSPARENT FACTORS</span>
-                        <h3 class="fw-bold mb-0 text-dark">How Your Quote Is Calculated</h3>
-                    </div>
-                    <p class="text-secondary mb-4">
-                        The price depends on what has to be moved and how carefully it must be handled. These are the factors we look at:
-                    </p>
-                    <div class="table-responsive">
-                        <table class="table table-hover align-middle mb-0">
-                            <thead class="table-light">
+                    <h3 class="fw-bold mb-3 migration-quote-heading">How your quote is calculated</h3>
+                    <div class="migration-table-wrap">
+                        <table class="migration-quote-table">
+                            <thead>
                                 <tr>
-                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 28%;">What we look at</th>
-                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">What it means for your move</th>
-                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">How it affects the quote</th>
-                                </tr>
-                            </thead>
-                            <tbody class="border-top-0">
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-window-stack text-primary me-2"></i>Number of websites or applications</td>
-                                    <td class="py-3 px-4 text-secondary">One site, several sites, or a full store or portal</td>
-                                    <td class="py-3 px-4 text-secondary">More sites mean more testing and more DNS changes</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-hdd-network text-primary me-2"></i>Data size</td>
-                                    <td class="py-3 px-4 text-secondary">Website files, databases and mail storage</td>
-                                    <td class="py-3 px-4 text-secondary">Larger data takes longer to copy, verify and sync</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-database text-primary me-2"></i>Databases</td>
-                                    <td class="py-3 px-4 text-secondary">Number, type and size (for example MySQL or SQL Server)</td>
-                                    <td class="py-3 px-4 text-secondary">Large or complex databases need extra checks before cutover</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-envelope text-primary me-2"></i>Email accounts and forwarders</td>
-                                    <td class="py-3 px-4 text-secondary">Mailboxes, forwarders and mail history</td>
-                                    <td class="py-3 px-4 text-secondary">More mailboxes mean more transfer and verification time</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-sliders text-primary me-2"></i>Control panels and accounts</td>
-                                    <td class="py-3 px-4 text-secondary">cPanel accounts, Plesk or a manual setup</td>
-                                    <td class="py-3 px-4 text-secondary">Multiple accounts are moved and checked one by one</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-gear-wide-connected text-primary me-2"></i>Special software or settings</td>
-                                    <td class="py-3 px-4 text-secondary">Custom PHP modules, cron jobs, background services</td>
-                                    <td class="py-3 px-4 text-secondary">Custom setups must be rebuilt and tested on the new server</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-arrow-repeat text-primary me-2"></i>Platform change</td>
-                                    <td class="py-3 px-4 text-secondary">Linux to Linux, Windows to Windows, or Linux to Windows</td>
-                                    <td class="py-3 px-4 text-secondary">A platform change needs conversion work and extra testing</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-server text-primary me-2"></i>Number of servers</td>
-                                    <td class="py-3 px-4 text-secondary">A single server or several servers, VPS or dedicated</td>
-                                    <td class="py-3 px-4 text-secondary">Each server adds planning, transfer and validation</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-clock-history text-primary me-2"></i>Switch timing</td>
-                                    <td class="py-3 px-4 text-secondary">Normal hours or a quiet window such as late night or a weekend</td>
-                                    <td class="py-3 px-4 text-secondary">Out-of-hours cutovers need scheduled engineer time</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <!-- Tab Pane 2: Typical Migration Scopes -->
-                <div class="tab-pane fade" id="tab-pane-scopes" role="tabpanel" aria-labelledby="tab-btn-scopes">
-                    <div class="d-flex align-items-center gap-2 mb-3">
-                        <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill">SCOPE EXAMPLES</span>
-                        <h3 class="fw-bold mb-0 text-dark">Typical Migration Scopes</h3>
-                    </div>
-                    <p class="text-secondary mb-4">
-                        These examples help clients see where their move fits. The final quote is always based on the submitted details.
-                    </p>
-                    <div class="table-responsive">
-                        <table class="table table-bordered table-hover align-middle mb-0">
-                            <thead class="table-light">
-                                <tr>
-                                    <th class="py-3 px-3 fw-bold text-dark" style="width: 22%;">Scope Aspect</th>
-                                    <th class="py-3 px-3 fw-bold text-primary" style="width: 26%;">Single website or app</th>
-                                    <th class="py-3 px-3 fw-bold text-primary" style="width: 26%;">Multiple websites, stores or accounts</th>
-                                    <th class="py-3 px-3 fw-bold text-primary" style="width: 26%;">Large or complex move</th>
+                                    <th style="width: 28%;">What we look at</th>
+                                    <th style="width: 36%;">What it means for your move</th>
+                                    <th style="width: 36%;">How it affects the quote</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">Typical case</td>
-                                    <td class="py-3 px-3 text-secondary">One website or basic application</td>
-                                    <td class="py-3 px-3 text-secondary">Up to 5 websites or cPanel accounts</td>
-                                    <td class="py-3 px-3 text-secondary">Multiple servers, large databases, special software or platform change</td>
+                                    <td class="fw-bold">Number of websites or applications</td>
+                                    <td>One website, several sites, or a web application</td>
+                                    <td>Each site adds planning, transfer and testing time</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">Data</td>
-                                    <td class="py-3 px-3 text-secondary">Up to 20 GB</td>
-                                    <td class="py-3 px-3 text-secondary">Larger combined data</td>
-                                    <td class="py-3 px-3 text-secondary">Large databases (over 50 GB) and complex storage</td>
+                                    <td class="fw-bold">Data size</td>
+                                    <td>Website files, databases and mailbox storage</td>
+                                    <td>Larger data takes longer to copy and verify</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">Files and databases</td>
-                                    <td class="py-3 px-3 text-secondary">Web files and database copied</td>
-                                    <td class="py-3 px-3 text-secondary">Everything in the single-site scope, for each site</td>
-                                    <td class="py-3 px-3 text-secondary">Planned in stages with extra validation</td>
+                                    <td class="fw-bold">Databases</td>
+                                    <td>The number and size of SQL Server databases</td>
+                                    <td>Each database needs transfer and checking before the switch</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">Email</td>
-                                    <td class="py-3 px-3 text-secondary">Up to 5 mailboxes moved</td>
-                                    <td class="py-3 px-3 text-secondary">Unlimited mailboxes and forwarders</td>
-                                    <td class="py-3 px-3 text-secondary">Full mail migration with verification</td>
+                                    <td class="fw-bold">Email accounts</td>
+                                    <td>Mailboxes and forwarders</td>
+                                    <td>Each mailbox adds setup and verification time</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">DNS</td>
-                                    <td class="py-3 px-3 text-secondary">Record check and guidance</td>
-                                    <td class="py-3 px-3 text-secondary">Scheduled quiet-hours DNS cutover</td>
-                                    <td class="py-3 px-3 text-secondary">Coordinated cutover plan with your DNS admin</td>
+                                    <td class="fw-bold">Access and accounts</td>
+                                    <td>Administrator access and user accounts on the server</td>
+                                    <td>Each account is checked and recreated on the new server</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">Testing</td>
-                                    <td class="py-3 px-3 text-secondary">Post-move check</td>
-                                    <td class="py-3 px-3 text-secondary">Dedicated staging environment testing</td>
-                                    <td class="py-3 px-3 text-secondary">Staged testing and a rollback plan</td>
+                                    <td class="fw-bold">Special software or settings</td>
+                                    <td>Custom IIS sites, ASP.NET settings and Windows services</td>
+                                    <td>Custom setups are rebuilt and tested on the new server</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-3 fw-semibold text-dark">Platform changes</td>
-                                    <td class="py-3 px-3 text-secondary">Not usual</td>
-                                    <td class="py-3 px-3 text-secondary">Not usual</td>
-                                    <td class="py-3 px-3 text-secondary">Linux to Windows or Windows to Linux conversion</td>
+                                    <td class="fw-bold">Number of servers</td>
+                                    <td>One server or several</td>
+                                    <td>Each server adds planning and validation</td>
                                 </tr>
-                                <tr class="table-light">
-                                    <td class="py-3 px-3 fw-bold text-dark">How it is quoted</td>
-                                    <td class="py-3 px-3 fw-bold text-primary">By scope</td>
-                                    <td class="py-3 px-3 fw-bold text-primary">By scope</td>
-                                    <td class="py-3 px-3 fw-bold text-primary">Tailored to the project</td>
+                                <tr>
+                                    <td class="fw-bold">Switch timing</td>
+                                    <td>A planned switch window agreed with you</td>
+                                    <td>A switch outside normal hours needs scheduled engineer time</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
 
-                <!-- Tab Pane 3: What We Need From You -->
-                <div class="tab-pane fade" id="tab-pane-prep" role="tabpanel" aria-labelledby="tab-btn-prep">
-                    <div class="d-flex align-items-center gap-2 mb-3">
-                        <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill">PREPARATION</span>
-                        <h3 class="fw-bold mb-0 text-dark">What We Need From You to Provide a Quote</h3>
-                    </div>
-                    <p class="text-secondary mb-4">
-                        Having these five details ready gives you the fastest and most accurate quote:
-                    </p>
-                    <div class="table-responsive">
-                        <table class="table table-hover align-middle mb-0">
-                            <thead class="table-light">
+                <!-- TAB 2: Typical Migration Scopes -->
+                <div class="tab-pane fade" id="tab-pane-scopes" role="tabpanel" aria-labelledby="tab-btn-scopes">
+                    <h3 class="fw-bold mb-2 migration-quote-heading">Typical migration scopes</h3>
+                    <p class="text-secondary mb-4">These examples help you see where your move fits. Your final quote is based on the details you send us.</p>
+                    <div class="migration-table-wrap">
+                        <table class="migration-quote-table">
+                            <thead>
                                 <tr>
-                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 28%;">What we need</th>
-                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">Details</th>
-                                    <th class="py-3 px-4 fw-bold text-dark" style="width: 36%;">Why we ask</th>
+                                    <th style="width: 22%;">Scope aspect</th>
+                                    <th style="width: 26%;">One website or application</th>
+                                    <th style="width: 26%;">Several websites or mailboxes</th>
+                                    <th style="width: 26%;">Large or complex move</th>
                                 </tr>
                             </thead>
-                            <tbody class="border-top-0">
+                            <tbody>
                                 <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-key-fill text-primary me-2"></i>Access to the current server</td>
-                                    <td class="py-3 px-4 text-secondary">Login details, shared only through our encrypted credentials portal, never by plain email</td>
-                                    <td class="py-3 px-4 text-secondary">To see the real size, software and settings before quoting</td>
+                                    <td class="fw-bold">Typical case</td>
+                                    <td>One website or basic application</td>
+                                    <td>Several websites or email accounts</td>
+                                    <td>Several servers, large databases or special software</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-list-check text-primary me-2"></i>List of domains, databases and mailboxes</td>
-                                    <td class="py-3 px-4 text-secondary">Which sites and email accounts must move</td>
-                                    <td class="py-3 px-4 text-secondary">To define the exact scope and avoid surprises</td>
+                                    <td class="fw-bold">Data</td>
+                                    <td>Up to 20 GB</td>
+                                    <td>Larger combined data</td>
+                                    <td>Large databases and complex storage</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-globe2 text-primary me-2"></i>Access to your domain registrar or DNS</td>
-                                    <td class="py-3 px-4 text-secondary">Access to update nameservers or A records, or contact details of your DNS admin</td>
-                                    <td class="py-3 px-4 text-secondary">To point your domain to the new server at the right moment</td>
+                                    <td class="fw-bold">Files and databases</td>
+                                    <td>Web files and one database</td>
+                                    <td>Everything in the single-site scope, for each site</td>
+                                    <td>Moved in stages with extra checks</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-gear-fill text-primary me-2"></i>Special software or custom settings</td>
-                                    <td class="py-3 px-4 text-secondary">Specific PHP modules, cron frequencies or software your site depends on</td>
-                                    <td class="py-3 px-4 text-secondary">To rebuild the same environment on the new server</td>
+                                    <td class="fw-bold">Email</td>
+                                    <td>Up to 5 mailboxes</td>
+                                    <td>Mailboxes and forwarders, agreed with you</td>
+                                    <td>Full email move, checked before the switch</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3 px-4 fw-semibold text-dark"><i class="bi bi-calendar-event text-primary me-2"></i>Preferred date and time for the switch</td>
-                                    <td class="py-3 px-4 text-secondary">A quiet maintenance window such as late night or a weekend</td>
-                                    <td class="py-3 px-4 text-secondary">To schedule engineers and reduce downtime</td>
+                                    <td class="fw-bold">DNS</td>
+                                    <td>Guidance on pointing your domain</td>
+                                    <td>Switch window agreed with you</td>
+                                    <td>Coordinated switch plan agreed with you</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Testing</td>
+                                    <td>Check after the move</td>
+                                    <td>Testing on the new server before the switch</td>
+                                    <td>Staged testing and a rollback plan</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">How it is quoted</td>
+                                    <td>By scope</td>
+                                    <td>By scope</td>
+                                    <td>Tailored to the project</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
-            </div>
-        </div>
 
-        <!-- 7. Included With Every Migration & Call to Action -->
-        <div class="card border-0 shadow-sm rounded-4 p-3 p-md-4 bg-white">
+                <!-- TAB 3: What We Need From You -->
+                <div class="tab-pane fade" id="tab-pane-prep" role="tabpanel" aria-labelledby="tab-btn-prep">
+                    <h3 class="fw-bold mb-2 migration-quote-heading">What we need from you to provide a quote</h3>
+                    <p class="text-secondary mb-4">Having these details ready gives you the fastest and most accurate quote.</p>
+                    <div class="migration-table-wrap">
+                        <table class="migration-quote-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 28%;">What we need</th>
+                                    <th style="width: 36%;">Details</th>
+                                    <th style="width: 36%;">Why we ask</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">Access to the current server</td>
+                                    <td>Login details, shared through a secure route we agree with you</td>
+                                    <td>To see the real size, software and settings before we quote</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">List of websites, databases and mailboxes</td>
+                                    <td>Which sites and email accounts must move</td>
+                                    <td>To define the exact scope and avoid surprises</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Access to your domain settings</td>
+                                    <td>Access to update your domain, or the contact details of your DNS administrator</td>
+                                    <td>To point your domain to the new server at the right moment</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Special software or settings</td>
+                                    <td>Any software or settings your site depends on</td>
+                                    <td>To rebuild the same environment on the new server</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Preferred switch date and time</td>
+                                    <td>A quiet period that suits your business</td>
+                                    <td>To schedule our engineers and reduce disruption</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-secondary small mt-3 mb-0">We never ask for passwords in a public form.</p>
+                </div>
+            </div>
+
+            <hr class="migration-quote-divider" />
+
+            <!-- 3. What You Can Expect & Ready to move? -->
             <div class="row align-items-center g-4">
                 <div class="col-lg-8">
                     <div class="d-flex align-items-center gap-2 mb-3">
                         <span class="badge bg-success-subtle text-success fw-bold px-3 py-2 rounded-pill">OUR COMMITMENT</span>
-                        <h3 class="fw-bold mb-0 text-dark">Included With Every Migration</h3>
+                        <h3 class="fw-bold mb-0 text-dark">What You Can Expect</h3>
                     </div>
-                    <p class="text-secondary mb-4">Every quote we provide includes end-to-end technical safeguards and support:</p>
                     <div class="row g-3">
                         <div class="col-md-6">
                             <div class="d-flex align-items-start gap-2">
                                 <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
-                                <span class="text-secondary small">Secure handling of your credentials through an encrypted portal</span>
+                                <span class="text-secondary small">We explain each step in plain language</span>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="d-flex align-items-start gap-2">
                                 <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
-                                <span class="text-secondary small">A full backup or copy of your data before the move</span>
+                                <span class="text-secondary small">We agree the scope with you before we start</span>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="d-flex align-items-start gap-2">
                                 <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
-                                <span class="text-secondary small">Testing of your site and databases on the new server before the switch</span>
+                                <span class="text-secondary small">We test your site and databases on the new server before the switch</span>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="d-flex align-items-start gap-2">
                                 <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
-                                <span class="text-secondary small">Email and DNS guidance throughout the switch</span>
+                                <span class="text-secondary small">You approve the switch before we point your domain</span>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="d-flex align-items-start gap-2">
                                 <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
-                                <span class="text-secondary small">A named engineer or team to contact during the move</span>
+                                <span class="text-secondary small">We stay available by email and phone during the move</span>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="d-flex align-items-start gap-2">
                                 <i class="bi bi-check-circle-fill text-success fs-5 mt-1 flex-shrink-0"></i>
-                                <span class="text-secondary small">No hidden charges: the quote lists everything clearly</span>
+                                <span class="text-secondary small">You receive a written quote before any work begins</span>
                             </div>
                         </div>
                     </div>
@@ -701,7 +673,7 @@
                 <div class="col-lg-4 text-center text-lg-end">
                     <div class="p-4 bg-light rounded-4 border text-center">
                         <h5 class="fw-bold mb-2 text-dark">Ready to move?</h5>
-                        <p class="text-secondary small mb-3">Fill in the short form and get your quote within 24 hours.</p>
+                        <p class="text-secondary small mb-3">Tell us where your site lives today and we will plan the move.</p>
                         <a href="#migration-form" class="btn btn-primary-scs w-100 py-3 fw-bold rounded-pill shadow-sm">
                             <i class="bi bi-send-fill me-1"></i> Request My Migration Quote
                         </a>
@@ -930,7 +902,7 @@
                     <i class="bi bi-box-arrow-in-right me-1"></i> Get in Touch
                 </a>
                 <a href="https://wa.me/917401666633?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Server%20Migration%20services%20on%20SuperCloudServers.com." target="_blank" rel="noopener" class="btn btn-outline-light fw-bold px-4 py-3 rounded-pill fs-6">
-                    <i class="bi bi-telephone-fill me-1"></i> WhatsApp Us
+                    <i class="bi bi-whatsapp me-1" style="color: #25D366;" aria-hidden="true"></i> WhatsApp Us
                 </a>
             </div>
         </div>

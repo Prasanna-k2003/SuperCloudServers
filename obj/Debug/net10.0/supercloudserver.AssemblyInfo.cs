@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SuperCloudWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c9e2f5a8e653a33fa38957e47cb6a8c8fcd86155")]
 [assembly: System.Reflection.AssemblyProductAttribute("SuperCloudWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SuperCloudWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

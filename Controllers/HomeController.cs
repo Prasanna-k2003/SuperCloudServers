@@ -232,7 +232,7 @@ public class HomeController : Controller
         return View(vm);
     }
 
-    public IActionResult Contact(string? platform, string? plan, string? price, string? billing)
+    public IActionResult Contact(string? platform, string? plan, string? price, string? billing, string? specs)
     {
         var form = new GetStartedViewModel();
         if (!string.IsNullOrEmpty(platform)) form.Platform = platform;
@@ -244,7 +244,8 @@ public class HomeController : Controller
                 ? "Custom quotation required."
                 : (string.IsNullOrWhiteSpace(price) ? "See selected plan" : price);
             var osText = string.IsNullOrWhiteSpace(platform) ? "Linux" : platform;
-            form.Message = $"Operating System: {osText} Cloud Server\nSelected Cloud Plan: {plan}\nRecommended Price: {priceText}\nBilling Period: {billingText}";
+            var specsLine = string.IsNullOrWhiteSpace(specs) ? string.Empty : $"\nSelected Specs: {specs}";
+            form.Message = $"Operating System: {osText} Cloud Server\nSelected Cloud Plan: {plan}{specsLine}\nRecommended Price: {priceText}\nBilling Period: {billingText}";
         }
         ViewBag.SelectedBilling = billing;
         return View(form);

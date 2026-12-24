@@ -5,6 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Current state
     let currentCycle = 'yearly'; // 'monthly' or 'yearly'
     let currentPlatform = 'Linux'; // 'Linux' or 'Windows'
+    let currentCurrency = 'INR'; // 'INR' or 'USD'
+    let exchangeRateInrPerUsd = 92.3659;
 
     // Navbar scroll effect
     const navbar = document.querySelector('.scs-navbar');
@@ -42,45 +44,113 @@ document.addEventListener('DOMContentLoaded', () => {
     const calcPriceEl = document.getElementById('calc-total-price');
     const calcSymbolEl = document.getElementById('calc-currency-symbol');
     const calcPeriodLabelEl = document.getElementById('calc-period-label');
+    const calcBillingNoteEl = document.getElementById('calc-billing-note');
     const calcApplyBtn = document.getElementById('calc-apply-btn');
 
     const calculatorSliderBounds = {
         Windows: {
-            cpuMin: 2, cpuMax: 4, cpuStep: 1, cpuLabels: ['2 Cores', '3 Cores', '4 Cores'],
-            ramMin: 2, ramMax: 16, ramStep: 2, ramLabels: ['2 GB', '8 GB', '16 GB'],
-            diskMin: 40, diskMax: 90, diskStep: 10, diskLabels: ['40 GB', '60 GB', '90 GB'],
-            bwMin: 1, bwMax: 30, bwStep: 0.5, bwLabels: ['1 TB', '15 TB', '30 TB']
+            cpuSteps: [2, 4], cpuLabels: ['2 Cores', '4 Cores'],
+            ramSteps: [2, 4, 6, 8, 16], ramLabels: ['2 GB', '4 GB', '6 GB', '8 GB', '16 GB'],
+            diskSteps: [40, 50, 60, 70, 90], diskLabels: ['40 GB', '50 GB', '60 GB', '70 GB', '90 GB'],
+            bwSteps: [1, 1.5, 2, 25, 30], bwLabels: ['1 TB', '1.5 TB', '2 TB', '25 TB', '30 TB']
         },
         Linux: {
-            cpuMin: 2, cpuMax: 6, cpuStep: 1, cpuLabels: ['2 Cores', '4 Cores', '6 Cores'],
-            ramMin: 2, ramMax: 32, ramStep: 2, ramLabels: ['2 GB', '8 GB', '16 GB', '32 GB'],
-            diskMin: 20, diskMax: 240, diskStep: 20, diskLabels: ['20 GB', '100 GB', '240 GB'],
-            bwMin: 2, bwMax: 10, bwStep: 1, bwLabels: ['2 TB', '5 TB', '10 TB']
+            cpuSteps: [2, 4, 6], cpuLabels: ['2 Cores', '4 Cores', '6 Cores'],
+            ramSteps: [2, 4, 8, 16, 32], ramLabels: ['2 GB', '4 GB', '8 GB', '16 GB', '32 GB'],
+            diskSteps: [20, 40, 60, 160, 240], diskLabels: ['20 GB', '40 GB', '60 GB', '160 GB', '240 GB'],
+            bwSteps: [2, 4, 5, 8, 10], bwLabels: ['2 TB', '4 TB', '5 TB', '8 TB', '10 TB']
         }
     };
 
+    function getSliderActualValue(slider, steps) {
+        if (!slider) return 0;
+        if (Array.isArray(steps) && steps.length > 0) {
+            const idx = Math.max(0, Math.min(steps.length - 1, Math.round(parseFloat(slider.value) || 0)));
+            return steps[idx];
+        }
+        return parseFloat(slider.value) || 0;
+    }
+
+    // Merge single-source-of-truth plan prices rendered from CloudDataService
+    const plansDataEl = document.getElementById('cloud-plans-data');
+    let serverPlansData = null;
+    if (plansDataEl) {
+        try {
+            serverPlansData = JSON.parse(plansDataEl.textContent || '{}');
+        } catch (err) {
+            console.warn('Could not parse #cloud-plans-data:', err);
+        }
+    }
+
+    function getServerPlanPrice(platform, name) {
+        const list = serverPlansData?.[platform];
+        if (!Array.isArray(list)) return null;
+        return list.find(p => p.name === name) || null;
+    }
+
     const calculatorPackages = {
         Windows: [
-            { name: 'Small Biz', cpu: 2, ram: 2, disk: 40, bw: 1, monthlyInr: 6000 },
-            { name: 'SME', cpu: 2, ram: 4, disk: 50, bw: 1.5, monthlyInr: 8000 },
-            { name: 'Corporate', cpu: 2, ram: 6, disk: 60, bw: 2, monthlyInr: 11000 },
-            { name: 'Package 4', cpu: 4, ram: 8, disk: 70, bw: 25, monthlyInr: 15000 },
-            { name: 'Package 5', cpu: 4, ram: 16, disk: 90, bw: 30, monthlyInr: 22000 }
+            { name: 'Small Biz', cpu: 2, ram: 2, disk: 40, bw: 1, monthlyInr: 6000, annualInr: 60000, monthlyUsd: 80, annualUsd: 800 },
+            { name: 'SME', cpu: 2, ram: 4, disk: 50, bw: 1.5, monthlyInr: 8000, annualInr: 80000, monthlyUsd: 107, annualUsd: 1067 },
+            { name: 'Corporate', cpu: 2, ram: 6, disk: 60, bw: 2, monthlyInr: 11000, annualInr: 110000, monthlyUsd: 147, annualUsd: 1467 },
+            { name: 'Package 4', cpu: 4, ram: 8, disk: 70, bw: 25, monthlyInr: 15000, annualInr: 150000, monthlyUsd: 200, annualUsd: 2000 },
+            { name: 'Package 5', cpu: 4, ram: 16, disk: 90, bw: 30, monthlyInr: 22000, annualInr: 220000, monthlyUsd: 293, annualUsd: 2933 }
         ],
         Linux: [
-            { name: 'Small Biz', cpu: 2, ram: 2, disk: 20, bw: 2, monthlyInr: 1500 },
-            { name: 'SME', cpu: 2, ram: 8, disk: 60, bw: 4, monthlyInr: 6000 },
-            { name: 'Corporate', cpu: 4, ram: 32, disk: 160, bw: 5, monthlyInr: 15000 },
-            { name: 'Package 4', cpu: 2, ram: 2, disk: 40, bw: 2, monthlyInr: 2500 },
-            { name: 'Package 5', cpu: 2, ram: 4, disk: 60, bw: 2, monthlyInr: 4000 },
-            { name: 'Package 6', cpu: 4, ram: 4, disk: 160, bw: 5, monthlyInr: 9000 },
-            { name: 'Package 7', cpu: 4, ram: 8, disk: 160, bw: 5, monthlyInr: 11000 },
-            { name: 'Package 8', cpu: 4, ram: 16, disk: 160, bw: 5, monthlyInr: 13000 },
-            { name: 'Package 9', cpu: 6, ram: 8, disk: 240, bw: 8, monthlyInr: 17500 },
-            { name: 'Package 10', cpu: 6, ram: 16, disk: 240, bw: 8, monthlyInr: 20000 },
-            { name: 'Package 11', cpu: 6, ram: 32, disk: 240, bw: 10, monthlyInr: 25000 }
+            { name: 'Small Biz', cpu: 2, ram: 2, disk: 20, bw: 2, monthlyInr: 1500, annualInr: 15000, monthlyUsd: 20, annualUsd: 200 },
+            { name: 'Package 4', cpu: 2, ram: 2, disk: 40, bw: 2, monthlyInr: 2500, annualInr: 25000, monthlyUsd: 33, annualUsd: 333 },
+            { name: 'Package 5', cpu: 2, ram: 4, disk: 60, bw: 2, monthlyInr: 4000, annualInr: 40000, monthlyUsd: 53, annualUsd: 533 },
+            { name: 'SME', cpu: 2, ram: 8, disk: 60, bw: 4, monthlyInr: 6000, annualInr: 60000, monthlyUsd: 80, annualUsd: 800 },
+            { name: 'Package 6', cpu: 4, ram: 4, disk: 160, bw: 5, monthlyInr: 9000, annualInr: 90000, monthlyUsd: 120, annualUsd: 1200 },
+            { name: 'Package 7', cpu: 4, ram: 8, disk: 160, bw: 5, monthlyInr: 11000, annualInr: 110000, monthlyUsd: 147, annualUsd: 1467 },
+            { name: 'Package 8', cpu: 4, ram: 16, disk: 160, bw: 5, monthlyInr: 13000, annualInr: 130000, monthlyUsd: 173, annualUsd: 1733 },
+            { name: 'Corporate', cpu: 4, ram: 32, disk: 160, bw: 5, monthlyInr: 15000, annualInr: 150000, monthlyUsd: 200, annualUsd: 2000 },
+            { name: 'Package 9', cpu: 6, ram: 8, disk: 240, bw: 8, monthlyInr: 17500, annualInr: 175000, monthlyUsd: 233, annualUsd: 2333 },
+            { name: 'Package 10', cpu: 6, ram: 16, disk: 240, bw: 8, monthlyInr: 20000, annualInr: 200000, monthlyUsd: 267, annualUsd: 2667 },
+            { name: 'Package 11', cpu: 6, ram: 32, disk: 240, bw: 10, monthlyInr: 25000, annualInr: 250000, monthlyUsd: 333, annualUsd: 3333 }
         ]
     };
+
+    // Hydrate calculator packages from serverPlansData when available
+    ['Linux', 'Windows'].forEach(platform => {
+        (calculatorPackages[platform] || []).forEach(pkg => {
+            const sp = getServerPlanPrice(platform, pkg.name);
+            if (sp) {
+                pkg.monthlyInr = sp.monthlyInr;
+                pkg.annualInr = sp.annualInr;
+                pkg.monthlyUsd = sp.monthlyUsd;
+                pkg.annualUsd = sp.annualUsd;
+            }
+        });
+    });
+
+    const calculatorExtraRates = {
+        Linux: { cpu: 750, ram: 100, disk: 20, bw: 300 },
+        Windows: { cpu: 750, ram: 300, disk: 40, bw: 60 }
+    };
+
+    function calculateCalculatorMonthlyInr(platform, cpu, ram, disk, bw) {
+        const list = calculatorPackages[platform] || [];
+        const rates = calculatorExtraRates[platform];
+        if (!list.length || !rates) return 0;
+
+        // 1. Find every plan where all four specs are equal to or below the selection.
+        const eligible = list.filter(p => p.cpu <= cpu && p.ram <= ram && p.disk <= disk && p.bw <= bw);
+        if (eligible.length === 0) return list[0].monthlyInr;
+
+        // 2. For each: plan price + (extra units × rate) for all four.
+        // 3. M = the highest of those results.
+        let maxPrice = -Infinity;
+        for (const p of eligible) {
+            const candidate = p.monthlyInr
+                + (cpu - p.cpu) * rates.cpu
+                + (ram - p.ram) * rates.ram
+                + (disk - p.disk) * rates.disk
+                + (bw - p.bw) * rates.bw;
+            if (candidate > maxPrice) maxPrice = candidate;
+        }
+        return maxPrice;
+    }
 
     function findMatchingCalculatorPackage(platform, cpu, ram, disk, bw) {
         const list = calculatorPackages[platform] || [];
@@ -102,10 +172,11 @@ document.addEventListener('DOMContentLoaded', () => {
     function updateCalculatorPrice() {
         if (!cpuSlider || !ramSlider || !diskSlider || !bwSlider) return;
 
-        const cpu = parseFloat(cpuSlider.value) || 2;
-        const ram = parseFloat(ramSlider.value) || 2;
-        const disk = parseFloat(diskSlider.value) || 20;
-        const bw = parseFloat(bwSlider.value) || 1;
+        const bounds = calculatorSliderBounds[currentPlatform] || {};
+        const cpu = getSliderActualValue(cpuSlider, bounds.cpuSteps);
+        const ram = getSliderActualValue(ramSlider, bounds.ramSteps);
+        const disk = getSliderActualValue(diskSlider, bounds.diskSteps);
+        const bw = getSliderActualValue(bwSlider, bounds.bwSteps);
 
         updateSliderTrackFill(cpuSlider);
         updateSliderTrackFill(ramSlider);
@@ -117,12 +188,21 @@ document.addEventListener('DOMContentLoaded', () => {
         if (diskValEl) diskValEl.textContent = disk + ' GB';
         if (bwValEl) bwValEl.textContent = bw + ' TB';
 
-        const matched = findMatchingCalculatorPackage(currentPlatform, cpu, ram, disk, bw);
-        if (!matched) return;
+        const monthlyInr = calculateCalculatorMonthlyInr(currentPlatform, cpu, ram, disk, bw);
+        const isYearly = currentCycle === 'yearly';
+        const isUsd = currentCurrency === 'USD';
 
-        if (calcSymbolEl) calcSymbolEl.textContent = '₹';
-        if (calcPriceEl) calcPriceEl.textContent = matched.monthlyInr.toLocaleString('en-IN');
-        if (calcPeriodLabelEl) calcPeriodLabelEl.textContent = '/ month';
+        if (calcSymbolEl) calcSymbolEl.textContent = isUsd ? '$' : '₹';
+        if (calcPriceEl) {
+            if (isUsd) {
+                const displayUsd = Math.round(isYearly ? (monthlyInr * 10) / 75 : monthlyInr / 75);
+                calcPriceEl.textContent = displayUsd.toLocaleString('en-US', { maximumFractionDigits: 0 });
+            } else {
+                const displayInr = Math.round(isYearly ? monthlyInr * 10 : monthlyInr);
+                calcPriceEl.textContent = displayInr.toLocaleString('en-IN');
+            }
+        }
+        if (calcPeriodLabelEl) calcPeriodLabelEl.textContent = isYearly ? '/ year' : '/ month';
     }
 
     function setActivePlatform(platform) {
@@ -144,25 +224,47 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const bounds = calculatorSliderBounds[currentPlatform];
         if (bounds && cpuSlider && ramSlider && diskSlider && bwSlider) {
-            cpuSlider.min = String(bounds.cpuMin);
-            cpuSlider.max = String(bounds.cpuMax);
-            cpuSlider.step = String(bounds.cpuStep);
-            cpuSlider.value = String(bounds.cpuMin);
+            if (Array.isArray(bounds.cpuSteps)) {
+                cpuSlider.min = '0';
+                cpuSlider.max = String(bounds.cpuSteps.length - 1);
+                cpuSlider.step = '1';
+                cpuSlider.value = '0';
 
-            ramSlider.min = String(bounds.ramMin);
-            ramSlider.max = String(bounds.ramMax);
-            ramSlider.step = String(bounds.ramStep);
-            ramSlider.value = String(bounds.ramMin);
+                ramSlider.min = '0';
+                ramSlider.max = String(bounds.ramSteps.length - 1);
+                ramSlider.step = '1';
+                ramSlider.value = '0';
 
-            diskSlider.min = String(bounds.diskMin);
-            diskSlider.max = String(bounds.diskMax);
-            diskSlider.step = String(bounds.diskStep);
-            diskSlider.value = String(bounds.diskMin);
+                diskSlider.min = '0';
+                diskSlider.max = String(bounds.diskSteps.length - 1);
+                diskSlider.step = '1';
+                diskSlider.value = '0';
 
-            bwSlider.min = String(bounds.bwMin);
-            bwSlider.max = String(bounds.bwMax);
-            bwSlider.step = String(bounds.bwStep);
-            bwSlider.value = String(bounds.bwMin);
+                bwSlider.min = '0';
+                bwSlider.max = String(bounds.bwSteps.length - 1);
+                bwSlider.step = '1';
+                bwSlider.value = '0';
+            } else {
+                cpuSlider.min = String(bounds.cpuMin);
+                cpuSlider.max = String(bounds.cpuMax);
+                cpuSlider.step = String(bounds.cpuStep);
+                cpuSlider.value = String(bounds.cpuMin);
+
+                ramSlider.min = String(bounds.ramMin);
+                ramSlider.max = String(bounds.ramMax);
+                ramSlider.step = String(bounds.ramStep);
+                ramSlider.value = String(bounds.ramMin);
+
+                diskSlider.min = String(bounds.diskMin);
+                diskSlider.max = String(bounds.diskMax);
+                diskSlider.step = String(bounds.diskStep);
+                diskSlider.value = String(bounds.diskMin);
+
+                bwSlider.min = String(bounds.bwMin);
+                bwSlider.max = String(bounds.bwMax);
+                bwSlider.step = String(bounds.bwStep);
+                bwSlider.value = String(bounds.bwMin);
+            }
 
             if (cpuScaleEl) cpuScaleEl.innerHTML = bounds.cpuLabels.map(l => `<span>${l}</span>`).join('');
             if (ramScaleEl) ramScaleEl.innerHTML = bounds.ramLabels.map(l => `<span>${l}</span>`).join('');
@@ -171,8 +273,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (savingsChipScale) {
-            const corpSaveInr = currentPlatform === 'Windows' ? 26400 : 36000;
-            savingsChipScale.innerHTML = `<i class="bi bi-cash-stack text-success me-2"></i> Save ₹${corpSaveInr.toLocaleString('en-IN')}/yr on Corporate plan`;
+            if (currentPlatform === 'Windows') {
+                savingsChipScale.innerHTML = `<i class="bi bi-speedometer2 text-success me-2"></i> 1 Gbps port speed on every plan`;
+            } else {
+                savingsChipScale.innerHTML = `<i class="bi bi-server text-success me-2"></i> Choose Ubuntu, AlmaLinux or Rocky Linux`;
+            }
         }
 
         if (platformInput) platformInput.value = currentPlatform;
@@ -231,25 +336,37 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     function syncBillingBtns(cycle) {
+        const normalizedCycle = (cycle === 'yearly' || cycle === '1year') ? 'yearly' : 'monthly';
         billingCycleBtns.forEach(b => {
             const btnCycle = b.getAttribute('data-cycle');
-            if (btnCycle === cycle || (cycle === 'yearly' && (btnCycle === '1year' || btnCycle === 'yearly'))) {
-                b.classList.add('active');
-            } else {
-                b.classList.remove('active');
-            }
+            const isActive = (btnCycle === normalizedCycle || (normalizedCycle === 'yearly' && (btnCycle === '1year' || btnCycle === 'yearly')));
+            b.classList.toggle('active', isActive);
+            b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+        document.querySelectorAll('.billing-slider-toggle').forEach(slider => {
+            slider.setAttribute('data-cycle', normalizedCycle);
         });
         cycleRadios.forEach(r => {
-            r.checked = (r.value === cycle);
+            r.checked = (r.value === normalizedCycle);
         });
     }
 
     function updatePricingDisplay() {
+        const isUsd = currentCurrency === 'USD';
+        const isYearly = currentCycle === 'yearly';
         const priceBoxes = document.querySelectorAll('.plan-price-box');
         priceBoxes.forEach(box => {
+            const isLinuxBox = box.getAttribute('data-platform') === 'Linux';
             const monthlyInr = parseFloat(box.getAttribute('data-inr-monthly') || '0');
+            const normalMonthlyInrAttr = parseFloat(box.getAttribute('data-inr-normal-monthly') || '0');
             const annualInrAttr = parseFloat(box.getAttribute('data-inr-annual') || '0');
+            const normalAnnualInrAttr = parseFloat(box.getAttribute('data-inr-normal-annual') || '0');
             const annualInr = annualInrAttr > 0 ? annualInrAttr : Math.round(monthlyInr * 12 * 0.8);
+
+            const monthlyUsdAttr = parseFloat(box.getAttribute('data-usd-monthly') || '0');
+            const annualUsdAttr = parseFloat(box.getAttribute('data-usd-annual') || '0');
+            const monthlyUsd = monthlyUsdAttr > 0 ? monthlyUsdAttr : Math.round((monthlyInr / exchangeRateInrPerUsd) * 100) / 100;
+            const annualUsd = annualUsdAttr > 0 ? annualUsdAttr : Math.round((annualInr / exchangeRateInrPerUsd) * 100) / 100;
 
             const crossedEl = box.querySelector('.plan-crossed-price');
             const symbolEl = box.querySelector('.plan-currency');
@@ -259,23 +376,54 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (!symbolEl || !amountEl) return;
 
-            const isYearly = currentCycle === 'yearly';
-            const displayInr = isYearly ? annualInr : monthlyInr;
-            const crossedInr = Math.round(displayInr / 0.8);
             const periodText = isYearly ? '/ year' : '/ month';
 
-            if (crossedEl) crossedEl.textContent = `₹${crossedInr.toLocaleString('en-IN')}`;
-            symbolEl.textContent = '₹';
-            amountEl.textContent = displayInr.toLocaleString('en-IN');
+            if (isUsd) {
+                const displayUsd = isYearly ? annualUsd : monthlyUsd;
+                const normalUsdAttr = parseFloat(box.getAttribute(isYearly ? 'data-usd-normal-annual' : 'data-usd-normal-monthly') || '0');
+                const crossedUsd = normalUsdAttr > 0 ? normalUsdAttr : Math.round((displayUsd / 0.8) * 100) / 100;
+                const fmtOpts = { maximumFractionDigits: 0 };
+                if (crossedEl) crossedEl.textContent = `$${crossedUsd.toLocaleString('en-US', fmtOpts)}`;
+                symbolEl.textContent = '$';
+                amountEl.textContent = displayUsd.toLocaleString('en-US', fmtOpts);
+            } else {
+                const displayInr = isYearly ? annualInr : monthlyInr;
+                const normalInrAttr = isYearly ? normalAnnualInrAttr : normalMonthlyInrAttr;
+                const crossedInr = normalInrAttr > 0 ? normalInrAttr : Math.round(displayInr / 0.8);
+                if (crossedEl) crossedEl.textContent = `₹${crossedInr.toLocaleString('en-IN')}`;
+                symbolEl.textContent = '₹';
+                amountEl.textContent = displayInr.toLocaleString('en-IN');
+            }
+
             if (periodEl) periodEl.textContent = periodText;
-            if (noteEl) {
+            if (noteEl && !isLinuxBox) {
                 noteEl.textContent = isYearly
                     ? 'Yearly billing is shown with a 20% saving. Pay monthly or yearly. Storage and bandwidth are shown on each package.'
                     : 'Pay monthly or yearly. Yearly billing is shown with a 20% saving. Storage and bandwidth are shown on each package.';
             }
         });
+
+        if (savingsChipScale) {
+            if (currentPlatform === 'Windows') {
+                savingsChipScale.innerHTML = `<i class="bi bi-speedometer2 text-success me-2"></i> 1 Gbps port speed on every plan`;
+            } else {
+                savingsChipScale.innerHTML = `<i class="bi bi-server text-success me-2"></i> Choose Ubuntu, AlmaLinux or Rocky Linux`;
+            }
+        }
+
         updateCalculatorPrice();
     }
+
+    // Load live exchange rate from currency.json
+    fetch('/data/currency.json')
+        .then(res => res.ok ? res.json() : null)
+        .then(data => {
+            if (data && typeof data.rateInrPerUsd === 'number' && data.rateInrPerUsd > 0) {
+                exchangeRateInrPerUsd = data.rateInrPerUsd;
+                updatePricingDisplay();
+            }
+        })
+        .catch(() => { /* Keep default rate */ });
 
     // Initialize pricing display on page load
     syncBillingBtns(currentCycle);
@@ -339,29 +487,30 @@ document.addEventListener('DOMContentLoaded', () => {
     if (calcApplyBtn) {
         calcApplyBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            const cpu = parseFloat(cpuSlider?.value || '2');
-            const ram = parseFloat(ramSlider?.value || '2');
-            const disk = parseFloat(diskSlider?.value || '20');
-            const bw = parseFloat(bwSlider?.value || '1');
+            const bounds = calculatorSliderBounds[currentPlatform] || {};
+            const cpu = getSliderActualValue(cpuSlider, bounds.cpuSteps);
+            const ram = getSliderActualValue(ramSlider, bounds.ramSteps);
+            const disk = getSliderActualValue(diskSlider, bounds.diskSteps);
+            const bw = getSliderActualValue(bwSlider, bounds.bwSteps);
             const matched = findMatchingCalculatorPackage(currentPlatform, cpu, ram, disk, bw);
             if (!matched) return;
 
             const isYearly = currentCycle === 'yearly';
             const billingLabel = isYearly ? 'Yearly' : 'Monthly';
+            const displayedSymbol = calcSymbolEl?.textContent?.trim() || '₹';
+            const displayedAmount = calcPriceEl?.textContent?.trim() || '';
+            const displayedPeriod = calcPeriodLabelEl?.textContent?.trim() || (isYearly ? '/ year' : '/ month');
+            const displayedPrice = displayedAmount ? `${displayedSymbol}${displayedAmount} ${displayedPeriod}` : '';
+            const specs = `${cpu} vCPU, ${ram} GB RAM, ${disk} GB disk, ${bw} TB bandwidth`;
 
-            const platformField = document.getElementById('FormModel_Platform');
-            if (platformField) platformField.value = currentPlatform;
-
-            const planField = document.getElementById('FormModel_Plan');
-            if (planField) planField.value = matched.name;
-
-            const msgField = document.getElementById('FormModel_Message');
-            if (msgField) {
-                msgField.value = `Operating System: ${currentPlatform} Cloud Server | Package: ${matched.name} | Selected: ${cpu} vCPU, ${ram} GB RAM, ${disk} GB disk, ${bw} TB bandwidth | Billing: ${billingLabel}.`;
-            }
-
-            const formSection = document.getElementById('get-started');
-            formSection?.scrollIntoView({ behavior: 'smooth' });
+            const params = new URLSearchParams({
+                platform: currentPlatform,
+                plan: matched.name,
+                price: displayedPrice,
+                billing: billingLabel,
+                specs: specs
+            });
+            window.location.href = `/contact?${params.toString()}#enquiry`;
         });
     }
 

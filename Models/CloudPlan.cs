@@ -15,18 +15,27 @@ public class CloudPlan
     public decimal ExchangeRateInrPerUsd { get; set; } = 92.3659m;
     public string SavePercentage { get; set; } = "20%";
 
+    // Optional explicit price overrides (used when exact published prices must not be recalculated)
+    public decimal? OverrideNormalPriceMonthlyInr { get; set; }
+    public decimal? OverridePriceAnnualInr { get; set; }
+    public decimal? OverrideNormalAnnualInr { get; set; }
+    public decimal? OverridePriceMonthlyUsd { get; set; }
+    public decimal? OverrideNormalMonthlyUsd { get; set; }
+    public decimal? OverridePriceAnnualUsd { get; set; }
+    public decimal? OverrideNormalAnnualUsd { get; set; }
+
     // Approved pricing rules:
     // Yearly price = monthly * 12 * 0.8 (20% off)
     // Crossed-out price = displayed price / 0.8
     // USD price = INR price / exchange rate, rounded to 2 decimals
-    public decimal NormalPriceMonthlyInr => Math.Round(PriceMonthlyInr / 0.8m, 0, MidpointRounding.AwayFromZero);
-    public decimal PriceAnnualInr => Math.Round(PriceMonthlyInr * 12m * 0.8m, 0, MidpointRounding.AwayFromZero);
-    public decimal NormalAnnualInr => Math.Round(PriceAnnualInr / 0.8m, 0, MidpointRounding.AwayFromZero);
+    public decimal NormalPriceMonthlyInr => OverrideNormalPriceMonthlyInr ?? Math.Round(PriceMonthlyInr / 0.8m, 0, MidpointRounding.AwayFromZero);
+    public decimal PriceAnnualInr => OverridePriceAnnualInr ?? Math.Round(PriceMonthlyInr * 12m * 0.8m, 0, MidpointRounding.AwayFromZero);
+    public decimal NormalAnnualInr => OverrideNormalAnnualInr ?? Math.Round(PriceAnnualInr / 0.8m, 0, MidpointRounding.AwayFromZero);
 
-    public decimal PriceMonthlyUsd => Math.Round(PriceMonthlyInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
-    public decimal NormalMonthlyUsd => Math.Round(NormalPriceMonthlyInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
-    public decimal PriceAnnualUsd => Math.Round(PriceAnnualInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
-    public decimal NormalAnnualUsd => Math.Round(NormalAnnualInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
+    public decimal PriceMonthlyUsd => OverridePriceMonthlyUsd ?? Math.Round(PriceMonthlyInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
+    public decimal NormalMonthlyUsd => OverrideNormalMonthlyUsd ?? Math.Round(NormalPriceMonthlyInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
+    public decimal PriceAnnualUsd => OverridePriceAnnualUsd ?? Math.Round(PriceAnnualInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
+    public decimal NormalAnnualUsd => OverrideNormalAnnualUsd ?? Math.Round(NormalAnnualInr / ExchangeRateInrPerUsd, 2, MidpointRounding.AwayFromZero);
 
     public string AnnualDiscountBadgeText => $"Save {SavePercentage}";
 

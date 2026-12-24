@@ -31,16 +31,13 @@
 
                 <div class="hero-trust-bar">
                     <div class="hero-trust-item">
-                        <i class="bi bi-shield-check text-success"></i> 30-day money-back guarantee
+                        <i class="bi bi-shield-check text-success"></i> <span>30-day money-back guarantee</span>
                     </div>
                     <div class="hero-trust-item">
-                        <i class="bi bi-headset text-primary"></i> 24x7x365 support
+                        <i class="bi bi-headset text-primary"></i> <span>24x7x365 support</span>
                     </div>
                     <div class="hero-trust-item">
-                        <i class="bi bi-cpu-fill text-info"></i> Dedicated hardware, never shared
-                    </div>
-                    <div class="hero-trust-item">
-                        <i class="bi bi-activity text-warning"></i> 99.999% SLA
+                        <i class="bi bi-cpu-fill text-info"></i> <span>Dedicated hardware, never shared</span>
                     </div>
                 </div>
             </div>
@@ -298,7 +295,7 @@
             </p>
         </div>
 
-        <!-- Controls: Platform Switcher & Billing Term Switcher -->
+        <!-- Controls: Platform Switcher & Billing Cycle Slider -->
         <div class="d-flex flex-column align-items-center mb-4">
             <!-- Platform Tabs Switcher (Linux / Windows) -->
             <div class="platform-pill-toggle mb-3">
@@ -310,14 +307,14 @@
                 </button>
             </div>
 
-            <!-- Billing Cycle Switcher (Monthly or Yearly) -->
-            <div class="billing-term-pill-toggle p-1 bg-white border rounded-pill shadow-sm d-inline-flex gap-1 justify-content-center">
-                <button type="button" class="btn btn-sm rounded-pill billing-cycle-btn px-4 py-2" data-cycle="monthly">
+            <!-- Billing Cycle Slider Toggle (Monthly / Yearly) -->
+            <div class="billing-slider-toggle" role="group" aria-label="Plans billing cycle" data-cycle="yearly" id="plans-billing-slider">
+                <span class="billing-slider-thumb" aria-hidden="true"></span>
+                <button type="button" class="billing-slider-option billing-cycle-btn" data-cycle="monthly" id="plans-cycle-monthly" aria-pressed="false">
                     <span>Monthly</span>
                 </button>
-                <button type="button" class="btn btn-sm rounded-pill billing-cycle-btn px-4 py-2 active" data-cycle="yearly">
+                <button type="button" class="billing-slider-option billing-cycle-btn active" data-cycle="yearly" id="plans-cycle-yearly" aria-pressed="true">
                     <span>Yearly</span>
-                    <span class="badge bg-success text-white ms-2 small">Save 20%</span>
                 </button>
             </div>
         </div>
@@ -327,12 +324,12 @@
             <div class="row g-2 justify-content-center text-center">
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="savings-chip">
-                        <i class="bi bi-gift-fill text-primary me-2"></i> Save 20% on all yearly cloud server plans
+                        <i class="bi bi-headset text-primary me-2"></i> 24/7 technical support
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="savings-chip" id="savings-chip-scale">
-                        <i class="bi bi-cash-stack text-success me-2"></i> Save ₹36,000/yr on Corporate plan
+                        <i class="bi bi-server text-success me-2"></i> Choose Ubuntu, AlmaLinux or Rocky Linux
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 col-12">
@@ -355,10 +352,15 @@
                                 <p class="plan-tagline">@plan.Tagline</p>
 
                                 <div class="plan-price-box text-center"
+                                     data-platform="Linux"
                                      data-inr-monthly="@plan.PriceMonthlyInr"
                                      data-inr-normal-monthly="@plan.NormalPriceMonthlyInr"
                                      data-inr-annual="@plan.PriceAnnualInr"
-                                     data-inr-normal-annual="@plan.NormalAnnualInr">
+                                     data-inr-normal-annual="@plan.NormalAnnualInr"
+                                     data-usd-monthly="@plan.PriceMonthlyUsd"
+                                     data-usd-normal-monthly="@plan.NormalMonthlyUsd"
+                                     data-usd-annual="@plan.PriceAnnualUsd"
+                                     data-usd-normal-annual="@plan.NormalAnnualUsd">
                                     <div class="plan-crossed-price text-muted text-decoration-line-through small mb-1">₹@plan.NormalAnnualInr.ToString("N0")</div>
                                     <div class="d-flex align-items-baseline justify-content-center flex-wrap gap-1">
                                         <span class="plan-currency">₹</span>
@@ -366,9 +368,8 @@
                                         <span class="plan-period">/ year</span>
                                     </div>
                                     <div class="mt-2">
-                                        <span class="plan-save-pill-badge">Save 20%</span>
+                                        <span class="plan-save-pill-badge"><i class="bi bi-tag-fill me-1"></i>Save 20%</span>
                                     </div>
-                                    <p class="plan-price-note text-muted mt-2 mb-0">Yearly billing is shown with a 20% saving. Pay monthly or yearly. Storage and bandwidth are shown on each package.</p>
                                 </div>
 
                                 <div class="plan-specs-summary specs-grid-4 text-start">
@@ -394,15 +395,14 @@
                             <ul class="plan-features-list flex-grow-1">
                                 @foreach (var feat in plan.Highlights)
                                 {
-                                    var iconClass = feat.Contains("vCPU") || feat.Contains("RAM") ? "bi-cpu"
-                                        : feat.Contains("Disk") || feat.Contains("Bandwidth") ? "bi-hdd-network"
-                                        : feat.Contains("Dedicated IP") ? "bi-globe2"
-                                        : feat.Contains("Ubuntu") || feat.Contains("SSH") ? "bi-terminal"
-                                        : feat.Contains("cPanel") ? "bi-window-desktop"
-                                        : feat.Contains("Scaling") ? "bi-graph-up-arrow"
-                                        : feat.Contains("Failover") ? "bi-arrow-repeat"
-                                        : feat.Contains("Firewall") || feat.Contains("Malware") ? "bi-shield-check"
-                                        : "bi-headset";
+                                    var iconClass = feat.Contains("Gbps") ? "bi-speedometer2"
+                                        : feat.Contains("IP address") ? "bi-globe2"
+                                        : feat.Contains("AlmaLinux") || feat.Contains("Ubuntu") ? "bi-terminal"
+                                        : feat.Contains("PHP") || feat.Contains("Node.js") ? "bi-code-slash"
+                                        : feat.Contains("MariaDB") || feat.Contains("MySQL") ? "bi-database"
+                                        : feat.Contains("SSL") ? "bi-shield-lock"
+                                        : feat.Contains("DDoS") ? "bi-shield-check"
+                                        : "bi-check-circle";
                                     <li>
                                         <span class="feature-icon-box"><i class="bi @iconClass"></i></span>
                                         <span>@feat</span>
@@ -436,10 +436,15 @@
                                 <p class="plan-tagline">@plan.Tagline</p>
 
                                 <div class="plan-price-box text-center"
+                                     data-platform="Windows"
                                      data-inr-monthly="@plan.PriceMonthlyInr"
                                      data-inr-normal-monthly="@plan.NormalPriceMonthlyInr"
                                      data-inr-annual="@plan.PriceAnnualInr"
-                                     data-inr-normal-annual="@plan.NormalAnnualInr">
+                                     data-inr-normal-annual="@plan.NormalAnnualInr"
+                                     data-usd-monthly="@plan.PriceMonthlyUsd"
+                                     data-usd-normal-monthly="@plan.NormalMonthlyUsd"
+                                     data-usd-annual="@plan.PriceAnnualUsd"
+                                     data-usd-normal-annual="@plan.NormalAnnualUsd">
                                     <div class="plan-crossed-price text-muted text-decoration-line-through small mb-1">₹@plan.NormalAnnualInr.ToString("N0")</div>
                                     <div class="d-flex align-items-baseline justify-content-center flex-wrap gap-1">
                                         <span class="plan-currency">₹</span>
@@ -447,9 +452,8 @@
                                         <span class="plan-period">/ year</span>
                                     </div>
                                     <div class="mt-2">
-                                        <span class="plan-save-pill-badge">Save 20%</span>
+                                        <span class="plan-save-pill-badge"><i class="bi bi-tag-fill me-1"></i>Save 20%</span>
                                     </div>
-                                    <p class="plan-price-note text-muted mt-2 mb-0">Yearly billing is shown with a 20% saving. Pay monthly or yearly. Storage and bandwidth are shown on each package.</p>
                                 </div>
 
                                 <div class="plan-specs-summary specs-grid-4 text-start">
@@ -536,13 +540,51 @@
                                                     </p>
                                                 </div>
 
-                                                <div class="d-flex justify-content-center mb-4">
-                                                    <div class="platform-pill-toggle">
+                                                <script type="application/json" id="cloud-plans-data">
+                                                    @Html.Raw(System.Text.Json.JsonSerializer.Serialize(new {
+                                                        Linux = Model.LinuxPlans.Select(p => new {
+                                                            name = p.Name,
+                                                            monthlyInr = p.PriceMonthlyInr,
+                                                            normalMonthlyInr = p.NormalPriceMonthlyInr,
+                                                            annualInr = p.PriceAnnualInr,
+                                                            normalAnnualInr = p.NormalAnnualInr,
+                                                            monthlyUsd = p.PriceMonthlyUsd,
+                                                            normalMonthlyUsd = p.NormalMonthlyUsd,
+                                                            annualUsd = p.PriceAnnualUsd,
+                                                            normalAnnualUsd = p.NormalAnnualUsd
+                                                        }),
+                                                        Windows = Model.WindowsPlans.Select(p => new {
+                                                            name = p.Name,
+                                                            monthlyInr = p.PriceMonthlyInr,
+                                                            normalMonthlyInr = p.NormalPriceMonthlyInr,
+                                                            annualInr = p.PriceAnnualInr,
+                                                            normalAnnualInr = p.NormalAnnualInr,
+                                                            monthlyUsd = p.PriceMonthlyUsd,
+                                                            normalMonthlyUsd = p.NormalMonthlyUsd,
+                                                            annualUsd = p.PriceAnnualUsd,
+                                                            normalAnnualUsd = p.NormalAnnualUsd
+                                                        })
+                                                    }))
+                                                </script>
+
+                                                <div class="d-flex flex-column align-items-center mb-4">
+                                                    <div class="platform-pill-toggle mb-3">
                                                         <button type="button" class="platform-btn active" data-platform="Linux" id="calc-tab-btn-linux">
                                                             <i class="bi bi-ubuntu text-primary"></i> Linux Cloud Server
                                                         </button>
                                                         <button type="button" class="platform-btn" data-platform="Windows" id="calc-tab-btn-windows">
                                                             <i class="bi bi-windows text-info"></i> Windows Cloud Server
+                                                        </button>
+                                                    </div>
+
+                                                    <!-- Billing Cycle Slider Toggle (Monthly / Yearly) -->
+                                                    <div class="billing-slider-toggle" role="group" aria-label="Calculator billing cycle" data-cycle="yearly" id="calc-billing-slider">
+                                                        <span class="billing-slider-thumb" aria-hidden="true"></span>
+                                                        <button type="button" class="billing-slider-option billing-cycle-btn" data-cycle="monthly" id="calc-cycle-monthly" aria-pressed="false">
+                                                            <span>Monthly</span>
+                                                        </button>
+                                                        <button type="button" class="billing-slider-option billing-cycle-btn active" data-cycle="yearly" id="calc-cycle-yearly" aria-pressed="true">
+                                                            <span>Yearly</span>
                                                         </button>
                                                     </div>
                                                 </div>
@@ -558,7 +600,7 @@
                                                                             <label class="fw-bold fs-6"><i class="bi bi-cpu text-primary me-2"></i> Dedicated vCPU cores</label>
                                                                             <span id="calc-cpu-val" class="badge bg-primary px-3 py-2 fs-6">2 vCPUs</span>
                                                                         </div>
-                                                                        <input type="range" class="form-range calculator-slider" id="slider-cpu" min="2" max="6" step="1" value="2">
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-cpu" min="0" max="2" step="1" value="0">
                                                                         <div class="d-flex justify-content-between text-secondary small" id="calc-cpu-scale">
                                                                             <span>2 Cores</span>
                                                                             <span>4 Cores</span>
@@ -572,9 +614,10 @@
                                                                             <label class="fw-bold fs-6"><i class="bi bi-memory text-info me-2"></i> Guaranteed RAM</label>
                                                                             <span id="calc-ram-val" class="badge bg-info text-dark px-3 py-2 fs-6">2 GB RAM</span>
                                                                         </div>
-                                                                        <input type="range" class="form-range calculator-slider" id="slider-ram" min="2" max="32" step="2" value="2">
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-ram" min="0" max="4" step="1" value="0">
                                                                         <div class="d-flex justify-content-between text-secondary small" id="calc-ram-scale">
                                                                             <span>2 GB</span>
+                                                                            <span>4 GB</span>
                                                                             <span>8 GB</span>
                                                                             <span>16 GB</span>
                                                                             <span>32 GB</span>
@@ -587,10 +630,12 @@
                                                                             <label class="fw-bold fs-6"><i class="bi bi-device-hdd text-warning me-2"></i> Disk space</label>
                                                                             <span id="calc-disk-val" class="badge bg-warning text-dark px-3 py-2 fs-6">20 GB</span>
                                                                         </div>
-                                                                        <input type="range" class="form-range calculator-slider" id="slider-disk" min="20" max="240" step="20" value="20">
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-disk" min="0" max="4" step="1" value="0">
                                                                         <div class="d-flex justify-content-between text-secondary small" id="calc-disk-scale">
                                                                             <span>20 GB</span>
-                                                                            <span>100 GB</span>
+                                                                            <span>40 GB</span>
+                                                                            <span>60 GB</span>
+                                                                            <span>160 GB</span>
                                                                             <span>240 GB</span>
                                                                         </div>
                                                                     </div>
@@ -601,10 +646,12 @@
                                                                             <label class="fw-bold fs-6"><i class="bi bi-speedometer2 text-primary me-2"></i> Bandwidth</label>
                                                                             <span id="calc-bw-val" class="badge bg-primary px-3 py-2 fs-6">2 TB</span>
                                                                         </div>
-                                                                        <input type="range" class="form-range calculator-slider" id="slider-bw" min="2" max="10" step="1" value="2">
+                                                                        <input type="range" class="form-range calculator-slider" id="slider-bw" min="0" max="4" step="1" value="0">
                                                                         <div class="d-flex justify-content-between text-secondary small" id="calc-bw-scale">
                                                                             <span>2 TB</span>
+                                                                            <span>4 TB</span>
                                                                             <span>5 TB</span>
+                                                                            <span>8 TB</span>
                                                                             <span>10 TB</span>
                                                                         </div>
                                                                     </div>
@@ -615,14 +662,11 @@
                                                                     <span class="text-uppercase small fw-bold text-secondary">Estimated investment</span>
                                                                     <div id="calc-price-wrapper">
                                                                         <div class="my-3 d-inline-flex align-items-baseline justify-content-center flex-wrap gap-2">
-                                                                            <span class="fs-2 fw-bold text-primary" id="calc-currency-symbol">₹</span>
-                                                                            <span class="display-4 fw-extrabold text-white" id="calc-total-price">1,500</span>
-                                                                            <span class="text-secondary" id="calc-period-label">/ month</span>
+                                                                            <span class="fw-bold" id="calc-currency-symbol">₹</span>
+                                                                            <span class="display-4 fw-extrabold text-white" id="calc-total-price">15,000</span>
+                                                                            <span class="text-secondary" id="calc-period-label">/ year</span>
                                                                         </div>
                                                                     </div>
-                                                                    <p class="small text-secondary mb-4" id="calc-billing-note">
-                                                                        Monthly price for the package that matches your selected configuration. Storage and bandwidth are shown on each package.
-                                                                    </p>
                                                                     <button type="button" class="btn btn-primary-scs w-100 justify-content-center mt-2"
                                                                             id="calc-apply-btn">
                                                                         <i class="bi bi-check2-circle"></i> Start With This Plan
@@ -1371,7 +1415,7 @@
                                                                                                                                                                                         <i class="bi bi-rocket-takeoff-fill me-1"></i> Get in Touch
                                                                                                                                                                                     </a>
                                                                                                                                                                                     <a href="https://wa.me/917401666633?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Cloud%20Servers%20on%20SuperCloudServers.com." target="_blank" rel="noopener" class="btn btn-outline-light fw-bold px-4 py-3 rounded-pill fs-6">
-                                                                                                                                                                                        <i class="bi bi-grid-3x3-gap-fill me-1"></i> WhatsApp Us
+                                                                                                                                                                                        <i class="bi bi-whatsapp me-1" style="color: #25D366;" aria-hidden="true"></i> WhatsApp Us
                                                                                                                                                                                     </a>
                                                                                                                                                                                 </div>
                                                                                                                                                                             </div>
@@ -1532,19 +1576,19 @@
                     {
                         <div class="d-flex gap-3 @(pass == 1 ? "clients-marquee-clone" : "")" aria-hidden="@(pass == 1 ? "true" : "false")">
                             <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/vestas.png" alt="Vestas" /></div>
-                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/startower.webp" alt="Star Tower and Parts" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/startower.webp?v=2" alt="Star Tower and Parts" /></div>
                             <div class="client-logo-tile"><img class="logo-wide-compact" src="~/images/clients/microsoft.svg" alt="Microsoft" /></div>
-                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/redhat.png" alt="Red Hat" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/redhat.png?v=2" alt="Red Hat" /></div>
                             <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/suse.png" alt="SUSE" /></div>
                             <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/esab.png" alt="ESAB" /></div>
                             <div class="client-logo-tile"><img class="logo-wide-compact" src="~/images/clients/valeo.svg" alt="Valeo" /></div>
                             <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/nvtphybridge.png" alt="NVT Phybridge" /></div>
-                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/svm.png" alt="SVM" /></div>
-                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/westernunion.png" alt="Western Union" /></div>
+                            <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/svm.png?v=2" alt="SVM" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/westernunion.png?v=2" alt="Western Union" /></div>
                             <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/uzairways.png" alt="Uzbekistan Airways" /></div>
                             <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/irishweb.png" alt="Irish Web Solutions" /></div>
                             <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/vtn-vcash.png" alt="VTN VCASH" /></div>
-                            <div class="client-logo-tile"><img class="logo-dark-box" src="~/images/clients/tph.jpg" alt="TPH The Printing House" /></div>
+                            <div class="client-logo-tile"><img class="logo-dark-box" src="~/images/clients/normalized/tph.png?v=2" alt="TPH The Printing House" /></div>
                             <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/cleancayman.png" alt="Clean Cayman" /></div>
                         </div>
                     }
@@ -1565,7 +1609,7 @@
                             <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/tvs.png" alt="TVS Motor" /></div>
                             <div class="client-logo-tile"><img class="logo-dark-box" src="~/images/clients/mercedes.png" alt="Mercedes-Benz India" /></div>
                             <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/hyundai.png" alt="Hyundai India" /></div>
-                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/vestas.png" alt="Vestas India" /></div>
+                            <div class="client-logo-tile"><img class="logo-wide" src="~/images/clients/normalized/vestas-india.png?v=2" alt="Vestas India" /></div>
                             <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/normalized/hindustanmotors.png" alt="Hindustan Motors" /></div>
                             <div class="client-logo-tile"><img class="logo-medium" src="~/images/clients/normalized/zoho.png" alt="Zoho" /></div>
                             <div class="client-logo-tile"><img class="logo-emblem" src="~/images/clients/icg.webp" alt="Indian Coast Guard" /></div>
