@@ -9,11 +9,13 @@ public class HomeController : Controller
 {
     private readonly ICloudDataService _cloudDataService;
     private readonly ILogger<HomeController> _logger;
+    private readonly string _recipientEmail;
 
-    public HomeController(ICloudDataService cloudDataService, ILogger<HomeController> logger)
+    public HomeController(ICloudDataService cloudDataService, ILogger<HomeController> logger, IConfiguration configuration)
     {
         _cloudDataService = cloudDataService;
         _logger = logger;
+        _recipientEmail = configuration["EmailSettings:RecipientEmail"] ?? "sales@celexsa.com";
     }
 
     public IActionResult Index(string? platform, string? plan)
@@ -55,8 +57,8 @@ public class HomeController : Controller
         }
 
         var result = _cloudDataService.SubmitLead(model);
-        _logger.LogInformation("New Cloud Server lead received: {Ref} - {Name} ({Email}, {Platform} {Plan})", 
-            result.ReferenceNumber, result.FullName, result.Email, result.Platform, result.Plan);
+        _logger.LogInformation("New Cloud Server lead received: {Ref} - {Name} ({Email}, {Platform} {Plan}) -> Recipient: {Recipient}", 
+            result.ReferenceNumber, result.FullName, result.Email, result.Platform, result.Plan, _recipientEmail);
 
         if (Request.Headers["X-Requested-With"] == "XMLHttpRequest")
         {
@@ -116,8 +118,8 @@ public class HomeController : Controller
         }
 
         var result = _cloudDataService.SubmitServerManagementLead(model);
-        _logger.LogInformation("New Server Management lead received: {Ref} - {Name} ({Email}, {SupportLevel})", 
-            result.ReferenceNumber, result.FullName, result.Email, result.Plan);
+        _logger.LogInformation("New Server Management lead received: {Ref} - {Name} ({Email}, {SupportLevel}) -> Recipient: {Recipient}", 
+            result.ReferenceNumber, result.FullName, result.Email, result.Plan, _recipientEmail);
 
         if (Request.Headers["X-Requested-With"] == "XMLHttpRequest")
         {
@@ -176,8 +178,8 @@ public class HomeController : Controller
         }
 
         var result = _cloudDataService.SubmitServerMigrationLead(model);
-        _logger.LogInformation("New Server Migration lead received: {Ref} - {Name} ({Email}, {CurrentServerType})", 
-            result.ReferenceNumber, result.FullName, result.Email, result.Plan);
+        _logger.LogInformation("New Server Migration lead received: {Ref} - {Name} ({Email}, {CurrentServerType}) -> Recipient: {Recipient}", 
+            result.ReferenceNumber, result.FullName, result.Email, result.Plan, _recipientEmail);
 
         if (Request.Headers["X-Requested-With"] == "XMLHttpRequest")
         {

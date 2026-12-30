@@ -2688,6 +2688,27 @@ main .cta-banner .btn-light.text-primary:hover {
     color: var(--mint-highlight) !important;
 }
 
+.footer-bottom .footer-powered-link {
+    color: var(--alpine-oat) !important;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-bottom .footer-powered-link .footer-celexsa-highlight {
+    color: var(--mint-highlight);
+    font-weight: 700;
+}
+
+.footer-bottom .footer-powered-link:hover,
+.footer-bottom .footer-powered-link:focus-visible {
+    text-decoration: underline;
+    color: var(--alpine-oat) !important;
+}
+
+.footer-bottom .footer-powered-link:hover .footer-celexsa-highlight {
+    color: #FFFFFF;
+}
+
 /* Responsive tweaks */
 @media (max-width: 991.98px) {
     .hero-title {
